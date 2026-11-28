@@ -406,20 +406,6 @@
    "equipe_id": "33624-clamart-hb",
    "salle": null
   },
-  "u13-m:2758000": {
-   "adversaire": "AS MEUDON 1",
-   "date": "2026-11-21T14:00:00+01:00",
-   "domicile": true,
-   "equipe_id": "33627-clamart-hb",
-   "salle": "GYMNASE DU PETIT CLAMART"
-  },
-  "u13-m:2758004": {
-   "adversaire": "AC BOULOGNE-BILLANCOURT 2",
-   "date": "2026-11-28T14:00:00+01:00",
-   "domicile": false,
-   "equipe_id": "33627-clamart-hb",
-   "salle": "MAITRE-JACQUES"
-  },
   "u13-m:2758008": {
    "adversaire": "LEVALLOIS SC 2",
    "date": "2026-12-06T11:30:00+01:00",
