@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-11-28T18:31:54+00:00",
+ "mis_a_jour": "2026-11-28T22:15:30+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -186,6 +186,19 @@
     },
     {
      "place": 2,
+     "equipe": "CLAMART HB",
+     "points": 20,
+     "joues": 8,
+     "gagnes": 6,
+     "nuls": 0,
+     "perdus": 2,
+     "bp": 226,
+     "bc": 150,
+     "diff": 76,
+     "nous": true
+    },
+    {
+     "place": 3,
      "equipe": "AC BOULOGNE-BILLANCOURT 1B",
      "points": 19,
      "joues": 7,
@@ -198,20 +211,20 @@
      "nous": false
     },
     {
-     "place": 3,
-     "equipe": "CLAMART HB",
-     "points": 17,
+     "place": 4,
+     "equipe": "PARIS UC 1C",
+     "points": 15,
      "joues": 7,
-     "gagnes": 5,
+     "gagnes": 4,
      "nuls": 0,
-     "perdus": 2,
-     "bp": 187,
-     "bc": 126,
-     "diff": 61,
-     "nous": true
+     "perdus": 3,
+     "bp": 168,
+     "bc": 155,
+     "diff": 13,
+     "nous": false
     },
     {
-     "place": 4,
+     "place": 5,
      "equipe": "PARIS SC 1C",
      "points": 14,
      "joues": 6,
@@ -221,19 +234,6 @@
      "bp": 148,
      "bc": 89,
      "diff": 59,
-     "nous": false
-    },
-    {
-     "place": 5,
-     "equipe": "PARIS UC 1C",
-     "points": 14,
-     "joues": 6,
-     "gagnes": 4,
-     "nuls": 0,
-     "perdus": 2,
-     "bp": 144,
-     "bc": 116,
-     "diff": 28,
      "nous": false
     },
     {
@@ -251,6 +251,19 @@
     },
     {
      "place": 7,
+     "equipe": "COM BAGNEUX",
+     "points": 12,
+     "joues": 7,
+     "gagnes": 2,
+     "nuls": 1,
+     "perdus": 4,
+     "bp": 156,
+     "bc": 157,
+     "diff": -1,
+     "nous": false
+    },
+    {
+     "place": 8,
      "equipe": "ENT SURESNES-NANTERRE",
      "points": 9,
      "joues": 6,
@@ -260,19 +273,6 @@
      "bp": 108,
      "bc": 137,
      "diff": -29,
-     "nous": false
-    },
-    {
-     "place": 8,
-     "equipe": "COM BAGNEUX",
-     "points": 9,
-     "joues": 6,
-     "gagnes": 1,
-     "nuls": 1,
-     "perdus": 4,
-     "bp": 128,
-     "bc": 140,
-     "diff": -12,
      "nous": false
     },
     {
@@ -304,14 +304,14 @@
     {
      "place": 11,
      "equipe": "PARIS ST-GERMAIN HB",
-     "points": 6,
-     "joues": 6,
+     "points": 7,
+     "joues": 7,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 6,
-     "bp": 81,
-     "bc": 175,
-     "diff": -94,
+     "perdus": 7,
+     "bp": 98,
+     "bc": 203,
+     "diff": -105,
      "nous": false
     }
    ],
@@ -1351,7 +1351,7 @@
     "bc": 126
    },
    "forme": "DVVVD",
-   "place": 3,
+   "place": 2,
    "nb_equipes": 11,
    "collectif": "seniors-f"
   },
@@ -1399,40 +1399,40 @@
     {
      "place": 3,
      "equipe": "STADE DE VANVES 1B",
-     "points": 14,
-     "joues": 6,
-     "gagnes": 4,
+     "points": 17,
+     "joues": 7,
+     "gagnes": 5,
      "nuls": 0,
      "perdus": 2,
-     "bp": 151,
-     "bc": 123,
-     "diff": 28,
+     "bp": 175,
+     "bc": 145,
+     "diff": 30,
      "nous": false
     },
     {
      "place": 4,
      "equipe": "MARTIGUA SCL 1B",
-     "points": 12,
-     "joues": 6,
+     "points": 13,
+     "joues": 7,
      "gagnes": 3,
      "nuls": 0,
-     "perdus": 3,
-     "bp": 151,
-     "bc": 125,
-     "diff": 26,
+     "perdus": 4,
+     "bp": 173,
+     "bc": 149,
+     "diff": 24,
      "nous": false
     },
     {
      "place": 5,
      "equipe": "CLAMART HB 1B",
-     "points": 10,
-     "joues": 6,
-     "gagnes": 2,
+     "points": 13,
+     "joues": 7,
+     "gagnes": 3,
      "nuls": 0,
      "perdus": 4,
-     "bp": 114,
-     "bc": 143,
-     "diff": -29,
+     "bp": 144,
+     "bc": 164,
+     "diff": -20,
      "nous": true
     },
     {
@@ -1451,14 +1451,14 @@
     {
      "place": 7,
      "equipe": "PARIS UC 1D",
-     "points": 6,
-     "joues": 6,
+     "points": 7,
+     "joues": 7,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 6,
-     "bp": 103,
-     "bc": 187,
-     "diff": -84,
+     "perdus": 7,
+     "bp": 124,
+     "bc": 217,
+     "diff": -93,
      "nous": false
     }
    ],
@@ -2223,17 +2223,141 @@
      "domicile": false,
      "adversaire": "PARIS UC 1D",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2022-07-06-98741bd2-b156-41a6-b111-fb6b8d3a442a.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 30,
+     "score_eux": 21,
+     "mt_nous": 14,
+     "mt_eux": 13,
+     "resultat": "V",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-feminines-division-2-territoriale-92-75-32543/poule-191106/rencontre-2644487/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/R/WAGRWEN.pdf",
      "salle": {
       "nom": "GYMNASE POLIVEAU",
       "adresse": "39  BIS RUE POLIVEAU 75005 PARIS 5e"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "C. Daelman",
+       "numero": 78,
+       "buts": 11
+      },
+      {
+       "joueur": "H. Alexandre",
+       "numero": 2,
+       "buts": 8
+      },
+      {
+       "joueur": "C. Costes",
+       "numero": 10,
+       "buts": 7
+      },
+      {
+       "joueur": "J. Antonios",
+       "numero": 14,
+       "buts": 2
+      },
+      {
+       "joueur": "A. Debiol",
+       "numero": 17,
+       "buts": 1
+      },
+      {
+       "joueur": "C. Eucher",
+       "numero": 3,
+       "buts": 1
+      },
+      {
+       "joueur": "B. Mfoula Essono",
+       "numero": 99,
+       "buts": 0
+      },
+      {
+       "joueur": "C. Leprince",
+       "numero": 70,
+       "buts": 0
+      },
+      {
+       "joueur": "C. Pasquier",
+       "numero": 88,
+       "buts": 0
+      },
+      {
+       "joueur": "H. Dieu",
+       "numero": 79,
+       "buts": 0
+      },
+      {
+       "joueur": "H. Maia Lopes",
+       "numero": 87,
+       "buts": 0
+      },
+      {
+       "joueur": "I. Mbouwe",
+       "numero": 77,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "L. Neufville",
+       "numero": 46,
+       "buts": 5
+      },
+      {
+       "joueur": "A. Marcante",
+       "numero": 42,
+       "buts": 4
+      },
+      {
+       "joueur": "M. Beffa",
+       "numero": 53,
+       "buts": 4
+      },
+      {
+       "joueur": "F. Durand",
+       "numero": 67,
+       "buts": 2
+      },
+      {
+       "joueur": "J. Ruiz",
+       "numero": 36,
+       "buts": 2
+      },
+      {
+       "joueur": "T. Ikdoumi",
+       "numero": 8,
+       "buts": 2
+      },
+      {
+       "joueur": "A. Paul",
+       "numero": 7,
+       "buts": 1
+      },
+      {
+       "joueur": "S. Euxin",
+       "numero": 27,
+       "buts": 1
+      },
+      {
+       "joueur": "C. Dumeril",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "C. Huin",
+       "numero": 19,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Chardron",
+       "numero": 10,
+       "buts": 0
+      },
+      {
+       "joueur": "T. Voydeville",
+       "numero": 97,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2644490",
@@ -2320,14 +2444,14 @@
     }
    ],
    "bilan": {
-    "joues": 6,
-    "victoires": 2,
+    "joues": 7,
+    "victoires": 3,
     "nuls": 0,
     "defaites": 4,
-    "bp": 114,
-    "bc": 143
+    "bp": 144,
+    "bc": 164
    },
-   "forme": "DDDVD",
+   "forme": "DDVDV",
    "place": 5,
    "nb_equipes": 7,
    "collectif": "seniors-f-1b"
@@ -2389,14 +2513,14 @@
     {
      "place": 4,
      "equipe": "LEVALLOIS SC 1D",
-     "points": 12,
-     "joues": 6,
+     "points": 13,
+     "joues": 7,
      "gagnes": 3,
      "nuls": 0,
-     "perdus": 3,
-     "bp": 148,
-     "bc": 151,
-     "diff": -3,
+     "perdus": 4,
+     "bp": 169,
+     "bc": 177,
+     "diff": -8,
      "nous": false
     },
     {
@@ -2428,14 +2552,14 @@
     {
      "place": 7,
      "equipe": "ISSY HBM 1C",
-     "points": 4,
-     "joues": 5,
-     "gagnes": 0,
+     "points": 7,
+     "joues": 6,
+     "gagnes": 1,
      "nuls": 0,
      "perdus": 5,
-     "bp": 89,
-     "bc": 139,
-     "diff": -50,
+     "bp": 115,
+     "bc": 160,
+     "diff": -45,
      "nous": false
     }
    ],
@@ -6245,27 +6369,27 @@
     {
      "place": 5,
      "equipe": "ASNIERES HBC 3",
-     "points": 4,
-     "joues": 4,
-     "gagnes": 0,
+     "points": 7,
+     "joues": 5,
+     "gagnes": 1,
      "nuls": 0,
      "perdus": 4,
-     "bp": 80,
-     "bc": 136,
-     "diff": -56,
+     "bp": 114,
+     "bc": 162,
+     "diff": -48,
      "nous": false
     },
     {
      "place": 6,
      "equipe": "PARIS UC 3",
-     "points": 3,
-     "joues": 3,
+     "points": 4,
+     "joues": 4,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 3,
-     "bp": 66,
-     "bc": 114,
-     "diff": -48,
+     "perdus": 4,
+     "bp": 92,
+     "bc": 148,
+     "diff": -56,
      "nous": false
     }
    ],
@@ -7479,6 +7603,19 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "ISSY-PARIS HAND 2",
+     "points": 10,
+     "joues": 4,
+     "gagnes": 3,
+     "nuls": 0,
+     "perdus": 1,
+     "bp": 87,
+     "bc": 57,
+     "diff": 30,
+     "nous": false
+    },
+    {
+     "place": 2,
      "equipe": "ENT RUEIL-PUTEAUX",
      "points": 9,
      "joues": 3,
@@ -7491,7 +7628,20 @@
      "nous": false
     },
     {
-     "place": 2,
+     "place": 3,
+     "equipe": "STADE DE VANVES",
+     "points": 8,
+     "joues": 4,
+     "gagnes": 2,
+     "nuls": 0,
+     "perdus": 2,
+     "bp": 80,
+     "bc": 56,
+     "diff": 24,
+     "nous": false
+    },
+    {
+     "place": 4,
      "equipe": "USM MALAKOFF",
      "points": 7,
      "joues": 3,
@@ -7501,32 +7651,6 @@
      "bp": 59,
      "bc": 52,
      "diff": 7,
-     "nous": false
-    },
-    {
-     "place": 3,
-     "equipe": "ISSY-PARIS HAND 2",
-     "points": 7,
-     "joues": 3,
-     "gagnes": 2,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 67,
-     "bc": 44,
-     "diff": 23,
-     "nous": false
-    },
-    {
-     "place": 4,
-     "equipe": "STADE DE VANVES",
-     "points": 7,
-     "joues": 3,
-     "gagnes": 2,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 67,
-     "bc": 36,
-     "diff": 31,
      "nous": false
     },
     {
