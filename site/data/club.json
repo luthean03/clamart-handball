@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-11-28T17:13:00+00:00",
+ "mis_a_jour": "2026-11-28T18:31:54+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -6192,6 +6192,32 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "ENT FONTENAY-MALAKOFF 3",
+     "points": 12,
+     "joues": 4,
+     "gagnes": 4,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 121,
+     "bc": 75,
+     "diff": 46,
+     "nous": false
+    },
+    {
+     "place": 2,
+     "equipe": "PARIS ST-GERMAIN HB 4",
+     "points": 11,
+     "joues": 5,
+     "gagnes": 3,
+     "nuls": 0,
+     "perdus": 2,
+     "bp": 169,
+     "bc": 121,
+     "diff": 48,
+     "nous": false
+    },
+    {
+     "place": 3,
      "equipe": "RUEIL AC 3",
      "points": 10,
      "joues": 4,
@@ -6201,32 +6227,6 @@
      "bp": 127,
      "bc": 96,
      "diff": 31,
-     "nous": false
-    },
-    {
-     "place": 2,
-     "equipe": "PARIS ST-GERMAIN HB 4",
-     "points": 10,
-     "joues": 4,
-     "gagnes": 3,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 145,
-     "bc": 87,
-     "diff": 58,
-     "nous": false
-    },
-    {
-     "place": 3,
-     "equipe": "ENT FONTENAY-MALAKOFF 3",
-     "points": 9,
-     "joues": 3,
-     "gagnes": 3,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 87,
-     "bc": 51,
-     "diff": 36,
      "nous": false
     },
     {
@@ -9083,8 +9083,100 @@
       "nom": "MAITRE-JACQUES",
       "adresse": "2 RUE MAITRE-JACQUES 92100 BOULOGNE BILLANCOURT"
      },
-     "buteurs": [],
-     "buteurs_adverses": []
+     "buteurs": [
+      {
+       "joueur": "T. Bigot",
+       "numero": 74,
+       "buts": 5
+      },
+      {
+       "joueur": "O. Barbet Massin",
+       "numero": 82,
+       "buts": 4
+      },
+      {
+       "joueur": "V. Luas",
+       "numero": 76,
+       "buts": 4
+      },
+      {
+       "joueur": "P. Ollier",
+       "numero": 81,
+       "buts": 2
+      },
+      {
+       "joueur": "C. Genet Ardisson",
+       "numero": 77,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Chotteau",
+       "numero": 95,
+       "buts": 0
+      },
+      {
+       "joueur": "O. Salazar",
+       "numero": 75,
+       "buts": 0
+      },
+      {
+       "joueur": "W. Kaddouri",
+       "numero": 73,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "F. Mortini Low",
+       "numero": 28,
+       "buts": 13
+      },
+      {
+       "joueur": "B. De Gouvion Saint Cyr",
+       "numero": 8,
+       "buts": 6
+      },
+      {
+       "joueur": "A. Lahad",
+       "numero": 2,
+       "buts": 4
+      },
+      {
+       "joueur": "J. Larocque",
+       "numero": 27,
+       "buts": 4
+      },
+      {
+       "joueur": "W. Thokagevistk",
+       "numero": 42,
+       "buts": 4
+      },
+      {
+       "joueur": "B. Bonneville",
+       "numero": 46,
+       "buts": 2
+      },
+      {
+       "joueur": "T. Guyard",
+       "numero": 17,
+       "buts": 2
+      },
+      {
+       "joueur": "M. Calvez",
+       "numero": 34,
+       "buts": 1
+      },
+      {
+       "joueur": "G. Nappee",
+       "numero": 89,
+       "buts": 0
+      },
+      {
+       "joueur": "V. Bernard",
+       "numero": 92,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2758008",
