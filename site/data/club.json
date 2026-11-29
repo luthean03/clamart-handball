@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-11-29T17:11:31+00:00",
+ "mis_a_jour": "2026-11-29T18:54:33+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -212,6 +212,19 @@
     },
     {
      "place": 4,
+     "equipe": "PARIS SC 1C",
+     "points": 17,
+     "joues": 7,
+     "gagnes": 5,
+     "nuls": 0,
+     "perdus": 2,
+     "bp": 179,
+     "bc": 113,
+     "diff": 66,
+     "nous": false
+    },
+    {
+     "place": 5,
      "equipe": "PARIS UC 1C",
      "points": 15,
      "joues": 7,
@@ -224,29 +237,16 @@
      "nous": false
     },
     {
-     "place": 5,
-     "equipe": "PARIS SC 1C",
-     "points": 14,
-     "joues": 6,
-     "gagnes": 4,
-     "nuls": 0,
-     "perdus": 2,
-     "bp": 148,
-     "bc": 89,
-     "diff": 59,
-     "nous": false
-    },
-    {
      "place": 6,
      "equipe": "BOIS-COLOMBES SP. 1B",
-     "points": 12,
-     "joues": 6,
+     "points": 13,
+     "joues": 7,
      "gagnes": 3,
      "nuls": 0,
-     "perdus": 3,
-     "bp": 159,
-     "bc": 150,
-     "diff": 9,
+     "perdus": 4,
+     "bp": 183,
+     "bc": 181,
+     "diff": 2,
      "nous": false
     },
     {
@@ -5836,80 +5836,80 @@
     {
      "place": 1,
      "equipe": "PARIS ST-GERMAIN HB 3",
-     "points": 12,
-     "joues": 4,
-     "gagnes": 4,
+     "points": 15,
+     "joues": 5,
+     "gagnes": 5,
      "nuls": 0,
      "perdus": 0,
-     "bp": 190,
-     "bc": 116,
-     "diff": 74,
+     "bp": 234,
+     "bc": 148,
+     "diff": 86,
      "nous": false
     },
     {
      "place": 2,
      "equipe": "ENT SEINE NORD 92 1",
-     "points": 12,
-     "joues": 4,
+     "points": 13,
+     "joues": 5,
      "gagnes": 4,
      "nuls": 0,
-     "perdus": 0,
-     "bp": 173,
-     "bc": 105,
-     "diff": 68,
+     "perdus": 1,
+     "bp": 205,
+     "bc": 149,
+     "diff": 56,
      "nous": false
     },
     {
      "place": 3,
      "equipe": "COURBEVOIE HB 1",
-     "points": 8,
-     "joues": 4,
-     "gagnes": 2,
+     "points": 11,
+     "joues": 5,
+     "gagnes": 3,
      "nuls": 0,
      "perdus": 2,
-     "bp": 133,
-     "bc": 142,
-     "diff": -9,
+     "bp": 174,
+     "bc": 168,
+     "diff": 6,
      "nous": false
     },
     {
      "place": 4,
-     "equipe": "BOIS-COLOMBES SP. 3",
-     "points": 6,
-     "joues": 4,
+     "equipe": "LEVALLOIS SC 2",
+     "points": 7,
+     "joues": 5,
      "gagnes": 1,
      "nuls": 0,
-     "perdus": 3,
-     "bp": 109,
-     "bc": 131,
-     "diff": -22,
+     "perdus": 4,
+     "bp": 148,
+     "bc": 215,
+     "diff": -67,
      "nous": false
     },
     {
      "place": 5,
-     "equipe": "CLAMART HB",
-     "points": 6,
-     "joues": 4,
+     "equipe": "BOIS-COLOMBES SP. 3",
+     "points": 7,
+     "joues": 5,
      "gagnes": 1,
      "nuls": 0,
-     "perdus": 3,
-     "bp": 101,
-     "bc": 139,
-     "diff": -38,
-     "nous": true
+     "perdus": 4,
+     "bp": 138,
+     "bc": 166,
+     "diff": -28,
+     "nous": false
     },
     {
      "place": 6,
-     "equipe": "LEVALLOIS SC 2",
-     "points": 4,
-     "joues": 4,
-     "gagnes": 0,
+     "equipe": "CLAMART HB",
+     "points": 7,
+     "joues": 5,
+     "gagnes": 1,
      "nuls": 0,
      "perdus": 4,
-     "bp": 113,
-     "bc": 186,
-     "diff": -73,
-     "nous": false
+     "bp": 127,
+     "bc": 180,
+     "diff": -53,
+     "nous": true
     }
    ],
    "matchs": [
@@ -6403,8 +6403,115 @@
       "nom": "GYMNASE DU PETIT CLAMART",
       "adresse": "56 rue de la bourcilliere 92140 CLAMART"
      },
-     "buteurs": [],
-     "buteurs_adverses": []
+     "buteurs": [
+      {
+       "joueur": "R. Kouar",
+       "numero": 31,
+       "buts": 12
+      },
+      {
+       "joueur": "W. Chahid",
+       "numero": 34,
+       "buts": 9
+      },
+      {
+       "joueur": "A. Pontes",
+       "numero": 33,
+       "buts": 2
+      },
+      {
+       "joueur": "R. Djelalia",
+       "numero": 36,
+       "buts": 1
+      },
+      {
+       "joueur": "R. Manset",
+       "numero": 43,
+       "buts": 1
+      },
+      {
+       "joueur": "T. Gouze",
+       "numero": 32,
+       "buts": 1
+      },
+      {
+       "joueur": "G. Le Coguic--Garreau",
+       "numero": 38,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Hazebrouck",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Degioanni Bruschet",
+       "numero": 39,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "M. Dardier",
+       "numero": 14,
+       "buts": 16
+      },
+      {
+       "joueur": "A. Chene",
+       "numero": 18,
+       "buts": 11
+      },
+      {
+       "joueur": "M. Lambert",
+       "numero": 3,
+       "buts": 4
+      },
+      {
+       "joueur": "L. Coca",
+       "numero": 27,
+       "buts": 3
+      },
+      {
+       "joueur": "A. Rocquemont",
+       "numero": 57,
+       "buts": 2
+      },
+      {
+       "joueur": "P. Gourand",
+       "numero": 32,
+       "buts": 2
+      },
+      {
+       "joueur": "E. Despre",
+       "numero": 19,
+       "buts": 1
+      },
+      {
+       "joueur": "M. Bruban",
+       "numero": 26,
+       "buts": 1
+      },
+      {
+       "joueur": "V. Bourekeb",
+       "numero": 7,
+       "buts": 1
+      },
+      {
+       "joueur": "D. Gaudron Boivin",
+       "numero": 22,
+       "buts": 0
+      },
+      {
+       "joueur": "E. Pietraszewski",
+       "numero": 11,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Eznack",
+       "numero": 1,
+       "buts": 0
+      }
+     ]
     }
    ],
    "bilan": {
@@ -6416,7 +6523,7 @@
     "bc": 180
    },
    "forme": "DDVDD",
-   "place": 5,
+   "place": 6,
    "nb_equipes": 6,
    "collectif": "u18-m"
   },
