@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-11-29T01:40:52+00:00",
+ "mis_a_jour": "2026-11-29T14:12:02+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -2592,6 +2592,19 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "SCUF 1B",
+     "points": 17,
+     "joues": 7,
+     "gagnes": 5,
+     "nuls": 0,
+     "perdus": 2,
+     "bp": 212,
+     "bc": 172,
+     "diff": 40,
+     "nous": false
+    },
+    {
+     "place": 2,
      "equipe": "CLAMART HB",
      "points": 16,
      "joues": 6,
@@ -2604,7 +2617,7 @@
      "nous": true
     },
     {
-     "place": 2,
+     "place": 3,
      "equipe": "COURBEVOIE HB 1C",
      "points": 14,
      "joues": 6,
@@ -2614,19 +2627,6 @@
      "bp": 155,
      "bc": 140,
      "diff": 15,
-     "nous": false
-    },
-    {
-     "place": 3,
-     "equipe": "SCUF 1B",
-     "points": 14,
-     "joues": 6,
-     "gagnes": 4,
-     "nuls": 0,
-     "perdus": 2,
-     "bp": 179,
-     "bc": 143,
-     "diff": 36,
      "nous": false
     },
     {
@@ -2645,14 +2645,14 @@
     {
      "place": 5,
      "equipe": "MARTIGUA SCL 1B",
-     "points": 10,
-     "joues": 6,
+     "points": 11,
+     "joues": 7,
      "gagnes": 2,
      "nuls": 0,
-     "perdus": 4,
-     "bp": 148,
-     "bc": 172,
-     "diff": -24,
+     "perdus": 5,
+     "bp": 177,
+     "bc": 205,
+     "diff": -28,
      "nous": false
     },
     {
@@ -3598,7 +3598,7 @@
     "bc": 130
    },
    "forme": "VVDVV",
-   "place": 1,
+   "place": 2,
    "nb_equipes": 7,
    "collectif": "seniors-m"
   },
@@ -7722,6 +7722,19 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "ENT RUEIL-PUTEAUX",
+     "points": 12,
+     "joues": 4,
+     "gagnes": 4,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 96,
+     "bc": 47,
+     "diff": 49,
+     "nous": false
+    },
+    {
+     "place": 2,
      "equipe": "ISSY-PARIS HAND 2",
      "points": 10,
      "joues": 4,
@@ -7734,20 +7747,20 @@
      "nous": false
     },
     {
-     "place": 2,
-     "equipe": "ENT RUEIL-PUTEAUX",
-     "points": 9,
-     "joues": 3,
-     "gagnes": 3,
+     "place": 3,
+     "equipe": "USM MALAKOFF",
+     "points": 8,
+     "joues": 4,
+     "gagnes": 2,
      "nuls": 0,
-     "perdus": 0,
-     "bp": 72,
-     "bc": 30,
-     "diff": 42,
+     "perdus": 2,
+     "bp": 76,
+     "bc": 76,
+     "diff": 0,
      "nous": false
     },
     {
-     "place": 3,
+     "place": 4,
      "equipe": "STADE DE VANVES",
      "points": 8,
      "joues": 4,
@@ -7757,19 +7770,6 @@
      "bp": 80,
      "bc": 56,
      "diff": 24,
-     "nous": false
-    },
-    {
-     "place": 4,
-     "equipe": "USM MALAKOFF",
-     "points": 7,
-     "joues": 3,
-     "gagnes": 2,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 59,
-     "bc": 52,
-     "diff": 7,
      "nous": false
     },
     {
@@ -8974,31 +8974,18 @@
     {
      "place": 1,
      "equipe": "AS MEUDON 1",
-     "points": 9,
-     "joues": 3,
+     "points": 10,
+     "joues": 4,
      "gagnes": 3,
      "nuls": 0,
-     "perdus": 0,
-     "bp": 80,
-     "bc": 44,
-     "diff": 36,
+     "perdus": 1,
+     "bp": 107,
+     "bc": 73,
+     "diff": 34,
      "nous": false
     },
     {
      "place": 2,
-     "equipe": "AC BOULOGNE-BILLANCOURT 2",
-     "points": 9,
-     "joues": 4,
-     "gagnes": 2,
-     "nuls": 1,
-     "perdus": 1,
-     "bp": 95,
-     "bc": 89,
-     "diff": 6,
-     "nous": false
-    },
-    {
-     "place": 3,
      "equipe": "ES NANTERRE",
      "points": 9,
      "joues": 4,
@@ -9008,6 +8995,19 @@
      "bp": 91,
      "bc": 94,
      "diff": -3,
+     "nous": false
+    },
+    {
+     "place": 3,
+     "equipe": "AC BOULOGNE-BILLANCOURT 2",
+     "points": 9,
+     "joues": 4,
+     "gagnes": 2,
+     "nuls": 1,
+     "perdus": 1,
+     "bp": 95,
+     "bc": 89,
+     "diff": 6,
      "nous": false
     },
     {
@@ -9025,6 +9025,19 @@
     },
     {
      "place": 5,
+     "equipe": "LEVALLOIS SC 2",
+     "points": 6,
+     "joues": 4,
+     "gagnes": 1,
+     "nuls": 0,
+     "perdus": 3,
+     "bp": 95,
+     "bc": 98,
+     "diff": -3,
+     "nous": false
+    },
+    {
+     "place": 6,
      "equipe": "CLAMART HB",
      "points": 6,
      "joues": 4,
@@ -9035,19 +9048,6 @@
      "bc": 105,
      "diff": -38,
      "nous": true
-    },
-    {
-     "place": 6,
-     "equipe": "LEVALLOIS SC 2",
-     "points": 3,
-     "joues": 3,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 3,
-     "bp": 66,
-     "bc": 71,
-     "diff": -5,
-     "nous": false
     }
    ],
    "matchs": [
@@ -9525,7 +9525,7 @@
     "bc": 105
    },
    "forme": "VDDD",
-   "place": 5,
+   "place": 6,
    "nb_equipes": 6,
    "collectif": "u13-m"
   },
@@ -10131,27 +10131,27 @@
     {
      "place": 1,
      "equipe": "COM BAGNEUX",
-     "points": 12,
-     "joues": 4,
-     "gagnes": 4,
+     "points": 15,
+     "joues": 5,
+     "gagnes": 5,
      "nuls": 0,
      "perdus": 0,
-     "bp": 75,
-     "bc": 37,
-     "diff": 38,
+     "bp": 87,
+     "bc": 48,
+     "diff": 39,
      "nous": false
     },
     {
      "place": 2,
      "equipe": "ISSY HBM 2",
-     "points": 9,
-     "joues": 4,
-     "gagnes": 2,
+     "points": 12,
+     "joues": 5,
+     "gagnes": 3,
      "nuls": 1,
      "perdus": 1,
-     "bp": 70,
-     "bc": 40,
-     "diff": 30,
+     "bp": 96,
+     "bc": 43,
+     "diff": 53,
      "nous": false
     },
     {
@@ -10170,27 +10170,27 @@
     {
      "place": 4,
      "equipe": "ISSY-PARIS HAND 2 (FILLES)",
-     "points": 4,
-     "joues": 4,
+     "points": 5,
+     "joues": 5,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 4,
-     "bp": 14,
-     "bc": 90,
-     "diff": -76,
+     "perdus": 5,
+     "bp": 17,
+     "bc": 116,
+     "diff": -99,
      "nous": false
     },
     {
      "place": 5,
      "equipe": "CHAVILLE HB 2",
-     "points": 3,
-     "joues": 2,
+     "points": 4,
+     "joues": 3,
      "gagnes": 0,
      "nuls": 1,
-     "perdus": 1,
-     "bp": 31,
-     "bc": 32,
-     "diff": -1,
+     "perdus": 2,
+     "bp": 42,
+     "bc": 44,
+     "diff": -2,
      "nous": false
     }
    ],
@@ -10772,14 +10772,14 @@
     {
      "place": 1,
      "equipe": "USM MALAKOFF 2",
-     "points": 11,
-     "joues": 4,
-     "gagnes": 3,
+     "points": 14,
+     "joues": 5,
+     "gagnes": 4,
      "nuls": 1,
      "perdus": 0,
-     "bp": 94,
-     "bc": 33,
-     "diff": 61,
+     "bp": 121,
+     "bc": 38,
+     "diff": 83,
      "nous": false
     },
     {
@@ -10798,40 +10798,40 @@
     {
      "place": 3,
      "equipe": "AS FONTENAY-AUX-ROSES 2",
-     "points": 8,
-     "joues": 4,
+     "points": 10,
+     "joues": 5,
      "gagnes": 2,
-     "nuls": 0,
+     "nuls": 1,
      "perdus": 2,
-     "bp": 40,
-     "bc": 49,
+     "bp": 52,
+     "bc": 61,
      "diff": -9,
      "nous": false
     },
     {
      "place": 4,
      "equipe": "ASV CHATENAY-MALABRY 2",
-     "points": 4,
-     "joues": 4,
+     "points": 6,
+     "joues": 5,
      "gagnes": 0,
-     "nuls": 0,
+     "nuls": 1,
      "perdus": 4,
-     "bp": 16,
-     "bc": 102,
+     "bp": 28,
+     "bc": 114,
      "diff": -86,
      "nous": false
     },
     {
      "place": 5,
      "equipe": "CLAMART HANDBALL 3",
-     "points": 2,
-     "joues": 2,
+     "points": 3,
+     "joues": 3,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 2,
-     "bp": 10,
-     "bc": 46,
-     "diff": -36,
+     "perdus": 3,
+     "bp": 15,
+     "bc": 73,
+     "diff": -58,
      "nous": true
     }
    ],
@@ -11098,17 +11098,116 @@
      "domicile": false,
      "adversaire": "USM MALAKOFF 2",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2021-02-09-98c8e193-a76e-49c7-9931-22d0a362cdbc.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 5,
+     "score_eux": 27,
+     "mt_nous": 2,
+     "mt_eux": 17,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixte-33056/poule-195628/rencontre-2711007/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVUGP.pdf",
      "salle": {
       "nom": "salle jacques duclos",
       "adresse": "place de la republique 92240 MALAKOFF"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "J. Le Miere",
+       "numero": 18,
+       "buts": 3
+      },
+      {
+       "joueur": "M. Hsaini",
+       "numero": 84,
+       "buts": 1
+      },
+      {
+       "joueur": "M. Khelifa",
+       "numero": 11,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Boubaker",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "I. Seraline",
+       "numero": 64,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Zarrad",
+       "numero": 36,
+       "buts": 0
+      },
+      {
+       "joueur": "T. Plotton",
+       "numero": 21,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "A. Bougeard",
+       "numero": 17,
+       "buts": 8
+      },
+      {
+       "joueur": "E. Damoulay Paupert",
+       "numero": 2,
+       "buts": 6
+      },
+      {
+       "joueur": "N. Hedreville",
+       "numero": 22,
+       "buts": 5
+      },
+      {
+       "joueur": "N. Souabni",
+       "numero": 14,
+       "buts": 3
+      },
+      {
+       "joueur": "U. Belval",
+       "numero": 24,
+       "buts": 3
+      },
+      {
+       "joueur": "A. Delanneau",
+       "numero": 23,
+       "buts": 1
+      },
+      {
+       "joueur": "S. Totoyan",
+       "numero": 18,
+       "buts": 1
+      },
+      {
+       "joueur": "C. Angotti Luneau",
+       "numero": 27,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Yahiaoui",
+       "numero": 19,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Collet",
+       "numero": 30,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Yahiaoui",
+       "numero": 20,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Messan",
+       "numero": 13,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2711008",
@@ -11176,14 +11275,14 @@
     }
    ],
    "bilan": {
-    "joues": 2,
+    "joues": 3,
     "victoires": 0,
     "nuls": 0,
-    "defaites": 2,
-    "bp": 10,
-    "bc": 46
+    "defaites": 3,
+    "bp": 15,
+    "bc": 73
    },
-   "forme": "DD",
+   "forme": "DDD",
    "place": 5,
    "nb_equipes": 5,
    "collectif": "u11-mixte-3"
