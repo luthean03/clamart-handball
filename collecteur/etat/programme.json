@@ -329,13 +329,6 @@
    "equipe_id": "33056-clamart-handball-3",
    "salle": null
   },
-  "u13-f:2757751": {
-   "adversaire": "COURBEVOIE HB 2",
-   "date": "2026-11-29T09:30:00+01:00",
-   "domicile": false,
-   "equipe_id": "33624-clamart-hb",
-   "salle": "JEAN-BLOT"
-  },
   "u13-f:2757753": {
    "adversaire": "ISSY-PARIS HAND 2",
    "date": "2026-12-06T14:45:00+01:00",
@@ -419,20 +412,6 @@
    "domicile": false,
    "equipe_id": "33627-clamart-hb",
    "salle": null
-  },
-  "u15-m:2740600": {
-   "adversaire": "RUEIL AC 3",
-   "date": "2026-11-29T14:10:00+01:00",
-   "domicile": false,
-   "equipe_id": "33472-clamart-hb",
-   "salle": "complexe omnisports alain-mimoun"
-  },
-  "u18-m:2740465": {
-   "adversaire": "COURBEVOIE HB 1",
-   "date": "2026-11-29T15:30:00+01:00",
-   "domicile": true,
-   "equipe_id": "33470-clamart-hb",
-   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u9-mixte-1:2792997": {
    "adversaire": "STADE DE VANVES",
