@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-11-30T02:13:41+00:00",
+ "mis_a_jour": "2026-11-30T16:51:49+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -9715,7 +9715,7 @@
     },
     {
      "id": "2758008",
-     "date": "2026-12-06T11:30:00+01:00",
+     "date": "2026-12-05T13:15:00+01:00",
      "journee": 5,
      "domicile": true,
      "adversaire": "LEVALLOIS SC 2",
