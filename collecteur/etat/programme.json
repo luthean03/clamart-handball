@@ -413,6 +413,13 @@
    "equipe_id": "33627-clamart-hb",
    "salle": null
   },
+  "u18-m:2799533": {
+   "adversaire": "PARIS UC 2",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "33470-clamart-hb",
+   "salle": null
+  },
   "u9-mixte-1:2792997": {
    "adversaire": "STADE DE VANVES",
    "date": "2026-12-05T15:00:00+01:00",
