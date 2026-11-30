@@ -1,4 +1,4 @@
-import { Dimensions, StyleSheet } from 'react-native';
+import { Dimensions, Platform, StyleSheet } from 'react-native';
 import { act, fireEvent, screen, within } from '@testing-library/react-native';
 import { club } from '../../test/donnees';
 import { prochainMatchDate } from '../donnees/selecteurs';
@@ -244,10 +244,16 @@ describe('bord à bord', () => {
   });
 });
 
-test('mise à jour requise : le bandeau de l’Accueil demande la mise à jour de l’app', () => {
-  accueil({ majRequise: true, horsLigne: false });
-  expect(screen.getByText("Une nouvelle version de l'app est nécessaire pour voir les derniers résultats.")).toBeOnTheScreen();
-  expect(screen.getByText('Mettre à jour')).toBeOnTheScreen();
+test('mise à jour requise : le bandeau de l’Accueil demande la mise à jour de l’app (bouton Play Store sur Android)', () => {
+  const os = Platform.OS;   // jest simule iOS par défaut
+  Object.defineProperty(Platform, 'OS', { value: 'android', configurable: true });
+  try {
+    accueil({ majRequise: true, horsLigne: false });
+    expect(screen.getByText("Une nouvelle version de l'app est nécessaire pour voir les derniers résultats.")).toBeOnTheScreen();
+    expect(screen.getByText('Mettre à jour')).toBeOnTheScreen();
+  } finally {
+    Object.defineProperty(Platform, 'OS', { value: os, configurable: true });
+  }
 });
 
 const datesDesCartes = () =>

@@ -69,6 +69,52 @@ par le mainteneur du projet et n'est **jamais commité** (il est dans `.gitignor
 Expo Go ne charge pas l'app : les notifications utilisent Firebase en natif, il faut donc
 le build de développement installé sur le téléphone ou l'émulateur.
 
+## Version iOS (hors App Store)
+
+L'app s'installe sur des iPhone déclarés à l'avance (distribution « interne » d'EAS, sans App Store ni Mac).
+Il faut un compte Apple Developer payant ; le Play Store n'existant pas sur iOS, l'app n'y affiche aucun
+bouton « Mettre à jour ».
+
+### 1. Avant d'avoir le compte Apple
+
+1. **Choisir l'identifiant iOS.** Par défaut `fr.clamarthandball.app`. Sur un compte Apple emprunté, préférer
+   un identifiant de test (ex. `fr.clamarthandball.app.test`) : un identifiant reste lié au compte où il a été
+   créé. Il se règle par la variable EAS `IOS_BUNDLE_IDENTIFIER` (étape 3), sans toucher au code.
+2. **Firebase** (console Firebase → projet → *Ajouter une application* → iOS) : saisir exactement cet
+   identifiant, télécharger `GoogleService-Info.plist` et le poser dans `app/`. Il n'est **jamais commité**.
+3. **Variables EAS** (dans `app/`, avec `npx eas-cli login`) :
+   ```bash
+   npx eas-cli env:create --name GOOGLE_SERVICE_INFO_PLIST --type file --value ./GoogleService-Info.plist --environment preview --environment development --visibility secret
+   ```
+   ```bash
+   npx eas-cli env:create --name IOS_BUNDLE_IDENTIFIER --value fr.clamarthandball.app.test --environment preview --environment development --visibility plaintext
+   ```
+   (la seconde seulement si l'identifiant de test est retenu).
+
+### 2. Quand le compte Apple est prêté
+
+1. **Accès** : le titulaire t'invite dans son équipe (developer.apple.com → *People*, rôle **Admin**, nécessaire
+   pour qu'EAS crée certificats et profils). Ne jamais demander son mot de passe.
+2. **Clé de notifications (APNs)** : developer.apple.com → *Certificates, Identifiers & Profiles* → *Keys* → **+**,
+   cocher *Apple Push Notifications service*, télécharger le `.p8` (une seule fois possible), noter le *Key ID*
+   et le *Team ID* (en haut à droite). Puis console Firebase → *Paramètres du projet* → *Cloud Messaging* →
+   app iOS → *Clé d'authentification APNs* → importer le `.p8` avec ces deux identifiants.
+3. **Déclarer chaque iPhone** : `npx eas-cli device:create`, ouvrir le lien sur l'iPhone dans Safari et installer
+   le profil (*Réglages → Profil téléchargé*).
+4. **Construire** :
+   ```bash
+   npx eas-cli build --profile preview --platform ios
+   ```
+   Se connecter avec son Apple ID, choisir l'équipe du compte prêté, laisser EAS créer le certificat et le
+   profil. À la question sur les *Push Notifications*, répondre **non** : la clé APNs est déjà chez Firebase.
+5. **Installer** : ouvrir la page du build sur l'iPhone → *Install*. Puis *Réglages → Confidentialité et
+   sécurité → Mode développeur* → activer et redémarrer.
+6. **Vérifier** : ouvrir l'app, accepter les notifications, suivre une équipe, puis lancer le workflow avec
+   `test_sujet` (voir *Notifications de test*).
+
+Un iPhone ajouté ensuite exige `device:create` puis un nouveau build. L'app cesse de s'ouvrir si le compte
+Apple expire ou si le profil (valable un an) n'est pas renouvelé par un nouveau build.
+
 ## Lancer la collecte en local
 
 ```bash

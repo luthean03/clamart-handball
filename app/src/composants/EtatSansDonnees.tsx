@@ -1,7 +1,7 @@
 import { Linking, StyleSheet, View } from 'react-native';
 import { Button, Text } from 'react-native-paper';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { URL_PLAY_STORE } from '../config';
+import { avecMagasin, URL_PLAY_STORE } from '../config';
 import { useThemeClub } from '../theme/theme';
 import { CONTENU_BOUTON } from './commun';
 
@@ -31,11 +31,13 @@ export function EtatSansDonnees({ chargement, erreur, reessayer }: Props) {
         {majRequise ? "Une nouvelle version de l'app est nécessaire" : 'Impossible de charger les résultats'}
       </Text>
       <Text variant="bodyMedium" style={[styles.centrer, { color: t.colors.onSurfaceVariant }]}>
-        {majRequise
-          ? 'Le format des résultats a changé. Mettez l’app à jour depuis le Play Store.'
-          : 'Vérifiez votre connexion internet, puis réessayez.'}
+        {!majRequise
+          ? 'Vérifiez votre connexion internet, puis réessayez.'
+          : avecMagasin()
+            ? 'Le format des résultats a changé. Mettez l’app à jour depuis le Play Store.'
+            : 'Le format des résultats a changé. Installez la dernière version de l’app.'}
       </Text>
-      {majRequise ? (
+      {majRequise && !avecMagasin() ? null : majRequise ? (
         <Button mode="contained" contentStyle={CONTENU_BOUTON} onPress={() => Linking.openURL(URL_PLAY_STORE).catch(() => {})}>
           Mettre à jour
         </Button>
