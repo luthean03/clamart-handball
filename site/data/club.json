@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-11-30T16:51:49+00:00",
+ "mis_a_jour": "2026-11-30T21:41:06+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -6512,6 +6512,21 @@
        "buts": 0
       }
      ]
+    },
+    {
+     "id": "2799533",
+     "date": null,
+     "journee": 1,
+     "domicile": true,
+     "adversaire": "PARIS UC 2",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2022-07-06-98741bd2-b156-41a6-b111-fb6b8d3a442a.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202434/rencontre-2799533/",
+     "feuille_de_match": null
     }
    ],
    "bilan": {
