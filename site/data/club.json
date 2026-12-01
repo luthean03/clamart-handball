@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-01T06:10:35+00:00",
+ "mis_a_jour": "2026-12-01T08:46:00+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -5828,90 +5828,11 @@
    "niveau": "departemental",
    "categorie": "U18",
    "genre": "M",
-   "phase": "U18M - 1RE PHASE - CHAMPIONNAT 92-75",
-   "poule": "NIVEAU HAUT - POULE A",
-   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/equipe-2207565/",
-   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-197951/classements/",
-   "classement": [
-    {
-     "place": 1,
-     "equipe": "PARIS ST-GERMAIN HB 3",
-     "points": 15,
-     "joues": 5,
-     "gagnes": 5,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 234,
-     "bc": 148,
-     "diff": 86,
-     "nous": false
-    },
-    {
-     "place": 2,
-     "equipe": "ENT SEINE NORD 92 1",
-     "points": 13,
-     "joues": 5,
-     "gagnes": 4,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 205,
-     "bc": 149,
-     "diff": 56,
-     "nous": false
-    },
-    {
-     "place": 3,
-     "equipe": "COURBEVOIE HB 1",
-     "points": 11,
-     "joues": 5,
-     "gagnes": 3,
-     "nuls": 0,
-     "perdus": 2,
-     "bp": 174,
-     "bc": 168,
-     "diff": 6,
-     "nous": false
-    },
-    {
-     "place": 4,
-     "equipe": "LEVALLOIS SC 2",
-     "points": 7,
-     "joues": 5,
-     "gagnes": 1,
-     "nuls": 0,
-     "perdus": 4,
-     "bp": 148,
-     "bc": 215,
-     "diff": -67,
-     "nous": false
-    },
-    {
-     "place": 5,
-     "equipe": "BOIS-COLOMBES SP. 3",
-     "points": 7,
-     "joues": 5,
-     "gagnes": 1,
-     "nuls": 0,
-     "perdus": 4,
-     "bp": 138,
-     "bc": 166,
-     "diff": -28,
-     "nous": false
-    },
-    {
-     "place": 6,
-     "equipe": "CLAMART HB",
-     "points": 7,
-     "joues": 5,
-     "gagnes": 1,
-     "nuls": 0,
-     "perdus": 4,
-     "bp": 127,
-     "bc": 180,
-     "diff": -53,
-     "nous": true
-    }
-   ],
+   "phase": "U18M BARRAGES 92-75",
+   "poule": "MATCH 1",
+   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/equipe-2242056/",
+   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202434/classements/",
+   "classement": null,
    "matchs": [
     {
      "id": "2740452",
@@ -6515,7 +6436,7 @@
     },
     {
      "id": "2799533",
-     "date": null,
+     "date": "2026-12-05T18:00:00+01:00",
      "journee": 1,
      "domicile": true,
      "adversaire": "PARIS UC 2",
@@ -6526,7 +6447,11 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202434/rencontre-2799533/",
-     "feuille_de_match": null
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     }
     }
    ],
    "bilan": {
@@ -6538,8 +6463,6 @@
     "bc": 180
    },
    "forme": "DDVDD",
-   "place": 6,
-   "nb_equipes": 6,
    "collectif": "u18-m"
   },
   {
