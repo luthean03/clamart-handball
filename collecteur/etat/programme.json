@@ -23,10 +23,10 @@
   },
   "seniors-f-1b:2644496": {
    "adversaire": "LEVALLOIS SC",
-   "date": null,
+   "date": "2027-01-09T18:30:00+01:00",
    "domicile": false,
    "equipe_id": "32543-clamart-hb-1b",
-   "salle": null
+   "salle": "JEAN-PHILIPPE-GATIEN"
   },
   "seniors-f-1b:2644501": {
    "adversaire": "PARIS SC 1D",
@@ -282,10 +282,10 @@
   },
   "u11-mixte-1:2710085": {
    "adversaire": "USM MALAKOFF 3",
-   "date": null,
+   "date": "2026-12-13T14:00:00+01:00",
    "domicile": true,
    "equipe_id": "33056-clamart-handball-1",
-   "salle": null
+   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u11-mixte-1:2710088": {
    "adversaire": "HBC ANTONY 2",
@@ -324,10 +324,10 @@
   },
   "u11-mixte-3:2711012": {
    "adversaire": "AS FONTENAY-AUX-ROSES 2",
-   "date": null,
+   "date": "2026-12-13T10:00:00+01:00",
    "domicile": true,
    "equipe_id": "33056-clamart-handball-3",
-   "salle": null
+   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u13-f:2757753": {
    "adversaire": "ISSY-PARIS HAND 2",
@@ -338,10 +338,10 @@
   },
   "u13-f:2757756": {
    "adversaire": "STADE DE VANVES",
-   "date": null,
+   "date": "2026-12-13T15:30:00+01:00",
    "domicile": true,
    "equipe_id": "33624-clamart-hb",
-   "salle": null
+   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u13-f:2757759": {
    "adversaire": "ENT RUEIL-PUTEAUX",
@@ -380,10 +380,10 @@
   },
   "u13-m:2758011": {
    "adversaire": "ES NANTERRE",
-   "date": null,
+   "date": "2026-12-13T11:30:00+01:00",
    "domicile": true,
    "equipe_id": "33627-clamart-hb",
-   "salle": null
+   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u13-m:2758014": {
    "adversaire": "STADE DE VANVES 1",
@@ -411,6 +411,62 @@
    "date": null,
    "domicile": false,
    "equipe_id": "33627-clamart-hb",
+   "salle": null
+  },
+  "u18-f:2799784": {
+   "adversaire": "ISSY-PARIS HAND 2",
+   "date": null,
+   "domicile": false,
+   "equipe_id": "33458-clamart-hb",
+   "salle": null
+  },
+  "u18-f:2799787": {
+   "adversaire": "ENT VALLEE SUD 92 2",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "33458-clamart-hb",
+   "salle": null
+  },
+  "u18-f:2799792": {
+   "adversaire": "STADE FRANCAIS",
+   "date": null,
+   "domicile": false,
+   "equipe_id": "33458-clamart-hb",
+   "salle": null
+  },
+  "u18-f:2799796": {
+   "adversaire": "COURBEVOIE HB",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "33458-clamart-hb",
+   "salle": null
+  },
+  "u18-f:2799799": {
+   "adversaire": "ISSY-PARIS HAND 2",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "33458-clamart-hb",
+   "salle": null
+  },
+  "u18-f:2799802": {
+   "adversaire": "ENT VALLEE SUD 92 2",
+   "date": null,
+   "domicile": false,
+   "equipe_id": "33458-clamart-hb",
+   "salle": null
+  },
+  "u18-f:2799807": {
+   "adversaire": "STADE FRANCAIS",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "33458-clamart-hb",
+   "salle": null
+  },
+  "u18-f:2799811": {
+   "adversaire": "COURBEVOIE HB",
+   "date": null,
+   "domicile": false,
+   "equipe_id": "33458-clamart-hb",
    "salle": null
   },
   "u18-m:2799533": {
