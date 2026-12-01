@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-01T09:36:44+00:00",
+ "mis_a_jour": "2026-12-01T23:48:13+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -2518,7 +2518,7 @@
     },
     {
      "id": "2644496",
-     "date": null,
+     "date": "2027-01-09T18:30:00+01:00",
      "journee": 11,
      "domicile": false,
      "adversaire": "LEVALLOIS SC",
@@ -2529,7 +2529,11 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-feminines-division-2-territoriale-92-75-32543/poule-191106/rencontre-2644496/",
-     "feuille_de_match": null
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "JEAN-PHILIPPE-GATIEN",
+      "adresse": "10 RUE LEON-JAMIN 92300 LEVALLOIS PERRET"
+     }
     },
     {
      "id": "2644501",
@@ -5803,6 +5807,126 @@
        "buts": 1
       }
      ]
+    },
+    {
+     "id": "2799784",
+     "date": null,
+     "journee": 1,
+     "domicile": false,
+     "adversaire": "ISSY-PARIS HAND 2",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2017-07-03-161d0d1a-c15f-4ebf-b0ea-0ef9cca2d027.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-202502/rencontre-2799784/",
+     "feuille_de_match": null
+    },
+    {
+     "id": "2799787",
+     "date": null,
+     "journee": 2,
+     "domicile": true,
+     "adversaire": "ENT VALLEE SUD 92 2",
+     "logo_adversaire": null,
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-202502/rencontre-2799787/",
+     "feuille_de_match": null
+    },
+    {
+     "id": "2799792",
+     "date": null,
+     "journee": 4,
+     "domicile": false,
+     "adversaire": "STADE FRANCAIS",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-26-e7adcd63-47af-4973-89ef-5e4bc9ff1161.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-202502/rencontre-2799792/",
+     "feuille_de_match": null
+    },
+    {
+     "id": "2799796",
+     "date": null,
+     "journee": 5,
+     "domicile": true,
+     "adversaire": "COURBEVOIE HB",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2024-04-01-a7a598a0-8801-4e70-bb52-b662975ff60b.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-202502/rencontre-2799796/",
+     "feuille_de_match": null
+    },
+    {
+     "id": "2799799",
+     "date": null,
+     "journee": 6,
+     "domicile": true,
+     "adversaire": "ISSY-PARIS HAND 2",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2017-07-03-161d0d1a-c15f-4ebf-b0ea-0ef9cca2d027.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-202502/rencontre-2799799/",
+     "feuille_de_match": null
+    },
+    {
+     "id": "2799802",
+     "date": null,
+     "journee": 7,
+     "domicile": false,
+     "adversaire": "ENT VALLEE SUD 92 2",
+     "logo_adversaire": null,
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-202502/rencontre-2799802/",
+     "feuille_de_match": null
+    },
+    {
+     "id": "2799807",
+     "date": null,
+     "journee": 9,
+     "domicile": true,
+     "adversaire": "STADE FRANCAIS",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-26-e7adcd63-47af-4973-89ef-5e4bc9ff1161.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-202502/rencontre-2799807/",
+     "feuille_de_match": null
+    },
+    {
+     "id": "2799811",
+     "date": null,
+     "journee": 10,
+     "domicile": false,
+     "adversaire": "COURBEVOIE HB",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2024-04-01-a7a598a0-8801-4e70-bb52-b662975ff60b.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-202502/rencontre-2799811/",
+     "feuille_de_match": null
     }
    ],
    "bilan": {
@@ -8439,7 +8563,7 @@
     },
     {
      "id": "2757756",
-     "date": null,
+     "date": "2026-12-13T15:30:00+01:00",
      "journee": 6,
      "domicile": true,
      "adversaire": "STADE DE VANVES",
@@ -8450,7 +8574,11 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-championnats-33624/poule-199511/rencontre-2757756/",
-     "feuille_de_match": null
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     }
     },
     {
      "id": "2757759",
@@ -9672,7 +9800,7 @@
     },
     {
      "id": "2758011",
-     "date": null,
+     "date": "2026-12-13T11:30:00+01:00",
      "journee": 6,
      "domicile": true,
      "adversaire": "ES NANTERRE",
@@ -9683,7 +9811,11 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-championnats-33627/poule-199522/rencontre-2758011/",
-     "feuille_de_match": null
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     }
     },
     {
      "id": "2758014",
@@ -10296,6 +10428,25 @@
      ]
     },
     {
+     "id": "2710085",
+     "date": "2026-12-13T14:00:00+01:00",
+     "journee": 9,
+     "domicile": true,
+     "adversaire": "USM MALAKOFF 3",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2021-02-09-98c8e193-a76e-49c7-9931-22d0a362cdbc.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixte-33056/poule-195551/rencontre-2710085/",
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     }
+    },
+    {
      "id": "2710088",
      "date": "2027-01-09T15:00:00+01:00",
      "journee": 10,
@@ -10313,21 +10464,6 @@
       "nom": "LIONEL-TERRAY",
       "adresse": "164 BIS AVENUE DU PRESIDENT-KENNEDY 92160 ANTONY"
      }
-    },
-    {
-     "id": "2710085",
-     "date": null,
-     "journee": 9,
-     "domicile": true,
-     "adversaire": "USM MALAKOFF 3",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2021-02-09-98c8e193-a76e-49c7-9931-22d0a362cdbc.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixte-33056/poule-195551/rencontre-2710085/",
-     "feuille_de_match": null
     }
    ],
    "bilan": {
@@ -11459,6 +11595,25 @@
      }
     },
     {
+     "id": "2711012",
+     "date": "2026-12-13T10:00:00+01:00",
+     "journee": 9,
+     "domicile": true,
+     "adversaire": "AS FONTENAY-AUX-ROSES 2",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2026-09-18-06b4d55f-daab-479d-8a51-95cfca4b6c09.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixte-33056/poule-195628/rencontre-2711012/",
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     }
+    },
+    {
      "id": "2710989",
      "date": null,
      "journee": 1,
@@ -11486,21 +11641,6 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixte-33056/poule-195628/rencontre-2710992/",
-     "feuille_de_match": null
-    },
-    {
-     "id": "2711012",
-     "date": null,
-     "journee": 9,
-     "domicile": true,
-     "adversaire": "AS FONTENAY-AUX-ROSES 2",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2026-09-18-06b4d55f-daab-479d-8a51-95cfca4b6c09.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixte-33056/poule-195628/rencontre-2711012/",
      "feuille_de_match": null
     }
    ],
