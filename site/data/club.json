@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-02T13:17:23+00:00",
+ "mis_a_jour": "2026-12-02T15:21:10+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -5168,90 +5168,11 @@
    "niveau": "departemental",
    "categorie": "U18",
    "genre": "F",
-   "phase": "U18F - 1ERE PHASE 92-75",
-   "poule": "POULE B",
-   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/equipe-2207050/",
-   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-197900/classements/",
-   "classement": [
-    {
-     "place": 1,
-     "equipe": "ENT COLOMBES-ASNIERES",
-     "points": 15,
-     "joues": 5,
-     "gagnes": 5,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 199,
-     "bc": 107,
-     "diff": 92,
-     "nous": false
-    },
-    {
-     "place": 2,
-     "equipe": "USM MALAKOFF",
-     "points": 13,
-     "joues": 5,
-     "gagnes": 4,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 183,
-     "bc": 75,
-     "diff": 108,
-     "nous": false
-    },
-    {
-     "place": 3,
-     "equipe": "LEVALLOIS SC",
-     "points": 10,
-     "joues": 5,
-     "gagnes": 3,
-     "nuls": 0,
-     "perdus": 2,
-     "bp": 109,
-     "bc": 102,
-     "diff": 7,
-     "nous": false
-    },
-    {
-     "place": 4,
-     "equipe": "ENT PARIS GALAXY NORD 3",
-     "points": 9,
-     "joues": 5,
-     "gagnes": 2,
-     "nuls": 0,
-     "perdus": 3,
-     "bp": 122,
-     "bc": 140,
-     "diff": -18,
-     "nous": false
-    },
-    {
-     "place": 5,
-     "equipe": "STADE FRANCAIS",
-     "points": 7,
-     "joues": 5,
-     "gagnes": 1,
-     "nuls": 0,
-     "perdus": 4,
-     "bp": 71,
-     "bc": 167,
-     "diff": -96,
-     "nous": false
-    },
-    {
-     "place": 6,
-     "equipe": "CLAMART HB",
-     "points": 5,
-     "joues": 5,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 5,
-     "bp": 66,
-     "bc": 159,
-     "diff": -93,
-     "nous": true
-    }
-   ],
+   "phase": "U18F - 2E PHASE 92-75",
+   "poule": "HONNEUR",
+   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/equipe-2242649/",
+   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-202502/classements/",
+   "classement": null,
    "matchs": [
     {
      "id": "2739597",
@@ -5810,9 +5731,9 @@
     },
     {
      "id": "2799784",
-     "date": null,
+     "date": "2026-12-06T11:30:00+01:00",
      "journee": 1,
-     "domicile": false,
+     "domicile": true,
      "adversaire": "ISSY-PARIS HAND 2",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2017-07-03-161d0d1a-c15f-4ebf-b0ea-0ef9cca2d027.webp",
      "score_nous": null,
@@ -5821,7 +5742,11 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-202502/rencontre-2799784/",
-     "feuille_de_match": null
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     }
     },
     {
      "id": "2799787",
@@ -5938,8 +5863,6 @@
     "bc": 159
    },
    "forme": "DDDDD",
-   "place": 6,
-   "nb_equipes": 6,
    "collectif": "u18-f"
   },
   {
