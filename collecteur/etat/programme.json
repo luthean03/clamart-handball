@@ -415,10 +415,10 @@
   },
   "u18-f:2799784": {
    "adversaire": "ISSY-PARIS HAND 2",
-   "date": null,
-   "domicile": false,
+   "date": "2026-12-06T11:30:00+01:00",
+   "domicile": true,
    "equipe_id": "33458-clamart-hb",
-   "salle": null
+   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u18-f:2799787": {
    "adversaire": "ENT VALLEE SUD 92 2",
