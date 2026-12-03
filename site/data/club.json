@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-02T16:27:18+00:00",
+ "mis_a_jour": "2026-12-03T04:56:28+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -5750,7 +5750,7 @@
     },
     {
      "id": "2799787",
-     "date": null,
+     "date": "2026-12-12T14:30:00+01:00",
      "journee": 2,
      "domicile": true,
      "adversaire": "ENT VALLEE SUD 92 2",
@@ -5761,7 +5761,11 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-202502/rencontre-2799787/",
-     "feuille_de_match": null
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     }
     },
     {
      "id": "2799792",
