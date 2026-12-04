@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-04T19:28:50+00:00",
+ "mis_a_jour": "2026-12-04T22:45:41+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -4268,6 +4268,32 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "HBC ANTONY",
+     "points": 3,
+     "joues": 1,
+     "gagnes": 1,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 28,
+     "bc": 25,
+     "diff": 3,
+     "nous": false
+    },
+    {
+     "place": 2,
+     "equipe": "CLAMART HB",
+     "points": 1,
+     "joues": 1,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 1,
+     "bp": 25,
+     "bc": 28,
+     "diff": -3,
+     "nous": true
+    },
+    {
+     "place": 3,
      "equipe": "ASV CHATENAY-MALABRY",
      "points": 0,
      "joues": 0,
@@ -4278,32 +4304,6 @@
      "bc": 0,
      "diff": 0,
      "nous": false
-    },
-    {
-     "place": 2,
-     "equipe": "HBC ANTONY",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
-     "nous": false
-    },
-    {
-     "place": 3,
-     "equipe": "CLAMART HB",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
-     "nous": true
     }
    ],
    "matchs": [
@@ -4314,17 +4314,151 @@
      "domicile": true,
      "adversaire": "HBC ANTONY",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2022-04-07-60ca4fca-c6bc-4816-a6f1-9a8beb1eade5.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 25,
+     "score_eux": 28,
+     "mt_nous": 11,
+     "mt_eux": 12,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/loisirs-de-16-ans-mixte-33711/poule-200424/rencontre-2780044/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/H/A/WAHAUTD.pdf",
      "salle": {
       "nom": "GYMNASE DU PETIT CLAMART",
       "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "J. Gouze",
+       "numero": 31,
+       "buts": 6
+      },
+      {
+       "joueur": "J. Desroc",
+       "numero": 25,
+       "buts": 4
+      },
+      {
+       "joueur": "M. Combe (nee Dierick)",
+       "numero": 22,
+       "buts": 4
+      },
+      {
+       "joueur": "Y. Hariz",
+       "numero": 13,
+       "buts": 3
+      },
+      {
+       "joueur": "J. Petit",
+       "numero": 27,
+       "buts": 2
+      },
+      {
+       "joueur": "L. Gabriel",
+       "numero": 26,
+       "buts": 2
+      },
+      {
+       "joueur": "X. Gilbert",
+       "numero": 24,
+       "buts": 2
+      },
+      {
+       "joueur": "B. Barnabe",
+       "numero": 30,
+       "buts": 1
+      },
+      {
+       "joueur": "J. Rilcy",
+       "numero": 32,
+       "buts": 1
+      },
+      {
+       "joueur": "F. Denis",
+       "numero": 94,
+       "buts": 0
+      },
+      {
+       "joueur": "F. El Baati",
+       "numero": 35,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Abbas",
+       "numero": 28,
+       "buts": 0
+      },
+      {
+       "joueur": "T. Bouhrizi",
+       "numero": 36,
+       "buts": 0
+      },
+      {
+       "joueur": "T. Martinez",
+       "numero": 29,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "N. Gal",
+       "numero": 8,
+       "buts": 5
+      },
+      {
+       "joueur": "C. Menguy",
+       "numero": 12,
+       "buts": 4
+      },
+      {
+       "joueur": "O. Dequeant",
+       "numero": 22,
+       "buts": 4
+      },
+      {
+       "joueur": "G. Le Motte",
+       "numero": 10,
+       "buts": 3
+      },
+      {
+       "joueur": "K. Djaha",
+       "numero": 23,
+       "buts": 3
+      },
+      {
+       "joueur": "L. Loyer",
+       "numero": 3,
+       "buts": 2
+      },
+      {
+       "joueur": "M. Breden",
+       "numero": 5,
+       "buts": 2
+      },
+      {
+       "joueur": "V. Cretois",
+       "numero": 15,
+       "buts": 2
+      },
+      {
+       "joueur": "E. Leuenberger",
+       "numero": 14,
+       "buts": 1
+      },
+      {
+       "joueur": "G. Etchepareborde",
+       "numero": 11,
+       "buts": 1
+      },
+      {
+       "joueur": "V. Dequeant",
+       "numero": 2,
+       "buts": 1
+      },
+      {
+       "joueur": "S. Costard",
+       "numero": 9,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2780043",
@@ -4347,15 +4481,15 @@
     }
    ],
    "bilan": {
-    "joues": 0,
+    "joues": 1,
     "victoires": 0,
     "nuls": 0,
-    "defaites": 0,
-    "bp": 0,
-    "bc": 0
+    "defaites": 1,
+    "bp": 25,
+    "bc": 28
    },
-   "forme": "",
-   "place": 3,
+   "forme": "D",
+   "place": 2,
    "nb_equipes": 3,
    "collectif": "seniors-mixte"
   },
