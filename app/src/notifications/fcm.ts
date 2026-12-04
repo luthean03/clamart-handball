@@ -1,7 +1,7 @@
 import { getApp } from '@react-native-firebase/app';
 import {
-  getInitialNotification, getMessaging, onMessage, onNotificationOpenedApp, subscribeToTopic, unsubscribeFromTopic,
-  type RemoteMessage,
+  getInitialNotification, getMessaging, hasPermission, onMessage, onNotificationOpenedApp, requestPermission,
+  subscribeToTopic, unsubscribeFromTopic, type RemoteMessage,
 } from '@react-native-firebase/messaging';
 import { PermissionsAndroid, Platform } from 'react-native';
 import type { Autorisation } from './sujets';
@@ -28,12 +28,17 @@ export const clientFcm: ClientSujets = {
 const PERMISSION = 'android.permission.POST_NOTIFICATIONS' as const;
 const exigeAutorisation = () => Platform.OS === 'android' && Number(Platform.Version) >= 33;
 
+// iOS : l'autorisation passe par Firebase (-1 pas encore demandée, 0 refusée ; 1, 2, 3 accordée, même provisoire).
+const depuisIos = (statut: number): Autorisation => (statut < 0 ? 'inconnue' : statut === 0 ? 'refusee' : 'accordee');
+
 export async function lireAutorisation(): Promise<Autorisation> {
+  if (Platform.OS === 'ios') return depuisIos(await hasPermission(messagerie()));
   if (!exigeAutorisation()) return 'accordee';
   return (await PermissionsAndroid.check(PERMISSION)) ? 'accordee' : 'inconnue';
 }
 
 export async function demanderAutorisation(): Promise<Autorisation> {
+  if (Platform.OS === 'ios') return depuisIos(await requestPermission(messagerie()));
   if (!exigeAutorisation()) return 'accordee';
   const r = await PermissionsAndroid.request(PERMISSION);
   return r === PermissionsAndroid.RESULTS.GRANTED ? 'accordee' : 'refusee';

@@ -6,6 +6,18 @@
     "orientation": "portrait",
     "icon": "./assets/icone/icone.png",
     "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "fr.clamarthandball.app",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "supportsTablet": false,
+      "entitlements": {
+        "aps-environment": "development"
+      },
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "UIBackgroundModes": ["remote-notification"]
+      }
+    },
     "android": {
       "package": "fr.clamarthandball.app",
       "googleServicesFile": "./google-services.json",

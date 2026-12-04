@@ -1,6 +1,6 @@
 import { Linking, StyleSheet, View } from 'react-native';
 import { Button, Icon, Text } from 'react-native-paper';
-import { URL_PLAY_STORE } from '../config';
+import { avecMagasin, URL_PLAY_STORE } from '../config';
 import { donneesAnciennes, jourLocal, libelleJour, libelleMiseAJour } from '../donnees/dates';
 import { useThemeClub } from '../theme/theme';
 import { CONTENU_BOUTON } from './commun';
@@ -25,9 +25,11 @@ export function BandeauEtat({ majRequise, horsLigne, miseAJour, maintenant }: Pr
             Une nouvelle version de l'app est nécessaire pour voir les derniers résultats.
           </Text>
         </View>
-        <Button mode="contained" contentStyle={CONTENU_BOUTON} style={styles.bouton} onPress={() => Linking.openURL(URL_PLAY_STORE).catch(() => {})}>
-          Mettre à jour
-        </Button>
+        {avecMagasin() ? (
+          <Button mode="contained" contentStyle={CONTENU_BOUTON} style={styles.bouton} onPress={() => Linking.openURL(URL_PLAY_STORE).catch(() => {})}>
+            Mettre à jour
+          </Button>
+        ) : null}
       </View>
     );
   }

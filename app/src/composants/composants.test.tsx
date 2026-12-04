@@ -1,6 +1,6 @@
 import { fireEvent, screen, within } from '@testing-library/react-native';
 import { useState } from 'react';
-import { Linking, Pressable, StyleSheet } from 'react-native';
+import { Linking, Platform, Pressable, StyleSheet } from 'react-native';
 import { club, MAR_SOIR } from '../../test/donnees';
 import { contenuDuBouton } from '../../test/boutons';
 import { rendu } from '../../test/rendu';
@@ -14,6 +14,12 @@ import { LigneMatch } from './LigneMatch';
 import { Forme } from './PastilleResultat';
 
 const m = (id: string) => matchParId(club, id)!;
+
+// Jest simule iOS par défaut ; les tests du Play Store se placent sur Android.
+const OS_DE_JEST = Platform.OS;
+const surOs = (nom: string) => Object.defineProperty(Platform, 'OS', { value: nom, configurable: true });
+beforeEach(() => surOs('android'));
+afterAll(() => surOs(OS_DE_JEST));
 
 test('ligne d’un match joué à domicile', () => {
   const onPress = jest.fn();
@@ -161,6 +167,24 @@ test('état sans données : chargement, erreur réseau, nouvelle version', () =>
   expect(screen.getByText("Une nouvelle version de l'app est nécessaire")).toBeOnTheScreen();
   fireEvent.press(screen.getByText('Mettre à jour'));
   expect(ouvrir).toHaveBeenCalledWith('market://details?id=fr.clamarthandball.app');
+});
+
+// iOS : l'app n'est sur aucun magasin, aucun bouton n'envoie vers le Play Store.
+describe('iOS : nouvelle version nécessaire, sans lien vers un magasin', () => {
+  beforeEach(() => surOs('ios'));
+
+  test('bandeau', () => {
+    rendu(<BandeauEtat majRequise horsLigne={false} miseAJour={club.mis_a_jour} maintenant={MAR_SOIR} />);
+    expect(screen.getByText("Une nouvelle version de l'app est nécessaire pour voir les derniers résultats.")).toBeOnTheScreen();
+    expect(screen.queryByText('Mettre à jour')).toBeNull();
+  });
+
+  test('état sans données', () => {
+    rendu(<EtatSansDonnees chargement={false} erreur={Object.assign(new Error('x'), { name: 'SchemaInconnu' })} reessayer={jest.fn()} />);
+    expect(screen.getByText('Le format des résultats a changé. Installez la dernière version de l’app.')).toBeOnTheScreen();
+    expect(screen.queryByText(/Play Store/)).toBeNull();
+    expect(screen.queryByText('Mettre à jour')).toBeNull();
+  });
 });
 
 test('les boutons de l’état sans données ont une zone tactile d’au moins 48 dp', () => {

@@ -1,4 +1,5 @@
 import Constants from 'expo-constants';
+import { Platform } from 'react-native';
 
 const extra = (Constants.expoConfig?.extra ?? {}) as { urlDonnees?: string };
 
@@ -9,3 +10,5 @@ export const URL_AGENDAS: string = URL_DONNEES.replace(/club\.json$/, 'agenda/')
 export const VERSION_SCHEMA_MIN = 2;
 export const VERSION_SCHEMA_MAX = 3;
 export const URL_PLAY_STORE = 'market://details?id=fr.clamarthandball.app';
+/** Seule Android a un magasin (Play Store) ; sur iOS, l'app est installée hors App Store : pas de bouton « Mettre à jour ». */
+export const avecMagasin = () => Platform.OS === 'android';
