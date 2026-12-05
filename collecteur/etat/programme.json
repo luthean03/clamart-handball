@@ -447,13 +447,6 @@
    "domicile": false,
    "equipe_id": "33458-clamart-hb",
    "salle": null
-  },
-  "u18-m:2799533": {
-   "adversaire": "PARIS UC 2",
-   "date": "2026-12-05T18:00:00+01:00",
-   "domicile": true,
-   "equipe_id": "33470-clamart-hb",
-   "salle": "GYMNASE DU PETIT CLAMART"
   }
  },
  "saison": "2026-2027"
