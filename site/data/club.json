@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-05T17:31:05+00:00",
+ "mis_a_jour": "2026-12-05T18:59:22+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -11332,27 +11332,27 @@
     {
      "place": 4,
      "equipe": "ASV CHATENAY-MALABRY 2",
-     "points": 6,
-     "joues": 5,
-     "gagnes": 0,
+     "points": 9,
+     "joues": 6,
+     "gagnes": 1,
      "nuls": 1,
      "perdus": 4,
-     "bp": 28,
-     "bc": 114,
-     "diff": -86,
+     "bp": 42,
+     "bc": 121,
+     "diff": -79,
      "nous": false
     },
     {
      "place": 5,
      "equipe": "CLAMART HANDBALL 3",
-     "points": 3,
-     "joues": 3,
+     "points": 4,
+     "joues": 4,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 3,
-     "bp": 15,
-     "bc": 73,
-     "diff": -58,
+     "perdus": 4,
+     "bp": 22,
+     "bc": 87,
+     "diff": -65,
      "nous": true
     }
    ],
@@ -11737,17 +11737,111 @@
      "domicile": false,
      "adversaire": "ASV CHATENAY-MALABRY 2",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2025-08-26-02177cee-189e-43af-b703-2b199cafe7c3.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 7,
+     "score_eux": 14,
+     "mt_nous": 7,
+     "mt_eux": 14,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixte-33056/poule-195628/rencontre-2711008/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVUGQ.pdf",
      "salle": {
       "nom": "LEONARD-DE-VINCI",
       "adresse": "1 AVENUE LEONARD-DE-VINCI 92290 CHATENAY MALABRY"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "T. Rioult",
+       "numero": 22,
+       "buts": 6
+      },
+      {
+       "joueur": "T. Toty",
+       "numero": 18,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Aberkane",
+       "numero": 64,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Chaouch",
+       "numero": 21,
+       "buts": 0
+      },
+      {
+       "joueur": "I. Chehboun",
+       "numero": 45,
+       "buts": 0
+      },
+      {
+       "joueur": "I. Seraline",
+       "numero": 36,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Zarrad",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Farhat",
+       "numero": 84,
+       "buts": 0
+      },
+      {
+       "joueur": "T. Plotton",
+       "numero": 24,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "J. Ben Nejma",
+       "numero": 24,
+       "buts": 4
+      },
+      {
+       "joueur": "L. Launois",
+       "numero": 6,
+       "buts": 2
+      },
+      {
+       "joueur": "N. Hanocq Protois",
+       "numero": 5,
+       "buts": 2
+      },
+      {
+       "joueur": "D. Bonte",
+       "numero": 2,
+       "buts": 1
+      },
+      {
+       "joueur": "F. Ben Bouzid",
+       "numero": 32,
+       "buts": 1
+      },
+      {
+       "joueur": "L. Bonte",
+       "numero": 13,
+       "buts": 1
+      },
+      {
+       "joueur": "N. Ouarraou Ziani",
+       "numero": 4,
+       "buts": 1
+      },
+      {
+       "joueur": "S. Ndagijimana",
+       "numero": 7,
+       "buts": 1
+      },
+      {
+       "joueur": "T. Lardier",
+       "numero": 27,
+       "buts": 1
+      }
+     ]
     },
     {
      "id": "2711012",
@@ -11800,14 +11894,14 @@
     }
    ],
    "bilan": {
-    "joues": 3,
+    "joues": 4,
     "victoires": 0,
     "nuls": 0,
-    "defaites": 3,
-    "bp": 15,
-    "bc": 73
+    "defaites": 4,
+    "bp": 22,
+    "bc": 87
    },
-   "forme": "DDD",
+   "forme": "DDDD",
    "place": 5,
    "nb_equipes": 5,
    "collectif": "u11-mixte-3"
