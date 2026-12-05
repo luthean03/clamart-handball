@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-05T14:17:58+00:00",
+ "mis_a_jour": "2026-12-05T17:31:05+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -9392,6 +9392,19 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "STADE DE VANVES 1",
+     "points": 11,
+     "joues": 5,
+     "gagnes": 3,
+     "nuls": 0,
+     "perdus": 2,
+     "bp": 127,
+     "bc": 115,
+     "diff": 12,
+     "nous": false
+    },
+    {
+     "place": 2,
      "equipe": "AS MEUDON 1",
      "points": 10,
      "joues": 4,
@@ -9404,7 +9417,33 @@
      "nous": false
     },
     {
-     "place": 2,
+     "place": 3,
+     "equipe": "AC BOULOGNE-BILLANCOURT 2",
+     "points": 10,
+     "joues": 5,
+     "gagnes": 2,
+     "nuls": 1,
+     "perdus": 2,
+     "bp": 115,
+     "bc": 117,
+     "diff": -2,
+     "nous": false
+    },
+    {
+     "place": 4,
+     "equipe": "CLAMART HB",
+     "points": 9,
+     "joues": 5,
+     "gagnes": 2,
+     "nuls": 0,
+     "perdus": 3,
+     "bp": 96,
+     "bc": 125,
+     "diff": -29,
+     "nous": true
+    },
+    {
+     "place": 5,
      "equipe": "ES NANTERRE",
      "points": 9,
      "joues": 4,
@@ -9417,56 +9456,17 @@
      "nous": false
     },
     {
-     "place": 3,
-     "equipe": "AC BOULOGNE-BILLANCOURT 2",
-     "points": 9,
-     "joues": 4,
-     "gagnes": 2,
-     "nuls": 1,
-     "perdus": 1,
-     "bp": 95,
-     "bc": 89,
-     "diff": 6,
-     "nous": false
-    },
-    {
-     "place": 4,
-     "equipe": "STADE DE VANVES 1",
-     "points": 8,
-     "joues": 4,
-     "gagnes": 2,
-     "nuls": 0,
-     "perdus": 2,
-     "bp": 99,
-     "bc": 95,
-     "diff": 4,
-     "nous": false
-    },
-    {
-     "place": 5,
-     "equipe": "LEVALLOIS SC 2",
-     "points": 6,
-     "joues": 4,
-     "gagnes": 1,
-     "nuls": 0,
-     "perdus": 3,
-     "bp": 95,
-     "bc": 98,
-     "diff": -3,
-     "nous": false
-    },
-    {
      "place": 6,
-     "equipe": "CLAMART HB",
-     "points": 6,
-     "joues": 4,
+     "equipe": "LEVALLOIS SC 2",
+     "points": 7,
+     "joues": 5,
      "gagnes": 1,
      "nuls": 0,
-     "perdus": 3,
-     "bp": 67,
-     "bc": 105,
-     "diff": -38,
-     "nous": true
+     "perdus": 4,
+     "bp": 115,
+     "bc": 127,
+     "diff": -12,
+     "nous": false
     }
    ],
    "matchs": [
@@ -9858,8 +9858,100 @@
       "nom": "GYMNASE DU PETIT CLAMART",
       "adresse": "56 rue de la bourcilliere 92140 CLAMART"
      },
-     "buteurs": [],
-     "buteurs_adverses": []
+     "buteurs": [
+      {
+       "joueur": "T. Bigot",
+       "numero": 74,
+       "buts": 10
+      },
+      {
+       "joueur": "G. Gilbert  Duchesne",
+       "numero": 78,
+       "buts": 9
+      },
+      {
+       "joueur": "C. Genet Ardisson",
+       "numero": 77,
+       "buts": 6
+      },
+      {
+       "joueur": "O. Barbet Massin",
+       "numero": 80,
+       "buts": 1
+      },
+      {
+       "joueur": "O. Salazar",
+       "numero": 75,
+       "buts": 1
+      },
+      {
+       "joueur": "V. Luas",
+       "numero": 76,
+       "buts": 1
+      },
+      {
+       "joueur": "W. Kaddouri",
+       "numero": 73,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Chotteau",
+       "numero": 95,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "E. Marmuse-Fridlander",
+       "numero": 19,
+       "buts": 9
+      },
+      {
+       "joueur": "B. De Tudert",
+       "numero": 22,
+       "buts": 4
+      },
+      {
+       "joueur": "R. Chauvire Maljean",
+       "numero": 7,
+       "buts": 3
+      },
+      {
+       "joueur": "I. Hayotte Rallier",
+       "numero": 27,
+       "buts": 2
+      },
+      {
+       "joueur": "L. Bentoumi",
+       "numero": 50,
+       "buts": 2
+      },
+      {
+       "joueur": "A. Pages",
+       "numero": 32,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Colin",
+       "numero": 33,
+       "buts": 0
+      },
+      {
+       "joueur": "O. Pons Casillas Gil",
+       "numero": 14,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Lauret Poudroux",
+       "numero": 34,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Chicoyneau De Lavalette",
+       "numero": 43,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2758011",
@@ -9950,7 +10042,7 @@
     "bc": 125
    },
    "forme": "VDDDV",
-   "place": 6,
+   "place": 4,
    "nb_equipes": 6,
    "collectif": "u13-m"
   },
@@ -10598,28 +10690,28 @@
     },
     {
      "place": 4,
-     "equipe": "ISSY-PARIS HAND 2 (FILLES)",
-     "points": 5,
-     "joues": 5,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 5,
-     "bp": 17,
-     "bc": 116,
-     "diff": -99,
+     "equipe": "CHAVILLE HB 2",
+     "points": 7,
+     "joues": 4,
+     "gagnes": 1,
+     "nuls": 1,
+     "perdus": 2,
+     "bp": 57,
+     "bc": 47,
+     "diff": 10,
      "nous": false
     },
     {
      "place": 5,
-     "equipe": "CHAVILLE HB 2",
-     "points": 4,
-     "joues": 3,
+     "equipe": "ISSY-PARIS HAND 2 (FILLES)",
+     "points": 6,
+     "joues": 6,
      "gagnes": 0,
-     "nuls": 1,
-     "perdus": 2,
-     "bp": 42,
-     "bc": 44,
-     "diff": -2,
+     "nuls": 0,
+     "perdus": 6,
+     "bp": 20,
+     "bc": 131,
+     "diff": -111,
      "nous": false
     }
    ],
@@ -11737,41 +11829,41 @@
    "classement": [
     {
      "place": 1,
-     "equipe": "STADE DE VANVES",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
+     "equipe": "USM MALAKOFF 1",
+     "points": 6,
+     "joues": 2,
+     "gagnes": 2,
      "nuls": 0,
      "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
+     "bp": 29,
+     "bc": 17,
+     "diff": 12,
      "nous": false
     },
     {
      "place": 2,
-     "equipe": "USM MALAKOFF 1",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
+     "equipe": "STADE DE VANVES",
+     "points": 4,
+     "joues": 2,
+     "gagnes": 1,
      "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
+     "perdus": 1,
+     "bp": 29,
+     "bc": 22,
+     "diff": 7,
      "nous": false
     },
     {
      "place": 3,
      "equipe": "CLAMART HB 1",
-     "points": 0,
-     "joues": 0,
+     "points": 2,
+     "joues": 2,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
+     "perdus": 2,
+     "bp": 4,
+     "bc": 23,
+     "diff": -19,
      "nous": true
     }
    ],
@@ -11959,17 +12051,96 @@
      "domicile": false,
      "adversaire": "STADE DE VANVES",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-24-bcf5748f-5b09-4186-8acb-17c6370edc77.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 3,
+     "score_eux": 13,
+     "mt_nous": 0,
+     "mt_eux": 0,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u9-mixte-tournois-33687/poule-201500/rencontre-2792997/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/H/B/WAHBISB.pdf",
      "salle": {
       "nom": "GYMNASE DU PETIT CLAMART",
       "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "C. Scius Dutilleul",
+       "numero": 11,
+       "buts": 0
+      },
+      {
+       "joueur": "E. Dupouy",
+       "numero": 10,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Scius Dutilleul",
+       "numero": 12,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Khelifa",
+       "numero": 16,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Cospolite",
+       "numero": 13,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Nassoko",
+       "numero": 14,
+       "buts": 0
+      },
+      {
+       "joueur": "Y. Tiarti",
+       "numero": 15,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "A. Ben Slimane",
+       "numero": 6,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Matungulu",
+       "numero": 2,
+       "buts": 0
+      },
+      {
+       "joueur": "C. Szydlo",
+       "numero": 23,
+       "buts": 0
+      },
+      {
+       "joueur": "G. Cazaux",
+       "numero": 9,
+       "buts": 0
+      },
+      {
+       "joueur": "I. Jilibert",
+       "numero": 5,
+       "buts": 0
+      },
+      {
+       "joueur": "J. Roullier Echeverry",
+       "numero": 10,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Lecomte",
+       "numero": 12,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Rigaudeau",
+       "numero": 3,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2792998",
@@ -11978,28 +12149,112 @@
      "domicile": false,
      "adversaire": "USM MALAKOFF 1",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2021-02-09-98c8e193-a76e-49c7-9931-22d0a362cdbc.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 1,
+     "score_eux": 10,
+     "mt_nous": 0,
+     "mt_eux": 0,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u9-mixte-tournois-33687/poule-201500/rencontre-2792998/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/H/B/WAHBISC.pdf",
      "salle": {
       "nom": "GYMNASE DU PETIT CLAMART",
       "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "C. Scius Dutilleul",
+       "numero": 2,
+       "buts": 0
+      },
+      {
+       "joueur": "E. Dupouy",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Scius Dutilleul",
+       "numero": 4,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Khelifa",
+       "numero": 8,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Cospolite",
+       "numero": 5,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Nassoko",
+       "numero": 6,
+       "buts": 0
+      },
+      {
+       "joueur": "Y. Tiarti",
+       "numero": 7,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "A. Danjean",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Jardin Bellavary",
+       "numero": 6,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Tauthui",
+       "numero": 4,
+       "buts": 0
+      },
+      {
+       "joueur": "E. Morand Souchaud",
+       "numero": 5,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Icard",
+       "numero": 9,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Tilly",
+       "numero": 8,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Logerot",
+       "numero": 7,
+       "buts": 0
+      },
+      {
+       "joueur": "V. Godineau",
+       "numero": 2,
+       "buts": 0
+      },
+      {
+       "joueur": "W. Nguyen Pagnucco",
+       "numero": 3,
+       "buts": 0
+      }
+     ]
     }
    ],
    "bilan": {
-    "joues": 2,
+    "joues": 4,
     "victoires": 0,
     "nuls": 0,
-    "defaites": 2,
-    "bp": 9,
-    "bc": 32
+    "defaites": 4,
+    "bp": 13,
+    "bc": 55
    },
-   "forme": "DD",
+   "forme": "DDDD",
    "place": 3,
    "nb_equipes": 3,
    "collectif": "u9-mixte-1"
@@ -12021,41 +12276,41 @@
    "classement": [
     {
      "place": 1,
-     "equipe": "USM MALAKOFF 2",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
+     "equipe": "AS FONTENAY-AUX-ROSES 2",
+     "points": 6,
+     "joues": 2,
+     "gagnes": 2,
      "nuls": 0,
      "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
+     "bp": 28,
+     "bc": 3,
+     "diff": 25,
      "nous": false
     },
     {
      "place": 2,
-     "equipe": "AS FONTENAY-AUX-ROSES 2",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
+     "equipe": "USM MALAKOFF 2",
+     "points": 4,
+     "joues": 2,
+     "gagnes": 1,
      "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
+     "perdus": 1,
+     "bp": 17,
+     "bc": 15,
+     "diff": 2,
      "nous": false
     },
     {
      "place": 3,
      "equipe": "CLAMART HB 2",
-     "points": 0,
-     "joues": 0,
+     "points": 2,
+     "joues": 2,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
+     "perdus": 2,
+     "bp": 2,
+     "bc": 29,
+     "diff": -27,
      "nous": true
     }
    ],
@@ -12268,17 +12523,101 @@
      "domicile": false,
      "adversaire": "AS FONTENAY-AUX-ROSES 2",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2026-09-18-06b4d55f-daab-479d-8a51-95cfca4b6c09.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 0,
+     "score_eux": 15,
+     "mt_nous": 0,
+     "mt_eux": 0,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u9-mixte-tournois-33687/poule-201501/rencontre-2793000/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/H/B/WAHBISE.pdf",
      "salle": {
       "nom": "GYMNASE DU PETIT CLAMART",
       "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "A. Chotteau",
+       "numero": 5,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Chotteau",
+       "numero": 6,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Palmier",
+       "numero": 3,
+       "buts": 0
+      },
+      {
+       "joueur": "C. Nourry",
+       "numero": 2,
+       "buts": 0
+      },
+      {
+       "joueur": "E. Abdelhak",
+       "numero": 7,
+       "buts": 0
+      },
+      {
+       "joueur": "G. Lecomte",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "I. Wilson",
+       "numero": 4,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Cospolite",
+       "numero": 8,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "J. Favey",
+       "numero": 14,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Bonnivert",
+       "numero": 15,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Maxant",
+       "numero": 12,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Torreilles",
+       "numero": 3,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Trehel",
+       "numero": 5,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Abousalem",
+       "numero": 9,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Da Silva",
+       "numero": 13,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Abichid",
+       "numero": 11,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2793001",
@@ -12287,28 +12626,117 @@
      "domicile": false,
      "adversaire": "USM MALAKOFF 2",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2021-02-09-98c8e193-a76e-49c7-9931-22d0a362cdbc.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 2,
+     "score_eux": 14,
+     "mt_nous": 0,
+     "mt_eux": 0,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u9-mixte-tournois-33687/poule-201501/rencontre-2793001/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/H/B/WAHBISF.pdf",
      "salle": {
       "nom": "GYMNASE DU PETIT CLAMART",
       "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "A. Chotteau",
+       "numero": 6,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Chotteau",
+       "numero": 9,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Palmier",
+       "numero": 3,
+       "buts": 0
+      },
+      {
+       "joueur": "C. Nourry",
+       "numero": 2,
+       "buts": 0
+      },
+      {
+       "joueur": "E. Abdelhak",
+       "numero": 10,
+       "buts": 0
+      },
+      {
+       "joueur": "G. Lecomte",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "I. Wilson",
+       "numero": 4,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Cospolite",
+       "numero": 5,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "A. Astorg",
+       "numero": 2,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Budau",
+       "numero": 4,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Souabni",
+       "numero": 10,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Sternis",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "E. Bahhate",
+       "numero": 3,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Benmammar",
+       "numero": 7,
+       "buts": 0
+      },
+      {
+       "joueur": "L. D'Andrea Van Langhenhove",
+       "numero": 9,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Germanaz",
+       "numero": 8,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Logerot",
+       "numero": 5,
+       "buts": 0
+      }
+     ]
     }
    ],
    "bilan": {
-    "joues": 2,
+    "joues": 4,
     "victoires": 1,
     "nuls": 0,
-    "defaites": 1,
-    "bp": 17,
-    "bc": 11
+    "defaites": 3,
+    "bp": 19,
+    "bc": 40
    },
-   "forme": "VD",
+   "forme": "VDDD",
    "place": 3,
    "nb_equipes": 3,
    "collectif": "u9-mixte-2"
