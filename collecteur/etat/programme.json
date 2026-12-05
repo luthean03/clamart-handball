@@ -461,34 +461,6 @@
    "domicile": true,
    "equipe_id": "33470-clamart-hb",
    "salle": "GYMNASE DU PETIT CLAMART"
-  },
-  "u9-mixte-1:2792997": {
-   "adversaire": "STADE DE VANVES",
-   "date": "2026-12-05T15:00:00+01:00",
-   "domicile": false,
-   "equipe_id": "33687-clamart-hb-1",
-   "salle": "GYMNASE DU PETIT CLAMART"
-  },
-  "u9-mixte-1:2792998": {
-   "adversaire": "USM MALAKOFF 1",
-   "date": "2026-12-05T15:00:00+01:00",
-   "domicile": false,
-   "equipe_id": "33687-clamart-hb-1",
-   "salle": "GYMNASE DU PETIT CLAMART"
-  },
-  "u9-mixte-2:2793000": {
-   "adversaire": "AS FONTENAY-AUX-ROSES 2",
-   "date": "2026-12-05T15:00:00+01:00",
-   "domicile": false,
-   "equipe_id": "33687-clamart-hb-2",
-   "salle": "GYMNASE DU PETIT CLAMART"
-  },
-  "u9-mixte-2:2793001": {
-   "adversaire": "USM MALAKOFF 2",
-   "date": "2026-12-05T15:00:00+01:00",
-   "domicile": false,
-   "equipe_id": "33687-clamart-hb-2",
-   "salle": "GYMNASE DU PETIT CLAMART"
   }
  },
  "saison": "2026-2027"
