@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-06T01:55:20+00:00",
+ "mis_a_jour": "2026-12-06T14:21:58+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -187,14 +187,14 @@
     {
      "place": 2,
      "equipe": "AC BOULOGNE-BILLANCOURT 1B",
-     "points": 22,
-     "joues": 8,
+     "points": 23,
+     "joues": 9,
      "gagnes": 7,
      "nuls": 0,
-     "perdus": 1,
-     "bp": 199,
-     "bc": 178,
-     "diff": 21,
+     "perdus": 2,
+     "bp": 221,
+     "bc": 210,
+     "diff": 11,
      "nous": false
     },
     {
@@ -251,6 +251,19 @@
     },
     {
      "place": 7,
+     "equipe": "ENT SURESNES-NANTERRE",
+     "points": 13,
+     "joues": 8,
+     "gagnes": 3,
+     "nuls": 1,
+     "perdus": 4,
+     "bp": 162,
+     "bc": 184,
+     "diff": -22,
+     "nous": false
+    },
+    {
+     "place": 8,
      "equipe": "COM BAGNEUX",
      "points": 12,
      "joues": 7,
@@ -260,19 +273,6 @@
      "bp": 156,
      "bc": 157,
      "diff": -1,
-     "nous": false
-    },
-    {
-     "place": 8,
-     "equipe": "ENT SURESNES-NANTERRE",
-     "points": 10,
-     "joues": 7,
-     "gagnes": 2,
-     "nuls": 1,
-     "perdus": 4,
-     "bp": 130,
-     "bc": 162,
-     "diff": -32,
      "nous": false
     },
     {
@@ -4684,10 +4684,10 @@
    "niveau": "coupe-de-france",
    "categorie": "seniors",
    "genre": "F",
-   "phase": "CDF DEP FEM (2° TOUR)",
-   "poule": "2° TOUR",
-   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/coupe-de-france/coupe-de-france-caisse-d-epargne-departementale-feminine-2026-2027-33243/equipe-2222524/",
-   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/coupe-de-france/coupe-de-france-caisse-d-epargne-departementale-feminine-2026-2027-33243/poule-199600/classements/",
+   "phase": "CDF DEP FEM (3° TOUR)",
+   "poule": "TOURNOI 37",
+   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/coupe-de-france/coupe-de-france-caisse-d-epargne-departementale-feminine-2026-2027-33243/equipe-2240978/",
+   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/coupe-de-france/coupe-de-france-caisse-d-epargne-departementale-feminine-2026-2027-33243/poule-201972/classements/",
    "classement": null,
    "matchs": [
     {
@@ -4968,7 +4968,7 @@
     },
     {
      "id": "2797244",
-     "date": null,
+     "date": "2026-12-20T16:00:00+01:00",
      "journee": 1,
      "domicile": false,
      "adversaire": "AS POISSY HB",
@@ -4979,7 +4979,11 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/coupe-de-france/coupe-de-france-caisse-d-epargne-departementale-feminine-2026-2027-33243/poule-201972/rencontre-2797244/",
-     "feuille_de_match": null
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "HALLE DES SPORTS E BEAUREGARD",
+      "adresse": "76 , AVENUE BLANCHE DE CASTILLE 78300 POISSY"
+     }
     }
    ],
    "bilan": {
@@ -8192,18 +8196,31 @@
     {
      "place": 1,
      "equipe": "ENT RUEIL-PUTEAUX",
-     "points": 12,
-     "joues": 4,
-     "gagnes": 4,
+     "points": 15,
+     "joues": 5,
+     "gagnes": 5,
      "nuls": 0,
      "perdus": 0,
-     "bp": 96,
-     "bc": 47,
-     "diff": 49,
+     "bp": 113,
+     "bc": 54,
+     "diff": 59,
      "nous": false
     },
     {
      "place": 2,
+     "equipe": "USM MALAKOFF",
+     "points": 11,
+     "joues": 5,
+     "gagnes": 3,
+     "nuls": 0,
+     "perdus": 2,
+     "bp": 101,
+     "bc": 79,
+     "diff": 22,
+     "nous": false
+    },
+    {
+     "place": 3,
      "equipe": "ISSY-PARIS HAND 2",
      "points": 10,
      "joues": 4,
@@ -8216,29 +8233,16 @@
      "nous": false
     },
     {
-     "place": 3,
-     "equipe": "USM MALAKOFF",
-     "points": 8,
-     "joues": 4,
-     "gagnes": 2,
-     "nuls": 0,
-     "perdus": 2,
-     "bp": 76,
-     "bc": 76,
-     "diff": 0,
-     "nous": false
-    },
-    {
      "place": 4,
      "equipe": "STADE DE VANVES",
-     "points": 8,
-     "joues": 4,
+     "points": 9,
+     "joues": 5,
      "gagnes": 2,
      "nuls": 0,
-     "perdus": 2,
-     "bp": 80,
-     "bc": 56,
-     "diff": 24,
+     "perdus": 3,
+     "bp": 87,
+     "bc": 73,
+     "diff": 14,
      "nous": false
     },
     {
@@ -8257,14 +8261,14 @@
     {
      "place": 6,
      "equipe": "COURBEVOIE HB 2",
-     "points": 4,
-     "joues": 4,
+     "points": 5,
+     "joues": 5,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 4,
-     "bp": 17,
-     "bc": 101,
-     "diff": -84,
+     "perdus": 5,
+     "bp": 20,
+     "bc": 126,
+     "diff": -106,
      "nous": false
     }
    ],
@@ -10206,6 +10210,19 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "HBC ANTONY 2",
+     "points": 13,
+     "joues": 5,
+     "gagnes": 4,
+     "nuls": 0,
+     "perdus": 1,
+     "bp": 88,
+     "bc": 49,
+     "diff": 39,
+     "nous": false
+    },
+    {
+     "place": 2,
      "equipe": "CLAMART HANDBALL 1",
      "points": 12,
      "joues": 4,
@@ -10218,29 +10235,16 @@
      "nous": true
     },
     {
-     "place": 2,
-     "equipe": "HBC ANTONY 2",
-     "points": 10,
-     "joues": 4,
-     "gagnes": 3,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 66,
-     "bc": 34,
-     "diff": 32,
-     "nous": false
-    },
-    {
      "place": 3,
      "equipe": "USM MALAKOFF 3",
-     "points": 5,
-     "joues": 3,
+     "points": 6,
+     "joues": 4,
      "gagnes": 1,
      "nuls": 0,
-     "perdus": 2,
-     "bp": 20,
-     "bc": 60,
-     "diff": -40,
+     "perdus": 3,
+     "bp": 35,
+     "bc": 82,
+     "diff": -47,
      "nous": false
     },
     {
@@ -10773,7 +10777,7 @@
     "bc": 10
    },
    "forme": "VVVV",
-   "place": 1,
+   "place": 2,
    "nb_equipes": 4,
    "collectif": "u11-mixte-1"
   },
@@ -11449,27 +11453,27 @@
     {
      "place": 2,
      "equipe": "AC BOULOGNE-BILLANCOURT 3",
-     "points": 11,
-     "joues": 4,
-     "gagnes": 3,
+     "points": 14,
+     "joues": 5,
+     "gagnes": 4,
      "nuls": 1,
      "perdus": 0,
-     "bp": 101,
-     "bc": 31,
-     "diff": 70,
+     "bp": 124,
+     "bc": 34,
+     "diff": 90,
      "nous": false
     },
     {
      "place": 3,
      "equipe": "AS FONTENAY-AUX-ROSES 2",
-     "points": 10,
-     "joues": 5,
+     "points": 11,
+     "joues": 6,
      "gagnes": 2,
      "nuls": 1,
-     "perdus": 2,
-     "bp": 52,
-     "bc": 61,
-     "diff": -9,
+     "perdus": 3,
+     "bp": 55,
+     "bc": 84,
+     "diff": -29,
      "nous": false
     },
     {
