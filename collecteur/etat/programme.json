@@ -7,13 +7,6 @@
    "equipe_id": "33243-clamart-handball-1",
    "salle": "HALLE DES SPORTS E BEAUREGARD"
   },
-  "seniors-f-1b:2644490": {
-   "adversaire": "MARTIGUA SCL 1B",
-   "date": "2026-12-06T16:00:00+01:00",
-   "domicile": true,
-   "equipe_id": "32543-clamart-hb-1b",
-   "salle": "GYMNASE DU PETIT CLAMART"
-  },
   "seniors-f-1b:2644493": {
    "adversaire": "STADE DE VANVES 1B",
    "date": "2026-12-12T20:45:00+01:00",
@@ -245,13 +238,6 @@
    "equipe_id": "33056-clamart-handball-2",
    "salle": null
   },
-  "u11-f-2:2710054": {
-   "adversaire": "ISSY HBM 2",
-   "date": "2026-12-06T13:30:00+01:00",
-   "domicile": true,
-   "equipe_id": "33056-clamart-handball-2",
-   "salle": "GYMNASE DU PETIT CLAMART"
-  },
   "u11-f-2:2710055": {
    "adversaire": "COM BAGNEUX",
    "date": "2026-12-13T12:00:00+01:00",
@@ -306,13 +292,6 @@
    "date": "2026-12-13T10:00:00+01:00",
    "domicile": true,
    "equipe_id": "33056-clamart-handball-3",
-   "salle": "GYMNASE DU PETIT CLAMART"
-  },
-  "u13-f:2757753": {
-   "adversaire": "ISSY-PARIS HAND 2",
-   "date": "2026-12-06T14:45:00+01:00",
-   "domicile": true,
-   "equipe_id": "33624-clamart-hb",
    "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u13-f:2757756": {
@@ -384,13 +363,6 @@
    "domicile": false,
    "equipe_id": "33627-clamart-hb",
    "salle": null
-  },
-  "u18-f:2799784": {
-   "adversaire": "ISSY-PARIS HAND 2",
-   "date": "2026-12-06T11:30:00+01:00",
-   "domicile": true,
-   "equipe_id": "33458-clamart-hb",
-   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u18-f:2799787": {
    "adversaire": "ENT VALLEE SUD 92 2",
