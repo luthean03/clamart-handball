@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-06T14:21:58+00:00",
+ "mis_a_jour": "2026-12-06T17:28:36+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -1557,27 +1557,27 @@
     {
      "place": 6,
      "equipe": "PARIS SC 1D",
-     "points": 9,
-     "joues": 7,
-     "gagnes": 1,
+     "points": 12,
+     "joues": 8,
+     "gagnes": 2,
      "nuls": 0,
      "perdus": 6,
-     "bp": 153,
-     "bc": 184,
-     "diff": -31,
+     "bp": 177,
+     "bc": 194,
+     "diff": -17,
      "nous": false
     },
     {
      "place": 7,
      "equipe": "PARIS UC 1D",
-     "points": 7,
-     "joues": 7,
+     "points": 8,
+     "joues": 8,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 7,
-     "bp": 124,
-     "bc": 217,
-     "diff": -93,
+     "perdus": 8,
+     "bp": 134,
+     "bc": 241,
+     "diff": -107,
      "nous": false
     }
    ],
@@ -2596,6 +2596,32 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "SCUF 1B",
+     "points": 20,
+     "joues": 8,
+     "gagnes": 6,
+     "nuls": 0,
+     "perdus": 2,
+     "bp": 245,
+     "bc": 193,
+     "diff": 52,
+     "nous": false
+    },
+    {
+     "place": 2,
+     "equipe": "CLAMART HB",
+     "points": 19,
+     "joues": 7,
+     "gagnes": 6,
+     "nuls": 0,
+     "perdus": 1,
+     "bp": 202,
+     "bc": 159,
+     "diff": 43,
+     "nous": true
+    },
+    {
+     "place": 3,
      "equipe": "COURBEVOIE HB 1C",
      "points": 17,
      "joues": 7,
@@ -2606,32 +2632,6 @@
      "bc": 169,
      "diff": 16,
      "nous": false
-    },
-    {
-     "place": 2,
-     "equipe": "SCUF 1B",
-     "points": 17,
-     "joues": 7,
-     "gagnes": 5,
-     "nuls": 0,
-     "perdus": 2,
-     "bp": 212,
-     "bc": 172,
-     "diff": 40,
-     "nous": false
-    },
-    {
-     "place": 3,
-     "equipe": "CLAMART HB",
-     "points": 16,
-     "joues": 6,
-     "gagnes": 5,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 169,
-     "bc": 130,
-     "diff": 39,
-     "nous": true
     },
     {
      "place": 4,
@@ -2649,14 +2649,14 @@
     {
      "place": 5,
      "equipe": "MARTIGUA SCL 1B",
-     "points": 11,
-     "joues": 7,
+     "points": 12,
+     "joues": 8,
      "gagnes": 2,
      "nuls": 0,
-     "perdus": 5,
-     "bp": 177,
-     "bc": 205,
-     "diff": -28,
+     "perdus": 6,
+     "bp": 206,
+     "bc": 238,
+     "diff": -32,
      "nous": false
     },
     {
@@ -2675,14 +2675,14 @@
     {
      "place": 7,
      "equipe": "ISSY HBM 1C",
-     "points": 7,
-     "joues": 6,
+     "points": 8,
+     "joues": 7,
      "gagnes": 1,
      "nuls": 0,
-     "perdus": 5,
-     "bp": 115,
-     "bc": 160,
-     "diff": -45,
+     "perdus": 6,
+     "bp": 136,
+     "bc": 193,
+     "diff": -57,
      "nous": false
     }
    ],
@@ -3497,17 +3497,136 @@
      "domicile": false,
      "adversaire": "MARTIGUA SCL 1B",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2026-10-21-70a63cd3-5685-4f61-9ab4-9c79f9fe74a4.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 33,
+     "score_eux": 29,
+     "mt_nous": 16,
+     "mt_eux": 15,
+     "resultat": "V",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-masculins-division-2-territoriale-92-75-32546/poule-191113/rencontre-2673808/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/T/WAGTOUJ.pdf",
      "salle": {
       "nom": "HAUTPOUL",
       "adresse": "48 RUE D'HAUTPOUL 75019 PARIS 19e"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "C. Meyer",
+       "numero": 35,
+       "buts": 10
+      },
+      {
+       "joueur": "T. Soenen",
+       "numero": 3,
+       "buts": 7
+      },
+      {
+       "joueur": "D. Gomez",
+       "numero": 19,
+       "buts": 5
+      },
+      {
+       "joueur": "N. Nimri",
+       "numero": 5,
+       "buts": 3
+      },
+      {
+       "joueur": "Y. Escala",
+       "numero": 46,
+       "buts": 3
+      },
+      {
+       "joueur": "F. Bergeret",
+       "numero": 27,
+       "buts": 2
+      },
+      {
+       "joueur": "R. Arnaud",
+       "numero": 16,
+       "buts": 2
+      },
+      {
+       "joueur": "T. Gandon-Talouarn",
+       "numero": 20,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Rignault",
+       "numero": 40,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Grondin",
+       "numero": 99,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Nacto",
+       "numero": 1,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "M. Bouaziz",
+       "numero": 52,
+       "buts": 7
+      },
+      {
+       "joueur": "P. Merland",
+       "numero": 18,
+       "buts": 5
+      },
+      {
+       "joueur": "G. Pech",
+       "numero": 5,
+       "buts": 4
+      },
+      {
+       "joueur": "J. Beraud",
+       "numero": 53,
+       "buts": 4
+      },
+      {
+       "joueur": "D. Batty",
+       "numero": 12,
+       "buts": 3
+      },
+      {
+       "joueur": "G. Addad",
+       "numero": 69,
+       "buts": 3
+      },
+      {
+       "joueur": "P. Thirouin",
+       "numero": 9,
+       "buts": 2
+      },
+      {
+       "joueur": "H. Grente",
+       "numero": 64,
+       "buts": 1
+      },
+      {
+       "joueur": "F. Da Mota",
+       "numero": 83,
+       "buts": 0
+      },
+      {
+       "joueur": "L. De La Loge",
+       "numero": 33,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Vanden Borre",
+       "numero": 95,
+       "buts": 0
+      },
+      {
+       "joueur": "T. Coutant",
+       "numero": 4,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2673812",
@@ -3594,15 +3713,15 @@
     }
    ],
    "bilan": {
-    "joues": 6,
-    "victoires": 5,
+    "joues": 7,
+    "victoires": 6,
     "nuls": 0,
     "defaites": 1,
-    "bp": 169,
-    "bc": 130
+    "bp": 202,
+    "bc": 159
    },
-   "forme": "VVDVV",
-   "place": 3,
+   "forme": "VDVVV",
+   "place": 2,
    "nb_equipes": 7,
    "collectif": "seniors-m"
   },
@@ -9539,6 +9658,32 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "ES NANTERRE",
+     "points": 12,
+     "joues": 5,
+     "gagnes": 3,
+     "nuls": 1,
+     "perdus": 1,
+     "bp": 111,
+     "bc": 109,
+     "diff": 2,
+     "nous": false
+    },
+    {
+     "place": 2,
+     "equipe": "AS MEUDON 1",
+     "points": 11,
+     "joues": 5,
+     "gagnes": 3,
+     "nuls": 0,
+     "perdus": 2,
+     "bp": 122,
+     "bc": 93,
+     "diff": 29,
+     "nous": false
+    },
+    {
+     "place": 3,
      "equipe": "STADE DE VANVES 1",
      "points": 11,
      "joues": 5,
@@ -9551,20 +9696,7 @@
      "nous": false
     },
     {
-     "place": 2,
-     "equipe": "AS MEUDON 1",
-     "points": 10,
-     "joues": 4,
-     "gagnes": 3,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 107,
-     "bc": 73,
-     "diff": 34,
-     "nous": false
-    },
-    {
-     "place": 3,
+     "place": 4,
      "equipe": "AC BOULOGNE-BILLANCOURT 2",
      "points": 10,
      "joues": 5,
@@ -9577,7 +9709,7 @@
      "nous": false
     },
     {
-     "place": 4,
+     "place": 5,
      "equipe": "CLAMART HB",
      "points": 9,
      "joues": 5,
@@ -9588,19 +9720,6 @@
      "bc": 125,
      "diff": -29,
      "nous": true
-    },
-    {
-     "place": 5,
-     "equipe": "ES NANTERRE",
-     "points": 9,
-     "joues": 4,
-     "gagnes": 2,
-     "nuls": 1,
-     "perdus": 1,
-     "bp": 91,
-     "bc": 94,
-     "diff": -3,
-     "nous": false
     },
     {
      "place": 6,
@@ -10189,7 +10308,7 @@
     "bc": 125
    },
    "forme": "VDDDV",
-   "place": 4,
+   "place": 5,
    "nb_equipes": 6,
    "collectif": "u13-m"
   },
