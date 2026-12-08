@@ -163,10 +163,10 @@
   },
   "seniors-mixte:2748884": {
    "adversaire": "HB BOUGIVAL",
-   "date": null,
+   "date": "2027-01-08T21:00:00+01:00",
    "domicile": false,
    "equipe_id": "33562-clamart-hb",
-   "salle": null
+   "salle": "GEROME"
   },
   "seniors-mixte:2748887": {
    "adversaire": "VERSAILLES HBC (2)",
@@ -481,6 +481,62 @@
    "date": null,
    "domicile": false,
    "equipe_id": "33458-clamart-hb",
+   "salle": null
+  },
+  "u18-m:2801608": {
+   "adversaire": "CHAVILLE HB",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "33470-clamart-hb",
+   "salle": null
+  },
+  "u18-m:2801612": {
+   "adversaire": "CSM PUTEAUX 2",
+   "date": null,
+   "domicile": false,
+   "equipe_id": "33470-clamart-hb",
+   "salle": null
+  },
+  "u18-m:2801614": {
+   "adversaire": "ISSY HBM 2",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "33470-clamart-hb",
+   "salle": null
+  },
+  "u18-m:2801616": {
+   "adversaire": "HBC SURESNES 1",
+   "date": null,
+   "domicile": false,
+   "equipe_id": "33470-clamart-hb",
+   "salle": null
+  },
+  "u18-m:2801623": {
+   "adversaire": "CHAVILLE HB",
+   "date": null,
+   "domicile": false,
+   "equipe_id": "33470-clamart-hb",
+   "salle": null
+  },
+  "u18-m:2801627": {
+   "adversaire": "CSM PUTEAUX 2",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "33470-clamart-hb",
+   "salle": null
+  },
+  "u18-m:2801629": {
+   "adversaire": "ISSY HBM 2",
+   "date": null,
+   "domicile": false,
+   "equipe_id": "33470-clamart-hb",
+   "salle": null
+  },
+  "u18-m:2801631": {
+   "adversaire": "HBC SURESNES 1",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "33470-clamart-hb",
    "salle": null
   }
  },
