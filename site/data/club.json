@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-08T16:38:39+00:00",
+ "mis_a_jour": "2026-12-08T20:54:22+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -4584,6 +4584,25 @@
      ]
     },
     {
+     "id": "2748884",
+     "date": "2027-01-08T21:00:00+01:00",
+     "journee": 5,
+     "domicile": false,
+     "adversaire": "HB BOUGIVAL",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2016-07-01-5c3f7720-eb39-40f9-8f31-278625c2b6e7.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/loisirs-mixtes-33562/poule-198945/rencontre-2748884/",
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "GEROME",
+      "adresse": "26  BIS, ROUTE DE LOUVECIENNES 78380 BOUGIVAL"
+     }
+    },
+    {
      "id": "2748918",
      "date": "2027-05-25T20:45:00+02:00",
      "journee": 14,
@@ -4601,21 +4620,6 @@
       "nom": "GERARD PHILIPPE",
       "adresse": "RUE GERARD PHILIPPE 78210 ST CYR L ECOLE"
      }
-    },
-    {
-     "id": "2748884",
-     "date": null,
-     "journee": 5,
-     "domicile": false,
-     "adversaire": "HB BOUGIVAL",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2016-07-01-5c3f7720-eb39-40f9-8f31-278625c2b6e7.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/loisirs-mixtes-33562/poule-198945/rencontre-2748884/",
-     "feuille_de_match": null
     },
     {
      "id": "2748887",
@@ -7197,6 +7201,126 @@
        "buts": 0
       }
      ]
+    },
+    {
+     "id": "2801608",
+     "date": null,
+     "journee": 1,
+     "domicile": true,
+     "adversaire": "CHAVILLE HB",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2021-01-29-a6059403-17bc-4740-bf36-5a8c058927b3.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202820/rencontre-2801608/",
+     "feuille_de_match": null
+    },
+    {
+     "id": "2801612",
+     "date": null,
+     "journee": 2,
+     "domicile": false,
+     "adversaire": "CSM PUTEAUX 2",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2021-02-09-37ceda57-82f6-4992-b093-2e0bf1726d70.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202820/rencontre-2801612/",
+     "feuille_de_match": null
+    },
+    {
+     "id": "2801614",
+     "date": null,
+     "journee": 3,
+     "domicile": true,
+     "adversaire": "ISSY HBM 2",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-04-24-b05ba594-9c4d-4a0d-a5ba-7fbb6f21a3a8.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202820/rencontre-2801614/",
+     "feuille_de_match": null
+    },
+    {
+     "id": "2801616",
+     "date": null,
+     "journee": 4,
+     "domicile": false,
+     "adversaire": "HBC SURESNES 1",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2023-08-04-5aa158bc-d6d3-4acc-8a56-4a06006ae5a5.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202820/rencontre-2801616/",
+     "feuille_de_match": null
+    },
+    {
+     "id": "2801623",
+     "date": null,
+     "journee": 6,
+     "domicile": false,
+     "adversaire": "CHAVILLE HB",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2021-01-29-a6059403-17bc-4740-bf36-5a8c058927b3.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202820/rencontre-2801623/",
+     "feuille_de_match": null
+    },
+    {
+     "id": "2801627",
+     "date": null,
+     "journee": 7,
+     "domicile": true,
+     "adversaire": "CSM PUTEAUX 2",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2021-02-09-37ceda57-82f6-4992-b093-2e0bf1726d70.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202820/rencontre-2801627/",
+     "feuille_de_match": null
+    },
+    {
+     "id": "2801629",
+     "date": null,
+     "journee": 8,
+     "domicile": false,
+     "adversaire": "ISSY HBM 2",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-04-24-b05ba594-9c4d-4a0d-a5ba-7fbb6f21a3a8.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202820/rencontre-2801629/",
+     "feuille_de_match": null
+    },
+    {
+     "id": "2801631",
+     "date": null,
+     "journee": 9,
+     "domicile": true,
+     "adversaire": "HBC SURESNES 1",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2023-08-04-5aa158bc-d6d3-4acc-8a56-4a06006ae5a5.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202820/rencontre-2801631/",
+     "feuille_de_match": null
     }
    ],
    "bilan": {
