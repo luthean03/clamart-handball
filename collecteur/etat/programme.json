@@ -366,10 +366,10 @@
   },
   "u15-m:2801299": {
    "adversaire": "MARTIGUA SCL",
-   "date": null,
+   "date": "2026-12-12T14:30:00+01:00",
    "domicile": false,
    "equipe_id": "33472-clamart-hb",
-   "salle": null
+   "salle": "HAUTPOUL"
   },
   "u15-m:2801302": {
    "adversaire": "STADE FRANCAIS",
@@ -485,10 +485,10 @@
   },
   "u18-m:2801608": {
    "adversaire": "CHAVILLE HB",
-   "date": null,
+   "date": "2026-12-12T18:30:00+01:00",
    "domicile": true,
    "equipe_id": "33470-clamart-hb",
-   "salle": null
+   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u18-m:2801612": {
    "adversaire": "CSM PUTEAUX 2",
