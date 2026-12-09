@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-09T18:55:04+00:00",
+ "mis_a_jour": "2026-12-09T23:43:35+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -4108,6 +4108,45 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "AS ST-CYR/FONTENAY HB 78 (2)",
+     "points": 7,
+     "joues": 3,
+     "gagnes": 1,
+     "nuls": 2,
+     "perdus": 0,
+     "bp": 54,
+     "bc": 42,
+     "diff": 12,
+     "nous": false
+    },
+    {
+     "place": 2,
+     "equipe": "HB BOUGIVAL",
+     "points": 7,
+     "joues": 3,
+     "gagnes": 1,
+     "nuls": 2,
+     "perdus": 0,
+     "bp": 48,
+     "bc": 36,
+     "diff": 12,
+     "nous": false
+    },
+    {
+     "place": 3,
+     "equipe": "CELLOIS HB",
+     "points": 7,
+     "joues": 4,
+     "gagnes": 0,
+     "nuls": 3,
+     "perdus": 1,
+     "bp": 52,
+     "bc": 64,
+     "diff": -12,
+     "nous": false
+    },
+    {
+     "place": 4,
      "equipe": "CLAMART HB",
      "points": 6,
      "joues": 3,
@@ -4120,33 +4159,7 @@
      "nous": true
     },
     {
-     "place": 2,
-     "equipe": "HBC LES LIONS DE LA MAULDRE",
-     "points": 6,
-     "joues": 3,
-     "gagnes": 0,
-     "nuls": 3,
-     "perdus": 0,
-     "bp": 30,
-     "bc": 30,
-     "diff": 0,
-     "nous": false
-    },
-    {
-     "place": 3,
-     "equipe": "CELLOIS HB",
-     "points": 6,
-     "joues": 3,
-     "gagnes": 0,
-     "nuls": 3,
-     "perdus": 0,
-     "bp": 30,
-     "bc": 30,
-     "diff": 0,
-     "nous": false
-    },
-    {
-     "place": 4,
+     "place": 5,
      "equipe": "AS VOLTAIRE CHATENAY-MALABRY",
      "points": 6,
      "joues": 3,
@@ -4159,42 +4172,29 @@
      "nous": false
     },
     {
-     "place": 5,
-     "equipe": "HB BOUGIVAL",
-     "points": 4,
-     "joues": 2,
-     "gagnes": 0,
-     "nuls": 2,
-     "perdus": 0,
-     "bp": 20,
-     "bc": 20,
-     "diff": 0,
-     "nous": false
-    },
-    {
      "place": 6,
-     "equipe": "AS ST-CYR/FONTENAY HB 78 (2)",
-     "points": 4,
-     "joues": 2,
+     "equipe": "HBC LES LIONS DE LA MAULDRE",
+     "points": 6,
+     "joues": 3,
      "gagnes": 0,
-     "nuls": 2,
+     "nuls": 3,
      "perdus": 0,
-     "bp": 20,
-     "bc": 20,
+     "bp": 30,
+     "bc": 30,
      "diff": 0,
      "nous": false
     },
     {
      "place": 7,
      "equipe": "VERSAILLES HBC (2)",
-     "points": 4,
-     "joues": 2,
+     "points": 5,
+     "joues": 3,
      "gagnes": 0,
      "nuls": 2,
-     "perdus": 0,
-     "bp": 20,
-     "bc": 20,
-     "diff": 0,
+     "perdus": 1,
+     "bp": 36,
+     "bc": 48,
+     "diff": -12,
      "nous": false
     }
    ],
@@ -4736,7 +4736,7 @@
     "bc": 30
    },
    "forme": "NNN",
-   "place": 1,
+   "place": 4,
    "nb_equipes": 7,
    "collectif": "seniors-mixte"
   },
