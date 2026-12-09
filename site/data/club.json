@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-09T05:05:46+00:00",
+ "mis_a_jour": "2026-12-09T13:54:43+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -6436,38 +6436,11 @@
    "niveau": "departemental",
    "categorie": "U18",
    "genre": "M",
-   "phase": "U18M BARRAGES 92-75",
-   "poule": "MATCH 1",
-   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/equipe-2242056/",
-   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202434/classements/",
-   "classement": [
-    {
-     "place": 1,
-     "equipe": "PARIS UC 2",
-     "points": 3,
-     "joues": 1,
-     "gagnes": 1,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 36,
-     "bc": 31,
-     "diff": 5,
-     "nous": false
-    },
-    {
-     "place": 2,
-     "equipe": "CLAMART HB",
-     "points": 1,
-     "joues": 1,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 31,
-     "bc": 36,
-     "diff": -5,
-     "nous": true
-    }
-   ],
+   "phase": "U18M - 3E PHASE - CHAMPIONNAT 92-75",
+   "poule": "HONNEUR HAUTE",
+   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/equipe-2244174/",
+   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202820/classements/",
+   "classement": null,
    "matchs": [
     {
      "id": "2740452",
@@ -7204,7 +7177,7 @@
     },
     {
      "id": "2801608",
-     "date": null,
+     "date": "2026-12-12T18:30:00+01:00",
      "journee": 1,
      "domicile": true,
      "adversaire": "CHAVILLE HB",
@@ -7215,7 +7188,11 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202820/rencontre-2801608/",
-     "feuille_de_match": null
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     }
     },
     {
      "id": "2801612",
@@ -7332,8 +7309,6 @@
     "bc": 216
    },
    "forme": "DVDDD",
-   "place": 2,
-   "nb_equipes": 2,
    "collectif": "u18-m"
   },
   {
@@ -7346,90 +7321,11 @@
    "niveau": "departemental",
    "categorie": "U15",
    "genre": "M",
-   "phase": "U15M - 1RE PHASE - CHAMPIONNAT 92-75",
-   "poule": "NIVEAU BAS - POULE A",
-   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-championnat-92-75-33472/equipe-2207672/",
-   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-championnat-92-75-33472/poule-197963/classements/",
-   "classement": [
-    {
-     "place": 1,
-     "equipe": "RUEIL AC 3",
-     "points": 13,
-     "joues": 5,
-     "gagnes": 4,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 159,
-     "bc": 122,
-     "diff": 37,
-     "nous": false
-    },
-    {
-     "place": 2,
-     "equipe": "ENT FONTENAY-MALAKOFF 3",
-     "points": 12,
-     "joues": 4,
-     "gagnes": 4,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 121,
-     "bc": 75,
-     "diff": 46,
-     "nous": false
-    },
-    {
-     "place": 3,
-     "equipe": "PARIS ST-GERMAIN HB 4",
-     "points": 11,
-     "joues": 5,
-     "gagnes": 3,
-     "nuls": 0,
-     "perdus": 2,
-     "bp": 169,
-     "bc": 121,
-     "diff": 48,
-     "nous": false
-    },
-    {
-     "place": 4,
-     "equipe": "CLAMART HB",
-     "points": 9,
-     "joues": 5,
-     "gagnes": 2,
-     "nuls": 0,
-     "perdus": 3,
-     "bp": 110,
-     "bc": 137,
-     "diff": -27,
-     "nous": true
-    },
-    {
-     "place": 5,
-     "equipe": "ASNIERES HBC 3",
-     "points": 7,
-     "joues": 5,
-     "gagnes": 1,
-     "nuls": 0,
-     "perdus": 4,
-     "bp": 114,
-     "bc": 162,
-     "diff": -48,
-     "nous": false
-    },
-    {
-     "place": 6,
-     "equipe": "PARIS UC 3",
-     "points": 4,
-     "joues": 4,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 4,
-     "bp": 92,
-     "bc": 148,
-     "diff": -56,
-     "nous": false
-    }
-   ],
+   "phase": "U15M - 3E PHASE - CHAMPIONNAT 92-75",
+   "poule": "3E DIVISION HONNEUR",
+   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-championnat-92-75-33472/equipe-2244081/",
+   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-championnat-92-75-33472/poule-202802/classements/",
+   "classement": null,
    "matchs": [
     {
      "id": "2740592",
@@ -8003,7 +7899,7 @@
     },
     {
      "id": "2801299",
-     "date": null,
+     "date": "2026-12-12T14:30:00+01:00",
      "journee": 1,
      "domicile": false,
      "adversaire": "MARTIGUA SCL",
@@ -8014,7 +7910,11 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-championnat-92-75-33472/poule-202802/rencontre-2801299/",
-     "feuille_de_match": null
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "HAUTPOUL",
+      "adresse": "48 RUE D'HAUTPOUL 75019 PARIS 19e"
+     }
     },
     {
      "id": "2801302",
@@ -8161,8 +8061,6 @@
     "bc": 137
    },
    "forme": "VDDVD",
-   "place": 4,
-   "nb_equipes": 6,
    "collectif": "u15-m"
   },
   {
