@@ -36,7 +36,14 @@
     "plugins": [
       "expo-router",
       "expo-font",
-      "@react-native-firebase/app",
+      [
+        "@react-native-firebase/app",
+        {
+          "ios": {
+            "disableSPM": true
+          }
+        }
+      ],
       "expo-dev-client",
       [
         "expo-build-properties",
