@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-10T07:57:34+00:00",
+ "mis_a_jour": "2026-12-10T09:03:11+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -6440,7 +6440,73 @@
    "poule": "HONNEUR HAUTE",
    "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/equipe-2244174/",
    "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202820/classements/",
-   "classement": null,
+   "classement": [
+    {
+     "place": 1,
+     "equipe": "ISSY HBM 2",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
+     "nous": false
+    },
+    {
+     "place": 2,
+     "equipe": "HBC SURESNES 1",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
+     "nous": false
+    },
+    {
+     "place": 3,
+     "equipe": "CSM PUTEAUX 2",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
+     "nous": false
+    },
+    {
+     "place": 4,
+     "equipe": "CLAMART HB",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
+     "nous": true
+    },
+    {
+     "place": 5,
+     "equipe": "CHAVILLE HB",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
+     "nous": false
+    }
+   ],
    "matchs": [
     {
      "id": "2740452",
@@ -7309,6 +7375,8 @@
     "bc": 216
    },
    "forme": "DVDDD",
+   "place": 4,
+   "nb_equipes": 5,
    "collectif": "u18-m"
   },
   {
@@ -7325,7 +7393,86 @@
    "poule": "3E DIVISION HONNEUR",
    "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-championnat-92-75-33472/equipe-2244081/",
    "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-championnat-92-75-33472/poule-202802/classements/",
-   "classement": null,
+   "classement": [
+    {
+     "place": 1,
+     "equipe": "ES COLOMBIENNE 3",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
+     "nous": false
+    },
+    {
+     "place": 2,
+     "equipe": "STADE FRANCAIS",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
+     "nous": false
+    },
+    {
+     "place": 3,
+     "equipe": "HBC ANTONY 2",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
+     "nous": false
+    },
+    {
+     "place": 4,
+     "equipe": "MARTIGUA SCL",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
+     "nous": false
+    },
+    {
+     "place": 5,
+     "equipe": "CLAMART HB",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
+     "nous": true
+    },
+    {
+     "place": 6,
+     "equipe": "VAUCRESSON-GARCHES HB",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
+     "nous": false
+    }
+   ],
    "matchs": [
     {
      "id": "2740592",
@@ -8061,6 +8208,8 @@
     "bc": 137
    },
    "forme": "VDDVD",
+   "place": 5,
+   "nb_equipes": 6,
    "collectif": "u15-m"
   },
   {
