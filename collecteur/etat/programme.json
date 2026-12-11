@@ -511,6 +511,13 @@
    "equipe_id": "33470-clamart-hb",
    "salle": null
   },
+  "u18-m:2801619": {
+   "adversaire": "PARIS SC 2",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "33470-clamart-hb",
+   "salle": null
+  },
   "u18-m:2801623": {
    "adversaire": "CHAVILLE HB",
    "date": null,
@@ -536,6 +543,13 @@
    "adversaire": "HBC SURESNES 1",
    "date": null,
    "domicile": true,
+   "equipe_id": "33470-clamart-hb",
+   "salle": null
+  },
+  "u18-m:2801634": {
+   "adversaire": "PARIS SC 2",
+   "date": null,
+   "domicile": false,
    "equipe_id": "33470-clamart-hb",
    "salle": null
   }
