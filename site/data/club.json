@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-12T10:45:47+00:00",
+ "mis_a_jour": "2026-12-12T20:42:10+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -4108,6 +4108,19 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "AS VOLTAIRE CHATENAY-MALABRY",
+     "points": 9,
+     "joues": 4,
+     "gagnes": 1,
+     "nuls": 3,
+     "perdus": 0,
+     "bp": 56,
+     "bc": 50,
+     "diff": 6,
+     "nous": false
+    },
+    {
+     "place": 2,
      "equipe": "AS ST-CYR/FONTENAY HB 78 (2)",
      "points": 7,
      "joues": 3,
@@ -4120,20 +4133,20 @@
      "nous": false
     },
     {
-     "place": 2,
-     "equipe": "HB BOUGIVAL",
+     "place": 3,
+     "equipe": "HBC LES LIONS DE LA MAULDRE",
      "points": 7,
-     "joues": 3,
-     "gagnes": 1,
-     "nuls": 2,
-     "perdus": 0,
-     "bp": 48,
-     "bc": 36,
-     "diff": 12,
+     "joues": 4,
+     "gagnes": 0,
+     "nuls": 3,
+     "perdus": 1,
+     "bp": 50,
+     "bc": 56,
+     "diff": -6,
      "nous": false
     },
     {
-     "place": 3,
+     "place": 4,
      "equipe": "CELLOIS HB",
      "points": 7,
      "joues": 4,
@@ -4146,7 +4159,20 @@
      "nous": false
     },
     {
-     "place": 4,
+     "place": 5,
+     "equipe": "HB BOUGIVAL",
+     "points": 7,
+     "joues": 3,
+     "gagnes": 1,
+     "nuls": 2,
+     "perdus": 0,
+     "bp": 48,
+     "bc": 36,
+     "diff": 12,
+     "nous": false
+    },
+    {
+     "place": 6,
      "equipe": "CLAMART HB",
      "points": 6,
      "joues": 3,
@@ -4157,32 +4183,6 @@
      "bc": 30,
      "diff": 0,
      "nous": true
-    },
-    {
-     "place": 5,
-     "equipe": "AS VOLTAIRE CHATENAY-MALABRY",
-     "points": 6,
-     "joues": 3,
-     "gagnes": 0,
-     "nuls": 3,
-     "perdus": 0,
-     "bp": 30,
-     "bc": 30,
-     "diff": 0,
-     "nous": false
-    },
-    {
-     "place": 6,
-     "equipe": "HBC LES LIONS DE LA MAULDRE",
-     "points": 6,
-     "joues": 3,
-     "gagnes": 0,
-     "nuls": 3,
-     "perdus": 0,
-     "bp": 30,
-     "bc": 30,
-     "diff": 0,
-     "nous": false
     },
     {
      "place": 7,
@@ -4736,7 +4736,7 @@
     "bc": 30
    },
    "forme": "NNN",
-   "place": 4,
+   "place": 6,
    "nb_equipes": 7,
    "collectif": "seniors-mixte"
   },
@@ -5560,6 +5560,32 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "CLAMART HB",
+     "points": 4,
+     "joues": 2,
+     "gagnes": 1,
+     "nuls": 0,
+     "perdus": 1,
+     "bp": 47,
+     "bc": 46,
+     "diff": 1,
+     "nous": true
+    },
+    {
+     "place": 2,
+     "equipe": "ISSY-PARIS HAND 2",
+     "points": 4,
+     "joues": 2,
+     "gagnes": 1,
+     "nuls": 0,
+     "perdus": 1,
+     "bp": 65,
+     "bc": 65,
+     "diff": 0,
+     "nous": false
+    },
+    {
+     "place": 3,
      "equipe": "STADE FRANCAIS",
      "points": 3,
      "joues": 1,
@@ -5572,55 +5598,29 @@
      "nous": false
     },
     {
-     "place": 2,
-     "equipe": "CLAMART HB",
+     "place": 4,
+     "equipe": "ENT VALLEE SUD 92 2",
      "points": 3,
      "joues": 1,
      "gagnes": 1,
      "nuls": 0,
      "perdus": 0,
-     "bp": 28,
-     "bc": 25,
-     "diff": 3,
-     "nous": true
-    },
-    {
-     "place": 3,
-     "equipe": "ISSY-PARIS HAND 2",
-     "points": 1,
-     "joues": 1,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 25,
-     "bc": 28,
-     "diff": -3,
-     "nous": false
-    },
-    {
-     "place": 4,
-     "equipe": "COURBEVOIE HB",
-     "points": 1,
-     "joues": 1,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 19,
-     "bc": 37,
-     "diff": -18,
+     "bp": 21,
+     "bc": 19,
+     "diff": 2,
      "nous": false
     },
     {
      "place": 5,
-     "equipe": "ENT VALLEE SUD 92 2",
-     "points": 0,
-     "joues": 0,
+     "equipe": "COURBEVOIE HB",
+     "points": 2,
+     "joues": 2,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
+     "perdus": 2,
+     "bp": 56,
+     "bc": 77,
+     "diff": -21,
      "nous": false
     }
    ],
@@ -6310,17 +6310,116 @@
      "domicile": true,
      "adversaire": "ENT VALLEE SUD 92 2",
      "logo_adversaire": null,
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 19,
+     "score_eux": 21,
+     "mt_nous": 9,
+     "mt_eux": 9,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-202502/rencontre-2799787/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/H/B/WAHBXFD.pdf",
      "salle": {
       "nom": "GYMNASE DU PETIT CLAMART",
       "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "H. Bait",
+       "numero": 24,
+       "buts": 8
+      },
+      {
+       "joueur": "A. Sahi",
+       "numero": 17,
+       "buts": 5
+      },
+      {
+       "joueur": "A. Lefevre",
+       "numero": 23,
+       "buts": 3
+      },
+      {
+       "joueur": "A. Defaye",
+       "numero": 10,
+       "buts": 2
+      },
+      {
+       "joueur": "D. Nkombou",
+       "numero": 25,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Labia",
+       "numero": 16,
+       "buts": 0
+      },
+      {
+       "joueur": "H. Abdelouahed",
+       "numero": 26,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Diabate",
+       "numero": 29,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Hini",
+       "numero": 27,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "N. Biessy",
+       "numero": 15,
+       "buts": 8
+      },
+      {
+       "joueur": "B. Barchiche",
+       "numero": 2,
+       "buts": 5
+      },
+      {
+       "joueur": "J. Vong",
+       "numero": 14,
+       "buts": 5
+      },
+      {
+       "joueur": "C. Bardouillet",
+       "numero": 5,
+       "buts": 1
+      },
+      {
+       "joueur": "I. Sabas",
+       "numero": 18,
+       "buts": 1
+      },
+      {
+       "joueur": "S. Thernisien",
+       "numero": 3,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Basler",
+       "numero": 10,
+       "buts": 0
+      },
+      {
+       "joueur": "E. Gomet",
+       "numero": 17,
+       "buts": 0
+      },
+      {
+       "joueur": "E. Ladoire",
+       "numero": 11,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Traore",
+       "numero": 1,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2799792",
@@ -6414,15 +6513,15 @@
     }
    ],
    "bilan": {
-    "joues": 6,
+    "joues": 7,
     "victoires": 1,
     "nuls": 0,
-    "defaites": 5,
-    "bp": 94,
-    "bc": 184
+    "defaites": 6,
+    "bp": 113,
+    "bc": 205
    },
-   "forme": "DDDDV",
-   "place": 2,
+   "forme": "DDDVD",
+   "place": 1,
    "nb_equipes": 5,
    "collectif": "u18-f"
   },
@@ -7439,6 +7538,58 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "CLAMART HB",
+     "points": 3,
+     "joues": 1,
+     "gagnes": 1,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 38,
+     "bc": 28,
+     "diff": 10,
+     "nous": true
+    },
+    {
+     "place": 2,
+     "equipe": "HBC ANTONY 2",
+     "points": 3,
+     "joues": 1,
+     "gagnes": 1,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 41,
+     "bc": 40,
+     "diff": 1,
+     "nous": false
+    },
+    {
+     "place": 3,
+     "equipe": "VAUCRESSON-GARCHES HB",
+     "points": 1,
+     "joues": 1,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 1,
+     "bp": 40,
+     "bc": 41,
+     "diff": -1,
+     "nous": false
+    },
+    {
+     "place": 4,
+     "equipe": "MARTIGUA SCL",
+     "points": 1,
+     "joues": 1,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 1,
+     "bp": 28,
+     "bc": 38,
+     "diff": -10,
+     "nous": false
+    },
+    {
+     "place": 5,
      "equipe": "ES COLOMBIENNE 3",
      "points": 0,
      "joues": 0,
@@ -7451,60 +7602,8 @@
      "nous": false
     },
     {
-     "place": 2,
-     "equipe": "STADE FRANCAIS",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
-     "nous": false
-    },
-    {
-     "place": 3,
-     "equipe": "HBC ANTONY 2",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
-     "nous": false
-    },
-    {
-     "place": 4,
-     "equipe": "MARTIGUA SCL",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
-     "nous": false
-    },
-    {
-     "place": 5,
-     "equipe": "CLAMART HB",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
-     "nous": true
-    },
-    {
      "place": 6,
-     "equipe": "VAUCRESSON-GARCHES HB",
+     "equipe": "STADE FRANCAIS",
      "points": 0,
      "joues": 0,
      "gagnes": 0,
@@ -8094,17 +8193,96 @@
      "domicile": false,
      "adversaire": "MARTIGUA SCL",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2026-10-21-70a63cd3-5685-4f61-9ab4-9c79f9fe74a4.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 38,
+     "score_eux": 28,
+     "mt_nous": 19,
+     "mt_eux": 12,
+     "resultat": "V",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-championnat-92-75-33472/poule-202802/rencontre-2801299/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/H/C/WAHCBKE.pdf",
      "salle": {
       "nom": "HAUTPOUL",
       "adresse": "48 RUE D'HAUTPOUL 75019 PARIS 19e"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "M. Dumont",
+       "numero": 3,
+       "buts": 11
+      },
+      {
+       "joueur": "C. Thomas",
+       "numero": 8,
+       "buts": 10
+      },
+      {
+       "joueur": "M. Schiano",
+       "numero": 4,
+       "buts": 6
+      },
+      {
+       "joueur": "A. Hariz",
+       "numero": 92,
+       "buts": 5
+      },
+      {
+       "joueur": "H. Abbes",
+       "numero": 11,
+       "buts": 4
+      },
+      {
+       "joueur": "N. Agrinier",
+       "numero": 7,
+       "buts": 2
+      },
+      {
+       "joueur": "R. Blondeau",
+       "numero": 2,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Nortes",
+       "numero": 1,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "K. Cuyeu Lihau",
+       "numero": 23,
+       "buts": 13
+      },
+      {
+       "joueur": "T. Manier",
+       "numero": 36,
+       "buts": 6
+      },
+      {
+       "joueur": "M. Seron",
+       "numero": 24,
+       "buts": 4
+      },
+      {
+       "joueur": "R. Preaud",
+       "numero": 18,
+       "buts": 4
+      },
+      {
+       "joueur": "V. Blanco",
+       "numero": 33,
+       "buts": 1
+      },
+      {
+       "joueur": "C. Berriri",
+       "numero": 94,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Rios Clamens",
+       "numero": 6,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2801302",
@@ -8243,15 +8421,15 @@
     }
    ],
    "bilan": {
-    "joues": 5,
-    "victoires": 2,
+    "joues": 6,
+    "victoires": 3,
     "nuls": 0,
     "defaites": 3,
-    "bp": 110,
-    "bc": 137
+    "bp": 148,
+    "bc": 165
    },
-   "forme": "VDDVD",
-   "place": 5,
+   "forme": "DDVDV",
+   "place": 1,
    "nb_equipes": 6,
    "collectif": "u15-m"
   },
@@ -8975,14 +9153,14 @@
     {
      "place": 1,
      "equipe": "ENT RUEIL-PUTEAUX",
-     "points": 15,
-     "joues": 5,
-     "gagnes": 5,
+     "points": 18,
+     "joues": 6,
+     "gagnes": 6,
      "nuls": 0,
      "perdus": 0,
-     "bp": 113,
-     "bc": 54,
-     "diff": 59,
+     "bp": 135,
+     "bc": 67,
+     "diff": 68,
      "nous": false
     },
     {
@@ -9040,14 +9218,14 @@
     {
      "place": 6,
      "equipe": "COURBEVOIE HB 2",
-     "points": 5,
-     "joues": 5,
+     "points": 6,
+     "joues": 6,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 5,
-     "bp": 20,
-     "bc": 126,
-     "diff": -106,
+     "perdus": 6,
+     "bp": 33,
+     "bc": 148,
+     "diff": -115,
      "nous": false
     }
    ],
@@ -12451,28 +12629,28 @@
    "classement": [
     {
      "place": 1,
-     "equipe": "USM MALAKOFF 2",
-     "points": 14,
-     "joues": 5,
-     "gagnes": 4,
+     "equipe": "AC BOULOGNE-BILLANCOURT 3",
+     "points": 17,
+     "joues": 6,
+     "gagnes": 5,
      "nuls": 1,
      "perdus": 0,
-     "bp": 121,
-     "bc": 38,
-     "diff": 83,
+     "bp": 143,
+     "bc": 49,
+     "diff": 94,
      "nous": false
     },
     {
      "place": 2,
-     "equipe": "AC BOULOGNE-BILLANCOURT 3",
-     "points": 14,
-     "joues": 5,
+     "equipe": "USM MALAKOFF 2",
+     "points": 15,
+     "joues": 6,
      "gagnes": 4,
      "nuls": 1,
-     "perdus": 0,
-     "bp": 124,
-     "bc": 34,
-     "diff": 90,
+     "perdus": 1,
+     "bp": 136,
+     "bc": 57,
+     "diff": 79,
      "nous": false
     },
     {
