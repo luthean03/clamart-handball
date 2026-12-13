@@ -35,13 +35,6 @@
    "equipe_id": "32542-clamart-hb",
    "salle": "GYMNASE DU PETIT CLAMART"
   },
-  "seniors-f:2644322": {
-   "adversaire": "PARIS SC 1C",
-   "date": "2026-12-13T16:10:00+01:00",
-   "domicile": false,
-   "equipe_id": "32542-clamart-hb",
-   "salle": "VIGNOLES"
-  },
   "seniors-f:2644328": {
    "adversaire": "MARTIGUA SCL",
    "date": null,
@@ -118,13 +111,6 @@
    "domicile": false,
    "equipe_id": "32542-clamart-hb",
    "salle": null
-  },
-  "seniors-m:2673812": {
-   "adversaire": "PARIS UC 1C",
-   "date": "2026-12-13T16:00:00+01:00",
-   "domicile": false,
-   "equipe_id": "32546-clamart-hb",
-   "salle": "CHARCOT"
   },
   "seniors-m:2673816": {
    "adversaire": "ISSY HBM 1C",
@@ -231,26 +217,12 @@
    "equipe_id": "33056-clamart-handball-2",
    "salle": null
   },
-  "u11-f-2:2710055": {
-   "adversaire": "COM BAGNEUX",
-   "date": "2026-12-13T12:00:00+01:00",
-   "domicile": false,
-   "equipe_id": "33056-clamart-handball-2",
-   "salle": "HENRI-WALLON"
-  },
   "u11-f-2:2710059": {
    "adversaire": "ISSY-PARIS HAND 2 (FILLES)",
    "date": null,
    "domicile": true,
    "equipe_id": "33056-clamart-handball-2",
    "salle": null
-  },
-  "u11-mixte-1:2710085": {
-   "adversaire": "USM MALAKOFF 3",
-   "date": "2026-12-13T14:00:00+01:00",
-   "domicile": true,
-   "equipe_id": "33056-clamart-handball-1",
-   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u11-mixte-1:2710088": {
    "adversaire": "HBC ANTONY 2",
@@ -280,20 +252,6 @@
    "equipe_id": "33056-clamart-handball-3",
    "salle": "GYMNASE DU PETIT CLAMART"
   },
-  "u11-mixte-3:2711012": {
-   "adversaire": "AS FONTENAY-AUX-ROSES 2",
-   "date": "2026-12-13T10:00:00+01:00",
-   "domicile": true,
-   "equipe_id": "33056-clamart-handball-3",
-   "salle": "GYMNASE DU PETIT CLAMART"
-  },
-  "u13-f:2757756": {
-   "adversaire": "STADE DE VANVES",
-   "date": "2026-12-13T15:30:00+01:00",
-   "domicile": true,
-   "equipe_id": "33624-clamart-hb",
-   "salle": "GYMNASE DU PETIT CLAMART"
-  },
   "u13-f:2757759": {
    "adversaire": "ENT RUEIL-PUTEAUX",
    "date": null,
@@ -321,13 +279,6 @@
    "domicile": false,
    "equipe_id": "33624-clamart-hb",
    "salle": null
-  },
-  "u13-m:2758011": {
-   "adversaire": "ES NANTERRE",
-   "date": "2026-12-13T11:30:00+01:00",
-   "domicile": true,
-   "equipe_id": "33627-clamart-hb",
-   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u13-m:2758014": {
    "adversaire": "STADE DE VANVES 1",
@@ -461,13 +412,6 @@
    "domicile": false,
    "equipe_id": "33458-clamart-hb",
    "salle": null
-  },
-  "u18-m:2801608": {
-   "adversaire": "CHAVILLE HB",
-   "date": "2026-12-12T18:30:00+01:00",
-   "domicile": true,
-   "equipe_id": "33470-clamart-hb",
-   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u18-m:2801612": {
    "adversaire": "CSM PUTEAUX 2",
