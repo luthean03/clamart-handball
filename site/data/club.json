@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-12T20:42:10+00:00",
+ "mis_a_jour": "2026-12-13T00:35:12+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -187,14 +187,14 @@
     {
      "place": 2,
      "equipe": "AC BOULOGNE-BILLANCOURT 1B",
-     "points": 23,
-     "joues": 9,
+     "points": 24,
+     "joues": 10,
      "gagnes": 7,
      "nuls": 0,
-     "perdus": 2,
-     "bp": 221,
-     "bc": 210,
-     "diff": 11,
+     "perdus": 3,
+     "bp": 251,
+     "bc": 243,
+     "diff": 8,
      "nous": false
     },
     {
@@ -226,27 +226,27 @@
     {
      "place": 5,
      "equipe": "PARIS UC 1C",
-     "points": 16,
-     "joues": 8,
-     "gagnes": 4,
+     "points": 19,
+     "joues": 9,
+     "gagnes": 5,
      "nuls": 0,
      "perdus": 4,
-     "bp": 185,
-     "bc": 179,
-     "diff": 6,
+     "bp": 213,
+     "bc": 196,
+     "diff": 17,
      "nous": false
     },
     {
      "place": 6,
      "equipe": "COM BAGNEUX",
-     "points": 15,
-     "joues": 8,
+     "points": 16,
+     "joues": 9,
      "gagnes": 3,
      "nuls": 1,
-     "perdus": 4,
-     "bp": 185,
-     "bc": 178,
-     "diff": 7,
+     "perdus": 5,
+     "bp": 202,
+     "bc": 206,
+     "diff": -4,
      "nous": false
     },
     {
@@ -277,6 +277,19 @@
     },
     {
      "place": 9,
+     "equipe": "ES COLOMBIENNE 1C",
+     "points": 12,
+     "joues": 9,
+     "gagnes": 2,
+     "nuls": 0,
+     "perdus": 7,
+     "bp": 174,
+     "bc": 227,
+     "diff": -53,
+     "nous": false
+    },
+    {
+     "place": 10,
      "equipe": "PARIS ST-GERMAIN HB",
      "points": 10,
      "joues": 8,
@@ -289,7 +302,7 @@
      "nous": false
     },
     {
-     "place": 10,
+     "place": 11,
      "equipe": "STADE FRANCAIS",
      "points": 9,
      "joues": 8,
@@ -299,19 +312,6 @@
      "bp": 120,
      "bc": 186,
      "diff": -66,
-     "nous": false
-    },
-    {
-     "place": 11,
-     "equipe": "ES COLOMBIENNE 1C",
-     "points": 9,
-     "joues": 8,
-     "gagnes": 1,
-     "nuls": 0,
-     "perdus": 7,
-     "bp": 141,
-     "bc": 197,
-     "diff": -56,
      "nous": false
     }
    ],
@@ -1491,6 +1491,19 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "STADE DE VANVES 1B",
+     "points": 21,
+     "joues": 9,
+     "gagnes": 6,
+     "nuls": 0,
+     "perdus": 3,
+     "bp": 223,
+     "bc": 191,
+     "diff": 32,
+     "nous": false
+    },
+    {
+     "place": 2,
      "equipe": "LA CLICHOISE HB",
      "points": 20,
      "joues": 7,
@@ -1503,7 +1516,7 @@
      "nous": false
     },
     {
-     "place": 2,
+     "place": 3,
      "equipe": "LEVALLOIS SC",
      "points": 20,
      "joues": 7,
@@ -1516,29 +1529,16 @@
      "nous": false
     },
     {
-     "place": 3,
-     "equipe": "STADE DE VANVES 1B",
-     "points": 18,
-     "joues": 8,
-     "gagnes": 5,
-     "nuls": 0,
-     "perdus": 3,
-     "bp": 197,
-     "bc": 169,
-     "diff": 28,
-     "nous": false
-    },
-    {
      "place": 4,
      "equipe": "CLAMART HB 1B",
-     "points": 16,
-     "joues": 8,
+     "points": 17,
+     "joues": 9,
      "gagnes": 4,
      "nuls": 0,
-     "perdus": 4,
-     "bp": 171,
-     "bc": 190,
-     "diff": -19,
+     "perdus": 5,
+     "bp": 193,
+     "bc": 216,
+     "diff": -23,
      "nous": true
     },
     {
@@ -2628,17 +2628,131 @@
      "domicile": false,
      "adversaire": "STADE DE VANVES 1B",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-24-bcf5748f-5b09-4186-8acb-17c6370edc77.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 22,
+     "score_eux": 26,
+     "mt_nous": 9,
+     "mt_eux": 12,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-feminines-division-2-territoriale-92-75-32543/poule-191106/rencontre-2644493/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/R/WAGRWET.pdf",
      "salle": {
       "nom": "MAURICE-MAGNE",
       "adresse": "12 RUE DANTON 92170 VANVES"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "H. Alexandre",
+       "numero": 2,
+       "buts": 6
+      },
+      {
+       "joueur": "A. Tripoli--Longet",
+       "numero": 70,
+       "buts": 5
+      },
+      {
+       "joueur": "C. Daelman",
+       "numero": 78,
+       "buts": 4
+      },
+      {
+       "joueur": "C. Costes",
+       "numero": 10,
+       "buts": 2
+      },
+      {
+       "joueur": "C. Pasquier",
+       "numero": 88,
+       "buts": 2
+      },
+      {
+       "joueur": "J. Antonios",
+       "numero": 14,
+       "buts": 2
+      },
+      {
+       "joueur": "J. Auffret",
+       "numero": 29,
+       "buts": 1
+      },
+      {
+       "joueur": "B. Mfoula Essono",
+       "numero": 99,
+       "buts": 0
+      },
+      {
+       "joueur": "C. Eucher",
+       "numero": 3,
+       "buts": 0
+      },
+      {
+       "joueur": "H. Dieu",
+       "numero": 79,
+       "buts": 0
+      },
+      {
+       "joueur": "H. Maia Lopes",
+       "numero": 87,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "A. Plateau",
+       "numero": 86,
+       "buts": 8
+      },
+      {
+       "joueur": "Q. Ponsaa-Royal",
+       "numero": 18,
+       "buts": 5
+      },
+      {
+       "joueur": "R. Di Siena",
+       "numero": 19,
+       "buts": 4
+      },
+      {
+       "joueur": "V. Romao",
+       "numero": 9,
+       "buts": 4
+      },
+      {
+       "joueur": "C. Marle",
+       "numero": 3,
+       "buts": 2
+      },
+      {
+       "joueur": "S. Rajjou",
+       "numero": 24,
+       "buts": 2
+      },
+      {
+       "joueur": "L. Herve",
+       "numero": 14,
+       "buts": 1
+      },
+      {
+       "joueur": "E. Brocardi",
+       "numero": 16,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Le Roux",
+       "numero": 92,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Rouzaud",
+       "numero": 31,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Rapaud",
+       "numero": 90,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2644496",
@@ -2691,14 +2805,14 @@
     }
    ],
    "bilan": {
-    "joues": 8,
+    "joues": 9,
     "victoires": 4,
     "nuls": 0,
-    "defaites": 4,
-    "bp": 171,
-    "bc": 190
+    "defaites": 5,
+    "bp": 193,
+    "bc": 216
    },
-   "forme": "DVDVV",
+   "forme": "VDVVD",
    "place": 4,
    "nb_equipes": 7,
    "collectif": "seniors-f-1b"
@@ -2720,28 +2834,28 @@
    "classement": [
     {
      "place": 1,
-     "equipe": "COURBEVOIE HB 1C",
-     "points": 20,
-     "joues": 8,
-     "gagnes": 6,
+     "equipe": "SCUF 1B",
+     "points": 23,
+     "joues": 9,
+     "gagnes": 7,
      "nuls": 0,
      "perdus": 2,
-     "bp": 215,
-     "bc": 194,
-     "diff": 21,
+     "bp": 283,
+     "bc": 224,
+     "diff": 59,
      "nous": false
     },
     {
      "place": 2,
-     "equipe": "SCUF 1B",
-     "points": 20,
-     "joues": 8,
+     "equipe": "COURBEVOIE HB 1C",
+     "points": 21,
+     "joues": 9,
      "gagnes": 6,
      "nuls": 0,
-     "perdus": 2,
-     "bp": 245,
-     "bc": 193,
-     "diff": 52,
+     "perdus": 3,
+     "bp": 246,
+     "bc": 232,
+     "diff": 14,
      "nous": false
     },
     {
@@ -2759,6 +2873,19 @@
     },
     {
      "place": 4,
+     "equipe": "MARTIGUA SCL 1B",
+     "points": 15,
+     "joues": 9,
+     "gagnes": 3,
+     "nuls": 0,
+     "perdus": 6,
+     "bp": 243,
+     "bc": 261,
+     "diff": -18,
+     "nous": false
+    },
+    {
+     "place": 5,
      "equipe": "LEVALLOIS SC 1D",
      "points": 14,
      "joues": 8,
@@ -2768,19 +2895,6 @@
      "bp": 194,
      "bc": 207,
      "diff": -13,
-     "nous": false
-    },
-    {
-     "place": 5,
-     "equipe": "MARTIGUA SCL 1B",
-     "points": 12,
-     "joues": 8,
-     "gagnes": 2,
-     "nuls": 0,
-     "perdus": 6,
-     "bp": 206,
-     "bc": 238,
-     "diff": -32,
      "nous": false
     },
     {
@@ -2799,14 +2913,14 @@
     {
      "place": 7,
      "equipe": "ISSY HBM 1C",
-     "points": 8,
-     "joues": 7,
+     "points": 9,
+     "joues": 8,
      "gagnes": 1,
      "nuls": 0,
-     "perdus": 6,
-     "bp": 136,
-     "bc": 193,
-     "diff": -57,
+     "perdus": 7,
+     "bp": 159,
+     "bc": 230,
+     "diff": -71,
      "nous": false
     }
    ],
