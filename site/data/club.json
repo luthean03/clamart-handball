@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-13T08:55:03+00:00",
+ "mis_a_jour": "2026-12-13T19:53:49+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -49,8 +49,8 @@
    "categorie": "seniors",
    "genre": "Mixte",
    "equipes": [
-    "33711-clamart-hb",
-    "33562-clamart-hb"
+    "33562-clamart-hb",
+    "33711-clamart-hb"
    ]
   },
   {
@@ -200,27 +200,27 @@
     {
      "place": 3,
      "equipe": "CLAMART HB",
-     "points": 20,
-     "joues": 8,
-     "gagnes": 6,
+     "points": 23,
+     "joues": 9,
+     "gagnes": 7,
      "nuls": 0,
      "perdus": 2,
-     "bp": 226,
-     "bc": 150,
-     "diff": 76,
+     "bp": 251,
+     "bc": 170,
+     "diff": 81,
      "nous": true
     },
     {
      "place": 4,
      "equipe": "PARIS SC 1C",
-     "points": 20,
-     "joues": 8,
+     "points": 21,
+     "joues": 9,
      "gagnes": 6,
      "nuls": 0,
-     "perdus": 2,
-     "bp": 203,
-     "bc": 130,
-     "diff": 73,
+     "perdus": 3,
+     "bp": 223,
+     "bc": 155,
+     "diff": 68,
      "nous": false
     },
     {
@@ -238,6 +238,32 @@
     },
     {
      "place": 6,
+     "equipe": "BOIS-COLOMBES SP. 1B",
+     "points": 17,
+     "joues": 9,
+     "gagnes": 4,
+     "nuls": 0,
+     "perdus": 5,
+     "bp": 242,
+     "bc": 230,
+     "diff": 12,
+     "nous": false
+    },
+    {
+     "place": 7,
+     "equipe": "ENT SURESNES-NANTERRE",
+     "points": 16,
+     "joues": 9,
+     "gagnes": 4,
+     "nuls": 1,
+     "perdus": 4,
+     "bp": 192,
+     "bc": 211,
+     "diff": -19,
+     "nous": false
+    },
+    {
+     "place": 8,
      "equipe": "COM BAGNEUX",
      "points": 16,
      "joues": 9,
@@ -247,32 +273,6 @@
      "bp": 202,
      "bc": 206,
      "diff": -4,
-     "nous": false
-    },
-    {
-     "place": 7,
-     "equipe": "BOIS-COLOMBES SP. 1B",
-     "points": 14,
-     "joues": 8,
-     "gagnes": 3,
-     "nuls": 0,
-     "perdus": 5,
-     "bp": 204,
-     "bc": 210,
-     "diff": -6,
-     "nous": false
-    },
-    {
-     "place": 8,
-     "equipe": "ENT SURESNES-NANTERRE",
-     "points": 13,
-     "joues": 8,
-     "gagnes": 3,
-     "nuls": 1,
-     "perdus": 4,
-     "bp": 162,
-     "bc": 184,
-     "diff": -22,
      "nous": false
     },
     {
@@ -291,27 +291,27 @@
     {
      "place": 10,
      "equipe": "PARIS ST-GERMAIN HB",
-     "points": 10,
-     "joues": 8,
+     "points": 11,
+     "joues": 9,
      "gagnes": 1,
      "nuls": 0,
-     "perdus": 7,
-     "bp": 115,
-     "bc": 219,
-     "diff": -104,
+     "perdus": 8,
+     "bp": 142,
+     "bc": 249,
+     "diff": -107,
      "nous": false
     },
     {
      "place": 11,
      "equipe": "STADE FRANCAIS",
-     "points": 9,
-     "joues": 8,
+     "points": 10,
+     "joues": 9,
      "gagnes": 1,
      "nuls": 0,
-     "perdus": 7,
-     "bp": 120,
-     "bc": 186,
-     "diff": -66,
+     "perdus": 8,
+     "bp": 140,
+     "bc": 224,
+     "diff": -84,
      "nous": false
     }
    ],
@@ -1283,17 +1283,141 @@
      "domicile": false,
      "adversaire": "PARIS SC 1C",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-09-ea61e0fd-e595-4a89-98ca-ef1ccc9c0810.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 25,
+     "score_eux": 20,
+     "mt_nous": 11,
+     "mt_eux": 11,
+     "resultat": "V",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-feminines-division-1-territoriale-92-75-32542/poule-191104/rencontre-2644322/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/R/WAGRVYC.pdf",
      "salle": {
       "nom": "VIGNOLES",
       "adresse": "87 RUE DES HAIES 75020 PARIS 20e"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "E. Ndiaye",
+       "numero": 9,
+       "buts": 6
+      },
+      {
+       "joueur": "D. Dorilas",
+       "numero": 19,
+       "buts": 5
+      },
+      {
+       "joueur": "A. Msakni",
+       "numero": 11,
+       "buts": 3
+      },
+      {
+       "joueur": "H. Es-Salemy",
+       "numero": 8,
+       "buts": 3
+      },
+      {
+       "joueur": "A. Frugier",
+       "numero": 5,
+       "buts": 2
+      },
+      {
+       "joueur": "S. Bay",
+       "numero": 71,
+       "buts": 2
+      },
+      {
+       "joueur": "L. Chaudeaux",
+       "numero": 13,
+       "buts": 1
+      },
+      {
+       "joueur": "L. Ferrier",
+       "numero": 24,
+       "buts": 1
+      },
+      {
+       "joueur": "L. Ladjel",
+       "numero": 64,
+       "buts": 1
+      },
+      {
+       "joueur": "Z. George",
+       "numero": 4,
+       "buts": 1
+      },
+      {
+       "joueur": "M. Edouard",
+       "numero": 96,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Kobzili",
+       "numero": 7,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "J. Parpaillon",
+       "numero": 6,
+       "buts": 5
+      },
+      {
+       "joueur": "K. Le Quilleuc",
+       "numero": 4,
+       "buts": 5
+      },
+      {
+       "joueur": "E. Cavenne",
+       "numero": 9,
+       "buts": 2
+      },
+      {
+       "joueur": "L. Benoist",
+       "numero": 40,
+       "buts": 2
+      },
+      {
+       "joueur": "L. Chouabe",
+       "numero": 7,
+       "buts": 2
+      },
+      {
+       "joueur": "A. Rhin",
+       "numero": 14,
+       "buts": 1
+      },
+      {
+       "joueur": "D. Guyomarc'H",
+       "numero": 36,
+       "buts": 1
+      },
+      {
+       "joueur": "F. Velay",
+       "numero": 29,
+       "buts": 1
+      },
+      {
+       "joueur": "J. Thiney",
+       "numero": 25,
+       "buts": 1
+      },
+      {
+       "joueur": "E. Sibo",
+       "numero": 16,
+       "buts": 0
+      },
+      {
+       "joueur": "G. Dujoux",
+       "numero": 66,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Chevalley",
+       "numero": 23,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2644328",
@@ -1462,14 +1586,14 @@
     }
    ],
    "bilan": {
-    "joues": 7,
-    "victoires": 5,
+    "joues": 8,
+    "victoires": 6,
     "nuls": 0,
     "defaites": 2,
-    "bp": 206,
-    "bc": 150
+    "bp": 231,
+    "bc": 170
    },
-   "forme": "VVVDV",
+   "forme": "VVDVV",
    "place": 3,
    "nb_equipes": 11,
    "collectif": "seniors-f"
@@ -1530,6 +1654,19 @@
     },
     {
      "place": 4,
+     "equipe": "MARTIGUA SCL 1B",
+     "points": 17,
+     "joues": 9,
+     "gagnes": 4,
+     "nuls": 0,
+     "perdus": 5,
+     "bp": 228,
+     "bc": 196,
+     "diff": 32,
+     "nous": false
+    },
+    {
+     "place": 5,
      "equipe": "CLAMART HB 1B",
      "points": 17,
      "joues": 9,
@@ -1542,29 +1679,16 @@
      "nous": true
     },
     {
-     "place": 5,
-     "equipe": "MARTIGUA SCL 1B",
-     "points": 14,
-     "joues": 8,
-     "gagnes": 3,
-     "nuls": 0,
-     "perdus": 5,
-     "bp": 199,
-     "bc": 176,
-     "diff": 23,
-     "nous": false
-    },
-    {
      "place": 6,
      "equipe": "PARIS SC 1D",
-     "points": 12,
-     "joues": 8,
+     "points": 13,
+     "joues": 9,
      "gagnes": 2,
      "nuls": 0,
-     "perdus": 6,
-     "bp": 177,
-     "bc": 194,
-     "diff": -17,
+     "perdus": 7,
+     "bp": 197,
+     "bc": 223,
+     "diff": -26,
      "nous": false
     },
     {
@@ -2813,7 +2937,7 @@
     "bc": 216
    },
    "forme": "VDVVD",
-   "place": 4,
+   "place": 5,
    "nb_equipes": 7,
    "collectif": "seniors-f-1b"
   },
@@ -2861,14 +2985,14 @@
     {
      "place": 3,
      "equipe": "CLAMART HB",
-     "points": 19,
-     "joues": 7,
+     "points": 20,
+     "joues": 8,
      "gagnes": 6,
      "nuls": 0,
-     "perdus": 1,
-     "bp": 202,
-     "bc": 159,
-     "diff": 43,
+     "perdus": 2,
+     "bp": 229,
+     "bc": 188,
+     "diff": 41,
      "nous": true
     },
     {
@@ -2900,14 +3024,14 @@
     {
      "place": 6,
      "equipe": "PARIS UC 1C",
-     "points": 10,
-     "joues": 6,
-     "gagnes": 2,
+     "points": 13,
+     "joues": 7,
+     "gagnes": 3,
      "nuls": 0,
      "perdus": 4,
-     "bp": 155,
-     "bc": 169,
-     "diff": -14,
+     "bp": 184,
+     "bc": 196,
+     "diff": -12,
      "nous": false
     },
     {
@@ -3873,17 +3997,141 @@
      "domicile": false,
      "adversaire": "PARIS UC 1C",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2022-07-06-98741bd2-b156-41a6-b111-fb6b8d3a442a.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 27,
+     "score_eux": 29,
+     "mt_nous": 15,
+     "mt_eux": 11,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-masculins-division-2-territoriale-92-75-32546/poule-191113/rencontre-2673812/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/T/WAGTOUN.pdf",
      "salle": {
       "nom": "CHARCOT",
       "adresse": "80 rue du chevaleret 75013 PARIS 13e"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "C. Meyer",
+       "numero": 72,
+       "buts": 11
+      },
+      {
+       "joueur": "E. Lepretre Silva",
+       "numero": 54,
+       "buts": 4
+      },
+      {
+       "joueur": "F. Bergeret",
+       "numero": 67,
+       "buts": 3
+      },
+      {
+       "joueur": "T. Soenen",
+       "numero": 65,
+       "buts": 3
+      },
+      {
+       "joueur": "A. Rignault",
+       "numero": 12,
+       "buts": 2
+      },
+      {
+       "joueur": "D. Gomez",
+       "numero": 68,
+       "buts": 2
+      },
+      {
+       "joueur": "N. Nimri",
+       "numero": 66,
+       "buts": 1
+      },
+      {
+       "joueur": "Y. Escala",
+       "numero": 11,
+       "buts": 1
+      },
+      {
+       "joueur": "L. Pontes",
+       "numero": 70,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Arnaud",
+       "numero": 76,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Nacto",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Ould Braham",
+       "numero": 64,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "B. Belucci",
+       "numero": 3,
+       "buts": 6
+      },
+      {
+       "joueur": "V. Lefort",
+       "numero": 11,
+       "buts": 6
+      },
+      {
+       "joueur": "S. Payen De La Garanderie",
+       "numero": 23,
+       "buts": 5
+      },
+      {
+       "joueur": "P. Alauzen",
+       "numero": 50,
+       "buts": 4
+      },
+      {
+       "joueur": "G. Machet",
+       "numero": 10,
+       "buts": 3
+      },
+      {
+       "joueur": "O. Belhaj",
+       "numero": 2,
+       "buts": 2
+      },
+      {
+       "joueur": "L. Anesi",
+       "numero": 9,
+       "buts": 1
+      },
+      {
+       "joueur": "L. Bazin",
+       "numero": 61,
+       "buts": 1
+      },
+      {
+       "joueur": "L. Harismendy",
+       "numero": 62,
+       "buts": 1
+      },
+      {
+       "joueur": "M. Abessolo",
+       "numero": 19,
+       "buts": 0
+      },
+      {
+       "joueur": "Q. Bermond",
+       "numero": 48,
+       "buts": 0
+      },
+      {
+       "joueur": "V. Duval",
+       "numero": 78,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2673828",
@@ -3951,259 +4199,17 @@
     }
    ],
    "bilan": {
-    "joues": 7,
+    "joues": 8,
     "victoires": 6,
     "nuls": 0,
-    "defaites": 1,
-    "bp": 202,
-    "bc": 159
+    "defaites": 2,
+    "bp": 229,
+    "bc": 188
    },
-   "forme": "VDVVV",
+   "forme": "DVVVD",
    "place": 3,
    "nb_equipes": 7,
    "collectif": "seniors-m"
-  },
-  {
-   "id": "33711-clamart-hb",
-   "nom": "Seniors Loisir",
-   "libelle_ffhb": "CLAMART HB",
-   "competition": "LOISIRS + DE 16 ANS MIXTE",
-   "detail": "Loisirs",
-   "organisateur": "COMITE DES HAUTS-DE-SEINE",
-   "niveau": "departemental",
-   "categorie": "seniors",
-   "genre": "Mixte",
-   "phase": "TOURNOI N°1 - LOISIRS + DE 16 ANS MIXTE",
-   "poule": "POULE C",
-   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/loisirs-de-16-ans-mixte-33711/equipe-2229762/",
-   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/loisirs-de-16-ans-mixte-33711/poule-200424/classements/",
-   "classement": [
-    {
-     "place": 1,
-     "equipe": "HBC ANTONY",
-     "points": 3,
-     "joues": 1,
-     "gagnes": 1,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 28,
-     "bc": 25,
-     "diff": 3,
-     "nous": false
-    },
-    {
-     "place": 2,
-     "equipe": "CLAMART HB",
-     "points": 1,
-     "joues": 1,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 25,
-     "bc": 28,
-     "diff": -3,
-     "nous": true
-    },
-    {
-     "place": 3,
-     "equipe": "ASV CHATENAY-MALABRY",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
-     "nous": false
-    }
-   ],
-   "matchs": [
-    {
-     "id": "2780044",
-     "date": "2026-12-04T21:00:00+01:00",
-     "journee": 2,
-     "domicile": true,
-     "adversaire": "HBC ANTONY",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2022-04-07-60ca4fca-c6bc-4816-a6f1-9a8beb1eade5.webp",
-     "score_nous": 25,
-     "score_eux": 28,
-     "mt_nous": 11,
-     "mt_eux": 12,
-     "resultat": "D",
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/loisirs-de-16-ans-mixte-33711/poule-200424/rencontre-2780044/",
-     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/H/A/WAHAUTD.pdf",
-     "salle": {
-      "nom": "GYMNASE DU PETIT CLAMART",
-      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     },
-     "buteurs": [
-      {
-       "joueur": "J. Gouze",
-       "numero": 31,
-       "buts": 6
-      },
-      {
-       "joueur": "J. Desroc",
-       "numero": 25,
-       "buts": 4
-      },
-      {
-       "joueur": "M. Combe (nee Dierick)",
-       "numero": 22,
-       "buts": 4
-      },
-      {
-       "joueur": "Y. Hariz",
-       "numero": 13,
-       "buts": 3
-      },
-      {
-       "joueur": "J. Petit",
-       "numero": 27,
-       "buts": 2
-      },
-      {
-       "joueur": "L. Gabriel",
-       "numero": 26,
-       "buts": 2
-      },
-      {
-       "joueur": "X. Gilbert",
-       "numero": 24,
-       "buts": 2
-      },
-      {
-       "joueur": "B. Barnabe",
-       "numero": 30,
-       "buts": 1
-      },
-      {
-       "joueur": "J. Rilcy",
-       "numero": 32,
-       "buts": 1
-      },
-      {
-       "joueur": "F. Denis",
-       "numero": 94,
-       "buts": 0
-      },
-      {
-       "joueur": "F. El Baati",
-       "numero": 35,
-       "buts": 0
-      },
-      {
-       "joueur": "S. Abbas",
-       "numero": 28,
-       "buts": 0
-      },
-      {
-       "joueur": "T. Bouhrizi",
-       "numero": 36,
-       "buts": 0
-      },
-      {
-       "joueur": "T. Martinez",
-       "numero": 29,
-       "buts": 0
-      }
-     ],
-     "buteurs_adverses": [
-      {
-       "joueur": "N. Gal",
-       "numero": 8,
-       "buts": 5
-      },
-      {
-       "joueur": "C. Menguy",
-       "numero": 12,
-       "buts": 4
-      },
-      {
-       "joueur": "O. Dequeant",
-       "numero": 22,
-       "buts": 4
-      },
-      {
-       "joueur": "G. Le Motte",
-       "numero": 10,
-       "buts": 3
-      },
-      {
-       "joueur": "K. Djaha",
-       "numero": 23,
-       "buts": 3
-      },
-      {
-       "joueur": "L. Loyer",
-       "numero": 3,
-       "buts": 2
-      },
-      {
-       "joueur": "M. Breden",
-       "numero": 5,
-       "buts": 2
-      },
-      {
-       "joueur": "V. Cretois",
-       "numero": 15,
-       "buts": 2
-      },
-      {
-       "joueur": "E. Leuenberger",
-       "numero": 14,
-       "buts": 1
-      },
-      {
-       "joueur": "G. Etchepareborde",
-       "numero": 11,
-       "buts": 1
-      },
-      {
-       "joueur": "V. Dequeant",
-       "numero": 2,
-       "buts": 1
-      },
-      {
-       "joueur": "S. Costard",
-       "numero": 9,
-       "buts": 0
-      }
-     ]
-    },
-    {
-     "id": "2780043",
-     "date": "2027-02-03T21:15:00+01:00",
-     "journee": 1,
-     "domicile": false,
-     "adversaire": "ASV CHATENAY-MALABRY",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2025-08-26-02177cee-189e-43af-b703-2b199cafe7c3.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/loisirs-de-16-ans-mixte-33711/poule-200424/rencontre-2780043/",
-     "feuille_de_match": null,
-     "salle": {
-      "nom": "LEONARD-DE-VINCI",
-      "adresse": "1 AVENUE LEONARD-DE-VINCI 92290 CHATENAY MALABRY"
-     }
-    }
-   ],
-   "bilan": {
-    "joues": 1,
-    "victoires": 0,
-    "nuls": 0,
-    "defaites": 1,
-    "bp": 25,
-    "bc": 28
-   },
-   "forme": "D",
-   "place": 2,
-   "nb_equipes": 3,
-   "collectif": "seniors-mixte"
   },
   {
    "id": "33562-clamart-hb",
@@ -4852,6 +4858,248 @@
    "forme": "NNN",
    "place": 6,
    "nb_equipes": 7,
+   "collectif": "seniors-mixte"
+  },
+  {
+   "id": "33711-clamart-hb",
+   "nom": "Seniors Loisir",
+   "libelle_ffhb": "CLAMART HB",
+   "competition": "LOISIRS + DE 16 ANS MIXTE",
+   "detail": "Loisirs",
+   "organisateur": "COMITE DES HAUTS-DE-SEINE",
+   "niveau": "departemental",
+   "categorie": "seniors",
+   "genre": "Mixte",
+   "phase": "TOURNOI N°1 - LOISIRS + DE 16 ANS MIXTE",
+   "poule": "POULE C",
+   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/loisirs-de-16-ans-mixte-33711/equipe-2229762/",
+   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/loisirs-de-16-ans-mixte-33711/poule-200424/classements/",
+   "classement": [
+    {
+     "place": 1,
+     "equipe": "HBC ANTONY",
+     "points": 3,
+     "joues": 1,
+     "gagnes": 1,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 28,
+     "bc": 25,
+     "diff": 3,
+     "nous": false
+    },
+    {
+     "place": 2,
+     "equipe": "CLAMART HB",
+     "points": 1,
+     "joues": 1,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 1,
+     "bp": 25,
+     "bc": 28,
+     "diff": -3,
+     "nous": true
+    },
+    {
+     "place": 3,
+     "equipe": "ASV CHATENAY-MALABRY",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
+     "nous": false
+    }
+   ],
+   "matchs": [
+    {
+     "id": "2780044",
+     "date": "2026-12-04T21:00:00+01:00",
+     "journee": 2,
+     "domicile": true,
+     "adversaire": "HBC ANTONY",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2022-04-07-60ca4fca-c6bc-4816-a6f1-9a8beb1eade5.webp",
+     "score_nous": 25,
+     "score_eux": 28,
+     "mt_nous": 11,
+     "mt_eux": 12,
+     "resultat": "D",
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/loisirs-de-16-ans-mixte-33711/poule-200424/rencontre-2780044/",
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/H/A/WAHAUTD.pdf",
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     },
+     "buteurs": [
+      {
+       "joueur": "J. Gouze",
+       "numero": 31,
+       "buts": 6
+      },
+      {
+       "joueur": "J. Desroc",
+       "numero": 25,
+       "buts": 4
+      },
+      {
+       "joueur": "M. Combe (nee Dierick)",
+       "numero": 22,
+       "buts": 4
+      },
+      {
+       "joueur": "Y. Hariz",
+       "numero": 13,
+       "buts": 3
+      },
+      {
+       "joueur": "J. Petit",
+       "numero": 27,
+       "buts": 2
+      },
+      {
+       "joueur": "L. Gabriel",
+       "numero": 26,
+       "buts": 2
+      },
+      {
+       "joueur": "X. Gilbert",
+       "numero": 24,
+       "buts": 2
+      },
+      {
+       "joueur": "B. Barnabe",
+       "numero": 30,
+       "buts": 1
+      },
+      {
+       "joueur": "J. Rilcy",
+       "numero": 32,
+       "buts": 1
+      },
+      {
+       "joueur": "F. Denis",
+       "numero": 94,
+       "buts": 0
+      },
+      {
+       "joueur": "F. El Baati",
+       "numero": 35,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Abbas",
+       "numero": 28,
+       "buts": 0
+      },
+      {
+       "joueur": "T. Bouhrizi",
+       "numero": 36,
+       "buts": 0
+      },
+      {
+       "joueur": "T. Martinez",
+       "numero": 29,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "N. Gal",
+       "numero": 8,
+       "buts": 5
+      },
+      {
+       "joueur": "C. Menguy",
+       "numero": 12,
+       "buts": 4
+      },
+      {
+       "joueur": "O. Dequeant",
+       "numero": 22,
+       "buts": 4
+      },
+      {
+       "joueur": "G. Le Motte",
+       "numero": 10,
+       "buts": 3
+      },
+      {
+       "joueur": "K. Djaha",
+       "numero": 23,
+       "buts": 3
+      },
+      {
+       "joueur": "L. Loyer",
+       "numero": 3,
+       "buts": 2
+      },
+      {
+       "joueur": "M. Breden",
+       "numero": 5,
+       "buts": 2
+      },
+      {
+       "joueur": "V. Cretois",
+       "numero": 15,
+       "buts": 2
+      },
+      {
+       "joueur": "E. Leuenberger",
+       "numero": 14,
+       "buts": 1
+      },
+      {
+       "joueur": "G. Etchepareborde",
+       "numero": 11,
+       "buts": 1
+      },
+      {
+       "joueur": "V. Dequeant",
+       "numero": 2,
+       "buts": 1
+      },
+      {
+       "joueur": "S. Costard",
+       "numero": 9,
+       "buts": 0
+      }
+     ]
+    },
+    {
+     "id": "2780043",
+     "date": "2027-02-03T21:15:00+01:00",
+     "journee": 1,
+     "domicile": false,
+     "adversaire": "ASV CHATENAY-MALABRY",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2025-08-26-02177cee-189e-43af-b703-2b199cafe7c3.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/loisirs-de-16-ans-mixte-33711/poule-200424/rencontre-2780043/",
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "LEONARD-DE-VINCI",
+      "adresse": "1 AVENUE LEONARD-DE-VINCI 92290 CHATENAY MALABRY"
+     }
+    }
+   ],
+   "bilan": {
+    "joues": 1,
+    "victoires": 0,
+    "nuls": 0,
+    "defaites": 1,
+    "bp": 25,
+    "bc": 28
+   },
+   "forme": "D",
+   "place": 2,
+   "nb_equipes": 3,
    "collectif": "seniors-mixte"
   },
   {
@@ -6656,6 +6904,58 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "CSM PUTEAUX 2",
+     "points": 3,
+     "joues": 1,
+     "gagnes": 1,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 37,
+     "bc": 26,
+     "diff": 11,
+     "nous": false
+    },
+    {
+     "place": 2,
+     "equipe": "CHAVILLE HB",
+     "points": 3,
+     "joues": 1,
+     "gagnes": 1,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 36,
+     "bc": 33,
+     "diff": 3,
+     "nous": false
+    },
+    {
+     "place": 3,
+     "equipe": "CLAMART HB",
+     "points": 1,
+     "joues": 1,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 1,
+     "bp": 33,
+     "bc": 36,
+     "diff": -3,
+     "nous": true
+    },
+    {
+     "place": 4,
+     "equipe": "HBC SURESNES 1",
+     "points": 1,
+     "joues": 1,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 1,
+     "bp": 26,
+     "bc": 37,
+     "diff": -11,
+     "nous": false
+    },
+    {
+     "place": 5,
      "equipe": "PARIS SC 2",
      "points": 0,
      "joues": 0,
@@ -6668,60 +6968,8 @@
      "nous": false
     },
     {
-     "place": 2,
-     "equipe": "ISSY HBM 2",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
-     "nous": false
-    },
-    {
-     "place": 3,
-     "equipe": "HBC SURESNES 1",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
-     "nous": false
-    },
-    {
-     "place": 4,
-     "equipe": "CSM PUTEAUX 2",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
-     "nous": false
-    },
-    {
-     "place": 5,
-     "equipe": "CLAMART HB",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
-     "nous": true
-    },
-    {
      "place": 6,
-     "equipe": "CHAVILLE HB",
+     "equipe": "ISSY HBM 2",
      "points": 0,
      "joues": 0,
      "gagnes": 0,
@@ -7474,17 +7722,116 @@
      "domicile": true,
      "adversaire": "CHAVILLE HB",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2021-01-29-a6059403-17bc-4740-bf36-5a8c058927b3.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 33,
+     "score_eux": 36,
+     "mt_nous": 17,
+     "mt_eux": 21,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202820/rencontre-2801608/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/H/C/WAHCCBC.pdf",
      "salle": {
       "nom": "GYMNASE DU PETIT CLAMART",
       "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "R. Kouar",
+       "numero": 31,
+       "buts": 17
+      },
+      {
+       "joueur": "A. Pontes",
+       "numero": 33,
+       "buts": 6
+      },
+      {
+       "joueur": "N. Degioanni Bruschet",
+       "numero": 35,
+       "buts": 4
+      },
+      {
+       "joueur": "T. Gouze",
+       "numero": 32,
+       "buts": 3
+      },
+      {
+       "joueur": "M. El Baati",
+       "numero": 39,
+       "buts": 1
+      },
+      {
+       "joueur": "R. Djelalia",
+       "numero": 36,
+       "buts": 1
+      },
+      {
+       "joueur": "W. Chahid",
+       "numero": 34,
+       "buts": 1
+      },
+      {
+       "joueur": "M. Hazebrouck",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Manset",
+       "numero": 43,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "C. Thomas",
+       "numero": 9,
+       "buts": 9
+      },
+      {
+       "joueur": "A. Abdelkader Bekkar",
+       "numero": 10,
+       "buts": 8
+      },
+      {
+       "joueur": "R. Anquetil",
+       "numero": 7,
+       "buts": 8
+      },
+      {
+       "joueur": "J. Botin",
+       "numero": 2,
+       "buts": 5
+      },
+      {
+       "joueur": "T. Raymond",
+       "numero": 8,
+       "buts": 3
+      },
+      {
+       "joueur": "M. Wlodarczyk",
+       "numero": 4,
+       "buts": 2
+      },
+      {
+       "joueur": "M. Doury",
+       "numero": 3,
+       "buts": 1
+      },
+      {
+       "joueur": "J. Christophe",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Vinceneux",
+       "numero": 6,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Chellala",
+       "numero": 5,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2801612",
@@ -7623,15 +7970,15 @@
     }
    ],
    "bilan": {
-    "joues": 6,
+    "joues": 7,
     "victoires": 1,
     "nuls": 0,
-    "defaites": 5,
-    "bp": 158,
-    "bc": 216
+    "defaites": 6,
+    "bp": 191,
+    "bc": 252
    },
-   "forme": "DVDDD",
-   "place": 5,
+   "forme": "VDDDD",
+   "place": 3,
    "nb_equipes": 6,
    "collectif": "u18-m"
   },
@@ -7678,6 +8025,19 @@
     },
     {
      "place": 3,
+     "equipe": "STADE FRANCAIS",
+     "points": 3,
+     "joues": 1,
+     "gagnes": 1,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 27,
+     "bc": 26,
+     "diff": 1,
+     "nous": false
+    },
+    {
+     "place": 4,
      "equipe": "VAUCRESSON-GARCHES HB",
      "points": 1,
      "joues": 1,
@@ -7690,7 +8050,20 @@
      "nous": false
     },
     {
-     "place": 4,
+     "place": 5,
+     "equipe": "ES COLOMBIENNE 3",
+     "points": 1,
+     "joues": 1,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 1,
+     "bp": 26,
+     "bc": 27,
+     "diff": -1,
+     "nous": false
+    },
+    {
+     "place": 6,
      "equipe": "MARTIGUA SCL",
      "points": 1,
      "joues": 1,
@@ -7700,32 +8073,6 @@
      "bp": 28,
      "bc": 38,
      "diff": -10,
-     "nous": false
-    },
-    {
-     "place": 5,
-     "equipe": "ES COLOMBIENNE 3",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
-     "nous": false
-    },
-    {
-     "place": 6,
-     "equipe": "STADE FRANCAIS",
-     "points": 0,
-     "joues": 0,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 0,
-     "bc": 0,
-     "diff": 0,
      "nous": false
     }
    ],
@@ -9280,53 +9627,53 @@
     {
      "place": 2,
      "equipe": "ISSY-PARIS HAND 2",
-     "points": 13,
-     "joues": 5,
-     "gagnes": 4,
+     "points": 16,
+     "joues": 6,
+     "gagnes": 5,
      "nuls": 0,
      "perdus": 1,
-     "bp": 120,
-     "bc": 68,
-     "diff": 52,
+     "bp": 154,
+     "bc": 85,
+     "diff": 69,
      "nous": false
     },
     {
      "place": 3,
      "equipe": "USM MALAKOFF",
-     "points": 11,
-     "joues": 5,
+     "points": 12,
+     "joues": 6,
      "gagnes": 3,
      "nuls": 0,
-     "perdus": 2,
-     "bp": 101,
-     "bc": 79,
-     "diff": 22,
+     "perdus": 3,
+     "bp": 118,
+     "bc": 113,
+     "diff": 5,
      "nous": false
     },
     {
      "place": 4,
      "equipe": "STADE DE VANVES",
-     "points": 9,
-     "joues": 5,
-     "gagnes": 2,
+     "points": 12,
+     "joues": 6,
+     "gagnes": 3,
      "nuls": 0,
      "perdus": 3,
-     "bp": 87,
-     "bc": 73,
-     "diff": 14,
+     "bp": 100,
+     "bc": 84,
+     "diff": 16,
      "nous": false
     },
     {
      "place": 5,
      "equipe": "CLAMART HB",
-     "points": 7,
-     "joues": 5,
+     "points": 8,
+     "joues": 6,
      "gagnes": 1,
      "nuls": 0,
-     "perdus": 4,
-     "bp": 57,
-     "bc": 98,
-     "diff": -41,
+     "perdus": 5,
+     "bp": 68,
+     "bc": 111,
+     "diff": -43,
      "nous": true
     },
     {
@@ -9961,17 +10308,126 @@
      "domicile": true,
      "adversaire": "STADE DE VANVES",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-24-bcf5748f-5b09-4186-8acb-17c6370edc77.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 11,
+     "score_eux": 13,
+     "mt_nous": 5,
+     "mt_eux": 7,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-championnats-33624/poule-199511/rencontre-2757756/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/H/B/WAHBWRW.pdf",
      "salle": {
       "nom": "GYMNASE DU PETIT CLAMART",
       "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "A. Belaskri",
+       "numero": 51,
+       "buts": 5
+      },
+      {
+       "joueur": "L. Kammoun",
+       "numero": 71,
+       "buts": 3
+      },
+      {
+       "joueur": "N. Denis",
+       "numero": 53,
+       "buts": 3
+      },
+      {
+       "joueur": "A. Abbas",
+       "numero": 79,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Hamiche",
+       "numero": 62,
+       "buts": 0
+      },
+      {
+       "joueur": "H. Aljarab",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Delva",
+       "numero": 86,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Hsaini",
+       "numero": 63,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Rami",
+       "numero": 85,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Aberkane",
+       "numero": 60,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "C. Bonnouvrier",
+       "numero": 21,
+       "buts": 4
+      },
+      {
+       "joueur": "O. Nermond",
+       "numero": 15,
+       "buts": 4
+      },
+      {
+       "joueur": "J. Flambert",
+       "numero": 11,
+       "buts": 2
+      },
+      {
+       "joueur": "J. Lemarie",
+       "numero": 18,
+       "buts": 1
+      },
+      {
+       "joueur": "K. Dawwa",
+       "numero": 7,
+       "buts": 1
+      },
+      {
+       "joueur": "L. Odelain",
+       "numero": 25,
+       "buts": 1
+      },
+      {
+       "joueur": "E. Gasquet Mokienko",
+       "numero": 24,
+       "buts": 0
+      },
+      {
+       "joueur": "J. Pereira Da Fonte",
+       "numero": 50,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Veyssier",
+       "numero": 8,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Andasse",
+       "numero": 16,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Fela",
+       "numero": 6,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2757759",
@@ -10035,14 +10491,14 @@
     }
    ],
    "bilan": {
-    "joues": 5,
+    "joues": 6,
     "victoires": 1,
     "nuls": 0,
-    "defaites": 4,
-    "bp": 57,
-    "bc": 98
+    "defaites": 5,
+    "bp": 68,
+    "bc": 111
    },
-   "forme": "DDDVD",
+   "forme": "DDVDD",
    "place": 5,
    "nb_equipes": 6,
    "collectif": "u13-f"
@@ -10725,79 +11181,79 @@
     {
      "place": 1,
      "equipe": "ES NANTERRE",
-     "points": 12,
-     "joues": 5,
-     "gagnes": 3,
+     "points": 15,
+     "joues": 6,
+     "gagnes": 4,
      "nuls": 1,
      "perdus": 1,
-     "bp": 111,
-     "bc": 109,
-     "diff": 2,
+     "bp": 138,
+     "bc": 121,
+     "diff": 17,
      "nous": false
     },
     {
      "place": 2,
-     "equipe": "AS MEUDON 1",
-     "points": 11,
-     "joues": 5,
-     "gagnes": 3,
+     "equipe": "STADE DE VANVES 1",
+     "points": 14,
+     "joues": 6,
+     "gagnes": 4,
      "nuls": 0,
      "perdus": 2,
-     "bp": 122,
-     "bc": 93,
-     "diff": 29,
+     "bp": 152,
+     "bc": 138,
+     "diff": 14,
      "nous": false
     },
     {
      "place": 3,
-     "equipe": "STADE DE VANVES 1",
-     "points": 11,
-     "joues": 5,
+     "equipe": "AC BOULOGNE-BILLANCOURT 2",
+     "points": 13,
+     "joues": 6,
      "gagnes": 3,
-     "nuls": 0,
+     "nuls": 1,
      "perdus": 2,
-     "bp": 127,
-     "bc": 115,
-     "diff": 12,
+     "bp": 142,
+     "bc": 132,
+     "diff": 10,
      "nous": false
     },
     {
      "place": 4,
-     "equipe": "AC BOULOGNE-BILLANCOURT 2",
-     "points": 10,
-     "joues": 5,
-     "gagnes": 2,
-     "nuls": 1,
-     "perdus": 2,
-     "bp": 115,
-     "bc": 117,
-     "diff": -2,
+     "equipe": "AS MEUDON 1",
+     "points": 12,
+     "joues": 6,
+     "gagnes": 3,
+     "nuls": 0,
+     "perdus": 3,
+     "bp": 145,
+     "bc": 118,
+     "diff": 27,
      "nous": false
     },
     {
      "place": 5,
      "equipe": "CLAMART HB",
-     "points": 9,
-     "joues": 5,
+     "points": 10,
+     "joues": 6,
      "gagnes": 2,
      "nuls": 0,
-     "perdus": 3,
-     "bp": 96,
-     "bc": 125,
-     "diff": -29,
+     "perdus": 4,
+     "bp": 108,
+     "bc": 152,
+     "diff": -44,
      "nous": true
     },
     {
      "place": 6,
      "equipe": "LEVALLOIS SC 2",
-     "points": 7,
-     "joues": 5,
+     "points": 8,
+     "joues": 6,
      "gagnes": 1,
      "nuls": 0,
-     "perdus": 4,
-     "bp": 115,
-     "bc": 127,
-     "diff": -12,
+     "perdus": 5,
+     "bp": 130,
+     "bc": 154,
+     "diff": -24,
      "nous": false
     }
    ],
@@ -11292,17 +11748,121 @@
      "domicile": true,
      "adversaire": "ES NANTERRE",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2026-06-26-ff85f844-9966-4202-99f3-f7a0d88e3514.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 12,
+     "score_eux": 27,
+     "mt_nous": 6,
+     "mt_eux": 11,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-championnats-33627/poule-199522/rencontre-2758011/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/H/B/WAHBWRV.pdf",
      "salle": {
       "nom": "GYMNASE DU PETIT CLAMART",
       "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "G. Gilbert  Duchesne",
+       "numero": 78,
+       "buts": 5
+      },
+      {
+       "joueur": "C. Genet Ardisson",
+       "numero": 77,
+       "buts": 3
+      },
+      {
+       "joueur": "W. Kaddouri",
+       "numero": 73,
+       "buts": 2
+      },
+      {
+       "joueur": "O. Barbet Massin",
+       "numero": 82,
+       "buts": 1
+      },
+      {
+       "joueur": "O. Salazar",
+       "numero": 75,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Chotteau",
+       "numero": 95,
+       "buts": 0
+      },
+      {
+       "joueur": "I. Tiarti",
+       "numero": 74,
+       "buts": 0
+      },
+      {
+       "joueur": "P. Ollier",
+       "numero": 81,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "G. Manent",
+       "numero": 18,
+       "buts": 8
+      },
+      {
+       "joueur": "A. Le Calvez Martinet",
+       "numero": 28,
+       "buts": 7
+      },
+      {
+       "joueur": "A. Le Maout  Riviere",
+       "numero": 29,
+       "buts": 7
+      },
+      {
+       "joueur": "E. Lamy Faustin",
+       "numero": 7,
+       "buts": 2
+      },
+      {
+       "joueur": "M. De Bergh",
+       "numero": 15,
+       "buts": 1
+      },
+      {
+       "joueur": "N. De Sousa",
+       "numero": 4,
+       "buts": 1
+      },
+      {
+       "joueur": "Y. Kendil",
+       "numero": 95,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Cantin",
+       "numero": 98,
+       "buts": 0
+      },
+      {
+       "joueur": "B. Leredde",
+       "numero": 6,
+       "buts": 0
+      },
+      {
+       "joueur": "J. Latif",
+       "numero": 17,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Champier",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "T. Leroy Sevenet",
+       "numero": 11,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2758014",
@@ -11366,14 +11926,14 @@
     }
    ],
    "bilan": {
-    "joues": 5,
+    "joues": 6,
     "victoires": 2,
     "nuls": 0,
-    "defaites": 3,
-    "bp": 96,
-    "bc": 125
+    "defaites": 4,
+    "bp": 108,
+    "bc": 152
    },
-   "forme": "VDDDV",
+   "forme": "DDDVD",
    "place": 5,
    "nb_equipes": 6,
    "collectif": "u13-m"
@@ -11395,6 +11955,19 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "CLAMART HANDBALL 1",
+     "points": 15,
+     "joues": 5,
+     "gagnes": 5,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 156,
+     "bc": 19,
+     "diff": 137,
+     "nous": true
+    },
+    {
+     "place": 2,
      "equipe": "HBC ANTONY 2",
      "points": 13,
      "joues": 5,
@@ -11407,29 +11980,16 @@
      "nous": false
     },
     {
-     "place": 2,
-     "equipe": "CLAMART HANDBALL 1",
-     "points": 12,
-     "joues": 4,
-     "gagnes": 4,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 136,
-     "bc": 10,
-     "diff": 126,
-     "nous": true
-    },
-    {
      "place": 3,
      "equipe": "USM MALAKOFF 3",
-     "points": 6,
-     "joues": 4,
+     "points": 7,
+     "joues": 5,
      "gagnes": 1,
      "nuls": 0,
-     "perdus": 3,
-     "bp": 35,
-     "bc": 82,
-     "diff": -47,
+     "perdus": 4,
+     "bp": 44,
+     "bc": 102,
+     "diff": -58,
      "nous": false
     },
     {
@@ -11921,17 +12481,106 @@
      "domicile": true,
      "adversaire": "USM MALAKOFF 3",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2021-02-09-98c8e193-a76e-49c7-9931-22d0a362cdbc.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 20,
+     "score_eux": 9,
+     "mt_nous": 12,
+     "mt_eux": 6,
+     "resultat": "V",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixte-33056/poule-195551/rencontre-2710085/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVSVV.pdf",
      "salle": {
       "nom": "GYMNASE DU PETIT CLAMART",
       "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "A. Chehboun",
+       "numero": 40,
+       "buts": 6
+      },
+      {
+       "joueur": "M. Gueye",
+       "numero": 32,
+       "buts": 5
+      },
+      {
+       "joueur": "Y. Kouar",
+       "numero": 65,
+       "buts": 5
+      },
+      {
+       "joueur": "E. Krabaa Silva",
+       "numero": 83,
+       "buts": 2
+      },
+      {
+       "joueur": "I. Belaskri",
+       "numero": 33,
+       "buts": 1
+      },
+      {
+       "joueur": "M. Rossetto-Dutilleul",
+       "numero": 44,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Monney",
+       "numero": 42,
+       "buts": 0
+      },
+      {
+       "joueur": "T. Raspaud",
+       "numero": 70,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "V. Godineau",
+       "numero": 2,
+       "buts": 4
+      },
+      {
+       "joueur": "A. Danjean",
+       "numero": 13,
+       "buts": 3
+      },
+      {
+       "joueur": "E. Morand Souchaud",
+       "numero": 6,
+       "buts": 1
+      },
+      {
+       "joueur": "S. Logerot",
+       "numero": 5,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Horel",
+       "numero": 11,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Jardin Bellavary",
+       "numero": 4,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Bentaha",
+       "numero": 3,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Messan",
+       "numero": 14,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Totoyan",
+       "numero": 15,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2710088",
@@ -11954,15 +12603,15 @@
     }
    ],
    "bilan": {
-    "joues": 4,
-    "victoires": 4,
+    "joues": 5,
+    "victoires": 5,
     "nuls": 0,
     "defaites": 0,
-    "bp": 136,
-    "bc": 10
+    "bp": 156,
+    "bc": 19
    },
-   "forme": "VVVV",
-   "place": 2,
+   "forme": "VVVVV",
+   "place": 1,
    "nb_equipes": 4,
    "collectif": "u11-mixte-1"
   },
@@ -11984,53 +12633,53 @@
     {
      "place": 1,
      "equipe": "COM BAGNEUX",
-     "points": 15,
-     "joues": 5,
-     "gagnes": 5,
+     "points": 18,
+     "joues": 6,
+     "gagnes": 6,
      "nuls": 0,
      "perdus": 0,
-     "bp": 87,
-     "bc": 48,
-     "diff": 39,
+     "bp": 101,
+     "bc": 57,
+     "diff": 44,
      "nous": false
     },
     {
      "place": 2,
      "equipe": "ISSY HBM 2",
-     "points": 15,
-     "joues": 6,
+     "points": 16,
+     "joues": 7,
      "gagnes": 4,
      "nuls": 1,
-     "perdus": 1,
-     "bp": 115,
-     "bc": 53,
-     "diff": 62,
+     "perdus": 2,
+     "bp": 123,
+     "bc": 70,
+     "diff": 53,
      "nous": false
     },
     {
      "place": 3,
      "equipe": "CLAMART HANDBALL 2",
-     "points": 9,
-     "joues": 5,
+     "points": 10,
+     "joues": 6,
      "gagnes": 2,
      "nuls": 0,
-     "perdus": 3,
-     "bp": 66,
-     "bc": 66,
-     "diff": 0,
+     "perdus": 4,
+     "bp": 75,
+     "bc": 80,
+     "diff": -5,
      "nous": true
     },
     {
      "place": 4,
      "equipe": "CHAVILLE HB 2",
-     "points": 7,
-     "joues": 4,
-     "gagnes": 1,
+     "points": 10,
+     "joues": 5,
+     "gagnes": 2,
      "nuls": 1,
      "perdus": 2,
-     "bp": 57,
-     "bc": 47,
-     "diff": 10,
+     "bp": 74,
+     "bc": 55,
+     "diff": 19,
      "nous": false
     },
     {
@@ -12670,17 +13319,116 @@
      "domicile": false,
      "adversaire": "COM BAGNEUX",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2025-08-26-8a5e2345-1207-4ede-a709-6adf0ee8ce98.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 9,
+     "score_eux": 14,
+     "mt_nous": 3,
+     "mt_eux": 4,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixte-33056/poule-195550/rencontre-2710055/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVSUR.pdf",
      "salle": {
       "nom": "HENRI-WALLON",
       "adresse": "1 AVENUE DE STALINGRAD 92220 BAGNEUX"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "A. Pugnet Aupetit",
+       "numero": 72,
+       "buts": 2
+      },
+      {
+       "joueur": "D. Schiellein",
+       "numero": 35,
+       "buts": 2
+      },
+      {
+       "joueur": "E. Wiebach",
+       "numero": 38,
+       "buts": 2
+      },
+      {
+       "joueur": "I. Combe",
+       "numero": 2,
+       "buts": 2
+      },
+      {
+       "joueur": "J. Le Miere",
+       "numero": 14,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Boubaker",
+       "numero": 99,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Khelifa",
+       "numero": 98,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Sorlet",
+       "numero": 23,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Merimi",
+       "numero": 80,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "E. Bonnin",
+       "numero": 4,
+       "buts": 7
+      },
+      {
+       "joueur": "M. Cyrille Laurencine",
+       "numero": 12,
+       "buts": 3
+      },
+      {
+       "joueur": "T. Diouf",
+       "numero": 5,
+       "buts": 2
+      },
+      {
+       "joueur": "A. Michelot",
+       "numero": 2,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Vitorino",
+       "numero": 1,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Badreddine",
+       "numero": 9,
+       "buts": 0
+      },
+      {
+       "joueur": "I. Chemli",
+       "numero": 6,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Tetaud",
+       "numero": 7,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Verhoeven",
+       "numero": 11,
+       "buts": 0
+      },
+      {
+       "joueur": "T. Joubert",
+       "numero": 13,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2710033",
@@ -12714,14 +13462,14 @@
     }
    ],
    "bilan": {
-    "joues": 5,
+    "joues": 6,
     "victoires": 2,
     "nuls": 0,
-    "defaites": 3,
-    "bp": 66,
-    "bc": 66
+    "defaites": 4,
+    "bp": 75,
+    "bc": 80
    },
-   "forme": "DDVVD",
+   "forme": "DVVDD",
    "place": 3,
    "nb_equipes": 5,
    "collectif": "u11-f-2"
@@ -12770,14 +13518,14 @@
     {
      "place": 3,
      "equipe": "AS FONTENAY-AUX-ROSES 2",
-     "points": 11,
-     "joues": 6,
-     "gagnes": 2,
+     "points": 14,
+     "joues": 7,
+     "gagnes": 3,
      "nuls": 1,
      "perdus": 3,
-     "bp": 55,
-     "bc": 84,
-     "diff": -29,
+     "bp": 68,
+     "bc": 87,
+     "diff": -19,
      "nous": false
     },
     {
@@ -12796,14 +13544,14 @@
     {
      "place": 5,
      "equipe": "CLAMART HANDBALL 3",
-     "points": 4,
-     "joues": 4,
+     "points": 5,
+     "joues": 5,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 4,
-     "bp": 22,
-     "bc": 87,
-     "diff": -65,
+     "perdus": 5,
+     "bp": 25,
+     "bc": 100,
+     "diff": -75,
      "nous": true
     }
    ],
@@ -13301,17 +14049,91 @@
      "domicile": true,
      "adversaire": "AS FONTENAY-AUX-ROSES 2",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2026-09-18-06b4d55f-daab-479d-8a51-95cfca4b6c09.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
+     "score_nous": 3,
+     "score_eux": 13,
+     "mt_nous": 3,
+     "mt_eux": 13,
+     "resultat": "D",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixte-33056/poule-195628/rencontre-2711012/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVUGU.pdf",
      "salle": {
       "nom": "GYMNASE DU PETIT CLAMART",
       "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     }
+     },
+     "buteurs": [
+      {
+       "joueur": "K. Dehon Laskri",
+       "numero": 1,
+       "buts": 3
+      },
+      {
+       "joueur": "I. Chehboun",
+       "numero": 24,
+       "buts": 0
+      },
+      {
+       "joueur": "I. Seraline",
+       "numero": 36,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Hsaini",
+       "numero": 84,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Zarrad",
+       "numero": 20,
+       "buts": 0
+      },
+      {
+       "joueur": "T. Plotton",
+       "numero": 21,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "O. Djebali",
+       "numero": 2,
+       "buts": 13
+      },
+      {
+       "joueur": "A. Bekhti",
+       "numero": 11,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Hamrouni",
+       "numero": 7,
+       "buts": 0
+      },
+      {
+       "joueur": "C. Alves Vieira",
+       "numero": 5,
+       "buts": 0
+      },
+      {
+       "joueur": "C. Cruzet",
+       "numero": 9,
+       "buts": 0
+      },
+      {
+       "joueur": "E. Attipoe",
+       "numero": 10,
+       "buts": 0
+      },
+      {
+       "joueur": "J. Berhouma Ghandri",
+       "numero": 12,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Verdier Seror",
+       "numero": 3,
+       "buts": 0
+      }
+     ]
     },
     {
      "id": "2710989",
@@ -13345,14 +14167,14 @@
     }
    ],
    "bilan": {
-    "joues": 4,
+    "joues": 5,
     "victoires": 0,
     "nuls": 0,
-    "defaites": 4,
-    "bp": 22,
-    "bc": 87
+    "defaites": 5,
+    "bp": 25,
+    "bc": 100
    },
-   "forme": "DDDD",
+   "forme": "DDDDD",
    "place": 5,
    "nb_equipes": 5,
    "collectif": "u11-mixte-3"
