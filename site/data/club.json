@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-13T19:53:49+00:00",
+ "mis_a_jour": "2026-12-14T00:10:00+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -1615,6 +1615,32 @@
    "classement": [
     {
      "place": 1,
+     "equipe": "LA CLICHOISE HB",
+     "points": 23,
+     "joues": 8,
+     "gagnes": 7,
+     "nuls": 1,
+     "perdus": 0,
+     "bp": 254,
+     "bc": 186,
+     "diff": 68,
+     "nous": false
+    },
+    {
+     "place": 2,
+     "equipe": "LEVALLOIS SC",
+     "points": 21,
+     "joues": 8,
+     "gagnes": 6,
+     "nuls": 1,
+     "perdus": 1,
+     "bp": 195,
+     "bc": 171,
+     "diff": 24,
+     "nous": false
+    },
+    {
+     "place": 3,
      "equipe": "STADE DE VANVES 1B",
      "points": 21,
      "joues": 9,
@@ -1624,32 +1650,6 @@
      "bp": 223,
      "bc": 191,
      "diff": 32,
-     "nous": false
-    },
-    {
-     "place": 2,
-     "equipe": "LA CLICHOISE HB",
-     "points": 20,
-     "joues": 7,
-     "gagnes": 6,
-     "nuls": 1,
-     "perdus": 0,
-     "bp": 227,
-     "bc": 161,
-     "diff": 66,
-     "nous": false
-    },
-    {
-     "place": 3,
-     "equipe": "LEVALLOIS SC",
-     "points": 20,
-     "joues": 7,
-     "gagnes": 6,
-     "nuls": 1,
-     "perdus": 0,
-     "bp": 170,
-     "bc": 144,
-     "diff": 26,
      "nous": false
     },
     {
