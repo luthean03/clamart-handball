@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-16T20:04:27+00:00",
+ "mis_a_jour": "2026-12-16T22:47:33+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -6794,7 +6794,7 @@
     },
     {
      "id": "2799792",
-     "date": null,
+     "date": "2027-01-24T14:00:00+01:00",
      "journee": 4,
      "domicile": false,
      "adversaire": "STADE FRANCAIS",
@@ -6805,7 +6805,11 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-202502/rencontre-2799792/",
-     "feuille_de_match": null
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "SUCHET",
+      "adresse": "25 avenue du marechal franchet d’esperey 75016 PARIS 16e"
+     }
     },
     {
      "id": "2799796",
@@ -8798,6 +8802,25 @@
      ]
     },
     {
+     "id": "2801317",
+     "date": "2027-04-25T12:30:00+02:00",
+     "journee": 7,
+     "domicile": false,
+     "adversaire": "STADE FRANCAIS",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-26-e7adcd63-47af-4973-89ef-5e4bc9ff1161.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-championnat-92-75-33472/poule-202802/rencontre-2801317/",
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "SUCHET",
+      "adresse": "25 avenue du marechal franchet d’esperey 75016 PARIS 16e"
+     }
+    },
+    {
      "id": "2801302",
      "date": null,
      "journee": 2,
@@ -8870,21 +8893,6 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-championnat-92-75-33472/poule-202802/rencontre-2801314/",
-     "feuille_de_match": null
-    },
-    {
-     "id": "2801317",
-     "date": null,
-     "journee": 7,
-     "domicile": false,
-     "adversaire": "STADE FRANCAIS",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-26-e7adcd63-47af-4973-89ef-5e4bc9ff1161.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-championnat-92-75-33472/poule-202802/rencontre-2801317/",
      "feuille_de_match": null
     },
     {

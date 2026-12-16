@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//clamart-handball//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Clamart Handball - U15 M
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VEVENT
+UID:ffhb-2801317-33472-clamart-hb@clamart-handball
+DTSTAMP:20261216T224902Z
+DTSTART:20270425T103000Z
+DTEND:20270425T120000Z
+SUMMARY:STADE FRANCAIS - Clamart Handball U15 M
+DESCRIPTION:U15M - CHAMPIONNAT 92-75\nhttps://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-championnat-92-75-33472/poule-202802/rencontre-2801317/
+LOCATION:SUCHET\, 25 avenue du marechal franchet d’esperey 75016 PARIS 16e
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//clamart-handball//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Clamart Handball - U18 F
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VEVENT
+UID:ffhb-2799792-33458-clamart-hb@clamart-handball
+DTSTAMP:20261216T224902Z
+DTSTART:20270124T130000Z
+DTEND:20270124T143000Z
+SUMMARY:STADE FRANCAIS - Clamart Handball U18 F
+DESCRIPTION:U18F CHAMPIONNAT 92-75\nhttps://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18f-championnat-92-75-33458/poule-202502/rencontre-2799792/
+LOCATION:SUCHET\, 25 avenue du marechal franchet d’esperey 75016 PARIS 16e
+END:VEVENT
+END:VCALENDAR
