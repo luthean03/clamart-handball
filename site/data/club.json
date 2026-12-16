@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-16T15:57:05+00:00",
+ "mis_a_jour": "2026-12-16T19:09:41+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -4135,6 +4135,25 @@
      ]
     },
     {
+     "id": "2673820",
+     "date": "2027-01-23T20:45:00+01:00",
+     "journee": 12,
+     "domicile": false,
+     "adversaire": "LEVALLOIS SC 1D",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2024-06-13-a9f3dbc8-f25b-440a-bad5-96f2f9ee4371.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-masculins-division-2-territoriale-92-75-32546/poule-191113/rencontre-2673820/",
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "JEAN-PHILIPPE-GATIEN",
+      "adresse": "10 RUE LEON-JAMIN 92300 LEVALLOIS PERRET"
+     }
+    },
+    {
      "id": "2673828",
      "date": "2027-02-27T18:45:00+01:00",
      "journee": 14,
@@ -4166,21 +4185,6 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-masculins-division-2-territoriale-92-75-32546/poule-191113/rencontre-2673816/",
-     "feuille_de_match": null
-    },
-    {
-     "id": "2673820",
-     "date": null,
-     "journee": 12,
-     "domicile": false,
-     "adversaire": "LEVALLOIS SC 1D",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2024-06-13-a9f3dbc8-f25b-440a-bad5-96f2f9ee4371.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-masculins-division-2-territoriale-92-75-32546/poule-191113/rencontre-2673820/",
      "feuille_de_match": null
     },
     {
