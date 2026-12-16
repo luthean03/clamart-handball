@@ -345,10 +345,10 @@
   },
   "u15-m:2801317": {
    "adversaire": "STADE FRANCAIS",
-   "date": null,
+   "date": "2027-04-25T12:30:00+02:00",
    "domicile": false,
    "equipe_id": "33472-clamart-hb",
-   "salle": null
+   "salle": "SUCHET"
   },
   "u15-m:2801319": {
    "adversaire": "HBC ANTONY 2",
@@ -373,10 +373,10 @@
   },
   "u18-f:2799792": {
    "adversaire": "STADE FRANCAIS",
-   "date": null,
+   "date": "2027-01-24T14:00:00+01:00",
    "domicile": false,
    "equipe_id": "33458-clamart-hb",
-   "salle": null
+   "salle": "SUCHET"
   },
   "u18-f:2799796": {
    "adversaire": "COURBEVOIE HB",
