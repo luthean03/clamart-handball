@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-16T19:09:41+00:00",
+ "mis_a_jour": "2026-12-16T20:04:27+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -1421,6 +1421,25 @@
      ]
     },
     {
+     "id": "2644346",
+     "date": "2027-02-27T20:30:00+01:00",
+     "journee": 14,
+     "domicile": false,
+     "adversaire": "STADE FRANCAIS",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-26-e7adcd63-47af-4973-89ef-5e4bc9ff1161.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-feminines-division-1-territoriale-92-75-32542/poule-191104/rencontre-2644346/",
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "SUCHET",
+      "adresse": "25 avenue du marechal franchet d’esperey 75016 PARIS 16e"
+     }
+    },
+    {
      "id": "2644328",
      "date": null,
      "journee": 11,
@@ -1463,21 +1482,6 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-feminines-division-1-territoriale-92-75-32542/poule-191104/rencontre-2644340/",
-     "feuille_de_match": null
-    },
-    {
-     "id": "2644346",
-     "date": null,
-     "journee": 14,
-     "domicile": false,
-     "adversaire": "STADE FRANCAIS",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-26-e7adcd63-47af-4973-89ef-5e4bc9ff1161.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-feminines-division-1-territoriale-92-75-32542/poule-191104/rencontre-2644346/",
      "feuille_de_match": null
     },
     {
