@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-16T09:21:33+00:00",
+ "mis_a_jour": "2026-12-16T15:57:05+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -68,7 +68,8 @@
    "categorie": "U18",
    "genre": "F",
    "equipes": [
-    "33458-clamart-hb"
+    "33458-clamart-hb",
+    "33986-clamart-handball"
    ]
   },
   {
@@ -7981,6 +7982,49 @@
    "place": 3,
    "nb_equipes": 6,
    "collectif": "u18-m"
+  },
+  {
+   "id": "33986-clamart-handball",
+   "nom": "U18 F",
+   "libelle_ffhb": "CLAMART HANDBALL",
+   "competition": "U18 F - COUPE DU 92",
+   "detail": "Coupe",
+   "organisateur": "COMITE DES HAUTS-DE-SEINE",
+   "niveau": "departemental",
+   "categorie": "U18",
+   "genre": "F",
+   "phase": "1ER TOUR - U18 F - COUPE DU 92",
+   "poule": "MATCH 4",
+   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18-f-coupe-du-92-33986/equipe-2246698/",
+   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18-f-coupe-du-92-33986/poule-203294/classements/",
+   "classement": null,
+   "matchs": [
+    {
+     "id": "2809207",
+     "date": null,
+     "journee": 1,
+     "domicile": true,
+     "adversaire": "ENTENTE SURESNES-NANTERRE",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2023-08-04-5aa158bc-d6d3-4acc-8a56-4a06006ae5a5.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18-f-coupe-du-92-33986/poule-203294/rencontre-2809207/",
+     "feuille_de_match": null
+    }
+   ],
+   "bilan": {
+    "joues": 0,
+    "victoires": 0,
+    "nuls": 0,
+    "defaites": 0,
+    "bp": 0,
+    "bc": 0
+   },
+   "forme": "",
+   "collectif": "u18-f"
   },
   {
    "id": "33472-clamart-hb",
