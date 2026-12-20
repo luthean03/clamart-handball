@@ -11,9 +11,18 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-20T10:47:19+00:00",
+ "mis_a_jour": "2026-12-20T14:52:39+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
+  {
+   "id": "seniors-f",
+   "nom": "Seniors F",
+   "categorie": "seniors",
+   "genre": "F",
+   "equipes": [
+    "32542-clamart-hb"
+   ]
+  },
   {
    "id": "seniors-f-1b",
    "nom": "Seniors F2",
@@ -50,8 +59,7 @@
    "categorie": "seniors",
    "genre": "F",
    "equipes": [
-    "33243-clamart-handball-1",
-    "32542-clamart-hb"
+    "33243-clamart-handball-1"
    ]
   },
   {
@@ -151,7 +159,7 @@
  "equipes": [
   {
    "id": "32542-clamart-hb",
-   "nom": "Seniors F1",
+   "nom": "Seniors F",
    "libelle_ffhb": "CLAMART HB",
    "competition": "+16 ANS FEMININES - DIVISION 1 TERRITORIALE 92-75",
    "detail": "Division 1 territoriale 92-75",
