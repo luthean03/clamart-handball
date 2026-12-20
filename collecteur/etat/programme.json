@@ -1,5 +1,82 @@
 {
  "matchs": {
+  "seniors-f-1:2644328": {
+   "adversaire": "MARTIGUA SCL",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "32542-clamart-hb",
+   "salle": null
+  },
+  "seniors-f-1:2644334": {
+   "adversaire": "COM BAGNEUX",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "32542-clamart-hb",
+   "salle": null
+  },
+  "seniors-f-1:2644340": {
+   "adversaire": "AC BOULOGNE-BILLANCOURT 1B",
+   "date": null,
+   "domicile": false,
+   "equipe_id": "32542-clamart-hb",
+   "salle": null
+  },
+  "seniors-f-1:2644346": {
+   "adversaire": "STADE FRANCAIS",
+   "date": "2027-02-27T20:30:00+01:00",
+   "domicile": false,
+   "equipe_id": "32542-clamart-hb",
+   "salle": "SUCHET"
+  },
+  "seniors-f-1:2644352": {
+   "adversaire": "PARIS ST-GERMAIN HB",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "32542-clamart-hb",
+   "salle": null
+  },
+  "seniors-f-1:2644358": {
+   "adversaire": "ENT SURESNES-NANTERRE",
+   "date": null,
+   "domicile": false,
+   "equipe_id": "32542-clamart-hb",
+   "salle": null
+  },
+  "seniors-f-1:2644364": {
+   "adversaire": "BOIS-COLOMBES SP. 1B",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "32542-clamart-hb",
+   "salle": null
+  },
+  "seniors-f-1:2644370": {
+   "adversaire": "ES COLOMBIENNE 1C",
+   "date": null,
+   "domicile": false,
+   "equipe_id": "32542-clamart-hb",
+   "salle": null
+  },
+  "seniors-f-1:2644376": {
+   "adversaire": "PARIS UC 1C",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "32542-clamart-hb",
+   "salle": null
+  },
+  "seniors-f-1:2644388": {
+   "adversaire": "PARIS SC 1C",
+   "date": null,
+   "domicile": true,
+   "equipe_id": "32542-clamart-hb",
+   "salle": null
+  },
+  "seniors-f-1:2644394": {
+   "adversaire": "MARTIGUA SCL",
+   "date": null,
+   "domicile": false,
+   "equipe_id": "32542-clamart-hb",
+   "salle": null
+  },
   "seniors-f-1:2797244": {
    "adversaire": "AS POISSY HB",
    "date": "2026-12-20T16:00:00+01:00",
@@ -26,90 +103,6 @@
    "date": null,
    "domicile": true,
    "equipe_id": "32543-clamart-hb-1b",
-   "salle": null
-  },
-  "seniors-f:2644304": {
-   "adversaire": "ES COLOMBIENNE 1C",
-   "date": "2026-11-14T18:00:00+01:00",
-   "domicile": true,
-   "equipe_id": "32542-clamart-hb",
-   "salle": "GYMNASE DU PETIT CLAMART"
-  },
-  "seniors-f:2644328": {
-   "adversaire": "MARTIGUA SCL",
-   "date": null,
-   "domicile": true,
-   "equipe_id": "32542-clamart-hb",
-   "salle": null
-  },
-  "seniors-f:2644334": {
-   "adversaire": "COM BAGNEUX",
-   "date": null,
-   "domicile": true,
-   "equipe_id": "32542-clamart-hb",
-   "salle": null
-  },
-  "seniors-f:2644340": {
-   "adversaire": "AC BOULOGNE-BILLANCOURT 1B",
-   "date": null,
-   "domicile": false,
-   "equipe_id": "32542-clamart-hb",
-   "salle": null
-  },
-  "seniors-f:2644346": {
-   "adversaire": "STADE FRANCAIS",
-   "date": "2027-02-27T20:30:00+01:00",
-   "domicile": false,
-   "equipe_id": "32542-clamart-hb",
-   "salle": "SUCHET"
-  },
-  "seniors-f:2644352": {
-   "adversaire": "PARIS ST-GERMAIN HB",
-   "date": null,
-   "domicile": true,
-   "equipe_id": "32542-clamart-hb",
-   "salle": null
-  },
-  "seniors-f:2644358": {
-   "adversaire": "ENT SURESNES-NANTERRE",
-   "date": null,
-   "domicile": false,
-   "equipe_id": "32542-clamart-hb",
-   "salle": null
-  },
-  "seniors-f:2644364": {
-   "adversaire": "BOIS-COLOMBES SP. 1B",
-   "date": null,
-   "domicile": true,
-   "equipe_id": "32542-clamart-hb",
-   "salle": null
-  },
-  "seniors-f:2644370": {
-   "adversaire": "ES COLOMBIENNE 1C",
-   "date": null,
-   "domicile": false,
-   "equipe_id": "32542-clamart-hb",
-   "salle": null
-  },
-  "seniors-f:2644376": {
-   "adversaire": "PARIS UC 1C",
-   "date": null,
-   "domicile": true,
-   "equipe_id": "32542-clamart-hb",
-   "salle": null
-  },
-  "seniors-f:2644388": {
-   "adversaire": "PARIS SC 1C",
-   "date": null,
-   "domicile": true,
-   "equipe_id": "32542-clamart-hb",
-   "salle": null
-  },
-  "seniors-f:2644394": {
-   "adversaire": "MARTIGUA SCL",
-   "date": null,
-   "domicile": false,
-   "equipe_id": "32542-clamart-hb",
    "salle": null
   },
   "seniors-m:2673816": {
