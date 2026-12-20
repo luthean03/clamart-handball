@@ -344,6 +344,8 @@ def collecter_competition(comp: dict, page: dict, maintenant: datetime) -> list[
         #     pas encore programmés n'ont pas de salle connue, leur page n'est pas téléchargée
         for r, dom in items:
             s1, s2 = ff._int(r.get("equipe1Score")), ff._int(r.get("equipe2Score"))
+            if (s1 is None) != (s2 is None):      # un seul score publié = forfait
+                s1, s2 = s1 or 0, s2 or 0
             joue = s1 is not None and s2 is not None
             nous, eux = (s1, s2) if dom else (s2, s1)
             chemin = f"{racine}poule-{r.get('extPouleId')}/rencontre-{r.get('ext_rencontreId')}/"
