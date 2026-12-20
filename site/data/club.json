@@ -11,9 +11,19 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-20T14:52:39+00:00",
+ "mis_a_jour": "2026-12-20T15:13:09+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
+  {
+   "id": "seniors-f-1",
+   "nom": "Seniors F1",
+   "categorie": "seniors",
+   "genre": "F",
+   "equipes": [
+    "32542-clamart-hb",
+    "33243-clamart-handball-1"
+   ]
+  },
   {
    "id": "seniors-f-1b",
    "nom": "Seniors F2",
@@ -42,16 +52,6 @@
    "equipes": [
     "33711-clamart-hb",
     "33562-clamart-hb"
-   ]
-  },
-  {
-   "id": "seniors-f-1",
-   "nom": "Seniors F1",
-   "categorie": "seniors",
-   "genre": "F",
-   "equipes": [
-    "33243-clamart-handball-1",
-    "32542-clamart-hb"
    ]
   },
   {
@@ -1120,16 +1120,18 @@
      "adversaire": "ES COLOMBIENNE 1C",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2018-09-07-8eae32a7-e3da-403b-807a-b56aad9dccaa.webp",
      "score_nous": 20,
-     "score_eux": null,
+     "score_eux": 0,
      "mt_nous": null,
      "mt_eux": null,
-     "resultat": null,
+     "resultat": "V",
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-feminines-division-1-territoriale-92-75-32542/poule-191104/rencontre-2644304/",
-     "feuille_de_match": null,
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/R/WAGRVXK.pdf",
      "salle": {
       "nom": "GYMNASE DU PETIT CLAMART",
       "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     }
+     },
+     "buteurs": [],
+     "buteurs_adverses": []
     },
     {
      "id": "2644310",
@@ -1583,14 +1585,14 @@
     }
    ],
    "bilan": {
-    "joues": 8,
-    "victoires": 6,
+    "joues": 9,
+    "victoires": 7,
     "nuls": 0,
     "defaites": 2,
-    "bp": 231,
+    "bp": 251,
     "bc": 170
    },
-   "forme": "VVDVV",
+   "forme": "VDVVV",
    "place": 3,
    "nb_equipes": 11,
    "collectif": "seniors-f-1"
