@@ -27,7 +27,8 @@
   },
   "collectifs": {
     "commentaire": "Optionnel : forcer le collectif d'une équipe. Clé = equipe_id, valeur = id de collectif (minuscules, chiffres, tirets).",
-    "33056-clamart-handball-2": "u11-f-2"
+    "33056-clamart-handball-2": "u11-f-2",
+    "32542-clamart-hb": "seniors-f-1"
   },
   "notifications": {
     "fuseau": "Europe/Paris",
