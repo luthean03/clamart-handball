@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-25T20:54:29+00:00",
+ "mis_a_jour": "2026-12-25T23:14:28+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -6091,7 +6091,7 @@
     },
     {
      "place": 2,
-     "equipe": "ISSY-PARIS HAND",
+     "equipe": "ISSY-PARIS HAND 2",
      "points": 4,
      "joues": 2,
      "gagnes": 1,
@@ -6703,7 +6703,7 @@
      "date": "2026-12-06T11:30:00+01:00",
      "journee": 1,
      "domicile": true,
-     "adversaire": "ISSY-PARIS HAND",
+     "adversaire": "ISSY-PARIS HAND 2",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2017-07-03-161d0d1a-c15f-4ebf-b0ea-0ef9cca2d027.webp",
      "score_nous": 28,
      "score_eux": 25,
@@ -6978,7 +6978,7 @@
      "date": null,
      "journee": 6,
      "domicile": true,
-     "adversaire": "ISSY-PARIS HAND",
+     "adversaire": "ISSY-PARIS HAND 2",
      "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2017-07-03-161d0d1a-c15f-4ebf-b0ea-0ef9cca2d027.webp",
      "score_nous": null,
      "score_eux": null,
