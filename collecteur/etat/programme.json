@@ -2,10 +2,10 @@
  "matchs": {
   "seniors-f-1:2644328": {
    "adversaire": "MARTIGUA SCL",
-   "date": null,
+   "date": "2027-01-09T20:30:00+01:00",
    "domicile": true,
    "equipe_id": "32542-clamart-hb",
-   "salle": null
+   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "seniors-f-1:2644334": {
    "adversaire": "COM BAGNEUX",
@@ -50,7 +50,7 @@
    "salle": null
   },
   "seniors-f-1:2644370": {
-   "adversaire": "ES COLOMBIENNE 1C",
+   "adversaire": "ETOILE SPORTIVE COLOMBIENNE HANDBALL 1C",
    "date": null,
    "domicile": false,
    "equipe_id": "32542-clamart-hb",
