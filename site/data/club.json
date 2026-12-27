@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-27T15:41:13+00:00",
+ "mis_a_jour": "2026-12-27T17:08:21+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -88,8 +88,8 @@
    "categorie": "U13",
    "genre": "F",
    "equipes": [
-    "33624-clamart-hb",
-    "33004-clamart-handball"
+    "33004-clamart-handball",
+    "33624-clamart-hb"
    ]
   },
   {
@@ -9114,6 +9114,708 @@
    "collectif": "u15-m"
   },
   {
+   "id": "33004-clamart-handball",
+   "nom": "U13 F",
+   "libelle_ffhb": "CLAMART HANDBALL",
+   "competition": "U13F - DELAYAGES",
+   "detail": "Délayages",
+   "organisateur": "COMITE DES HAUTS-DE-SEINE",
+   "niveau": "departemental",
+   "categorie": "U13",
+   "genre": "F",
+   "phase": "U13F - DELAYAGES J3",
+   "poule": "POULE R",
+   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-delayages-33004/equipe-2209452/",
+   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-delayages-33004/poule-198316/classements/",
+   "classement": [
+    {
+     "place": 1,
+     "equipe": "AC BOULOGNE-BILLANCOURT",
+     "points": 3,
+     "joues": 1,
+     "gagnes": 1,
+     "nuls": 0,
+     "perdus": 0,
+     "bp": 23,
+     "bc": 6,
+     "diff": 17,
+     "nous": false
+    },
+    {
+     "place": 2,
+     "equipe": "CLAMART HANDBALL",
+     "points": 1,
+     "joues": 1,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 1,
+     "bp": 6,
+     "bc": 23,
+     "diff": -17,
+     "nous": true
+    }
+   ],
+   "matchs": [
+    {
+     "id": "2702666",
+     "date": "2026-09-26T14:45:00+02:00",
+     "journee": 1,
+     "domicile": false,
+     "adversaire": "COURBEVOIE HB",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2024-04-01-a7a598a0-8801-4e70-bb52-b662975ff60b.webp",
+     "score_nous": 3,
+     "score_eux": 19,
+     "mt_nous": 2,
+     "mt_eux": 11,
+     "resultat": "D",
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-delayages-33004/poule-194878/rencontre-2702666/",
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVHGJ.pdf",
+     "salle": {
+      "nom": "JEAN-BLOT",
+      "adresse": "21 RUE PIERRE-BROSSOLETTE 92400 COURBEVOIE"
+     },
+     "buteurs": [
+      {
+       "joueur": "A. Belaskri",
+       "numero": 5,
+       "buts": 3
+      },
+      {
+       "joueur": "A. Abbas",
+       "numero": 3,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Hamiche",
+       "numero": 16,
+       "buts": 0
+      },
+      {
+       "joueur": "C. Bohuon Bobard",
+       "numero": 36,
+       "buts": 0
+      },
+      {
+       "joueur": "H. Aljarab",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Delva",
+       "numero": 21,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Kammoun",
+       "numero": 7,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Hsaini",
+       "numero": 20,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Denis",
+       "numero": 40,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Aberkane",
+       "numero": 25,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Sissokho",
+       "numero": 23,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "M. Marchand Ducouret",
+       "numero": 15,
+       "buts": 9
+      },
+      {
+       "joueur": "I. Deshayes",
+       "numero": 13,
+       "buts": 5
+      },
+      {
+       "joueur": "C. Caillierez",
+       "numero": 7,
+       "buts": 3
+      },
+      {
+       "joueur": "G. Luneau",
+       "numero": 10,
+       "buts": 1
+      },
+      {
+       "joueur": "R. Baillarguet-Gajic",
+       "numero": 17,
+       "buts": 1
+      },
+      {
+       "joueur": "L. Roche",
+       "numero": 14,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Citali",
+       "numero": 5,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Forsa",
+       "numero": 9,
+       "buts": 0
+      },
+      {
+       "joueur": "O. Cousin",
+       "numero": 36,
+       "buts": 0
+      }
+     ]
+    },
+    {
+     "id": "2702667",
+     "date": "2026-09-26T14:45:00+02:00",
+     "journee": 1,
+     "domicile": false,
+     "adversaire": "STADE DE VANVES",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-24-bcf5748f-5b09-4186-8acb-17c6370edc77.webp",
+     "score_nous": 1,
+     "score_eux": 7,
+     "mt_nous": 0,
+     "mt_eux": 4,
+     "resultat": "D",
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-delayages-33004/poule-194878/rencontre-2702667/",
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVHGK.pdf",
+     "salle": {
+      "nom": "JEAN-BLOT",
+      "adresse": "21 RUE PIERRE-BROSSOLETTE 92400 COURBEVOIE"
+     },
+     "buteurs": [
+      {
+       "joueur": "A. Belaskri",
+       "numero": 5,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Abbas",
+       "numero": 3,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Hamiche",
+       "numero": 16,
+       "buts": 0
+      },
+      {
+       "joueur": "C. Bohuon Bobard",
+       "numero": 36,
+       "buts": 0
+      },
+      {
+       "joueur": "H. Aljarab",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Delva",
+       "numero": 21,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Kammoun",
+       "numero": 7,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Hsaini",
+       "numero": 20,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Denis",
+       "numero": 40,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Aberkane",
+       "numero": 25,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Sissokho",
+       "numero": 23,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "O. Nermond",
+       "numero": 15,
+       "buts": 2
+      },
+      {
+       "joueur": "C. Bonnouvrier",
+       "numero": 21,
+       "buts": 1
+      },
+      {
+       "joueur": "C. Sipp",
+       "numero": 99,
+       "buts": 1
+      },
+      {
+       "joueur": "K. Dawwa",
+       "numero": 7,
+       "buts": 1
+      },
+      {
+       "joueur": "L. Odelain",
+       "numero": 25,
+       "buts": 1
+      },
+      {
+       "joueur": "M. Andasse",
+       "numero": 16,
+       "buts": 1
+      },
+      {
+       "joueur": "J. Pereira Da Fonte",
+       "numero": 4,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Veyssier",
+       "numero": 8,
+       "buts": 0
+      }
+     ]
+    },
+    {
+     "id": "2739518",
+     "date": "2026-10-03T15:30:00+02:00",
+     "journee": 1,
+     "domicile": false,
+     "adversaire": "ISSY-PARIS HAND 1",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2017-07-03-161d0d1a-c15f-4ebf-b0ea-0ef9cca2d027.webp",
+     "score_nous": 0,
+     "score_eux": 32,
+     "mt_nous": 0,
+     "mt_eux": 17,
+     "resultat": "D",
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-delayages-33004/poule-197875/rencontre-2739518/",
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/X/WAGXNYG.pdf",
+     "salle": {
+      "nom": "SAINT-NICOLAS",
+      "adresse": "11/17 RUE VICTOR-HUGO 92130 ISSY LES MOULINEAUX"
+     },
+     "buteurs": [
+      {
+       "joueur": "A. Abbas",
+       "numero": 27,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Belaskri",
+       "numero": 28,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Hamiche",
+       "numero": 20,
+       "buts": 0
+      },
+      {
+       "joueur": "H. Aljarab",
+       "numero": 59,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Delva",
+       "numero": 50,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Kammoun",
+       "numero": 23,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Hsaini",
+       "numero": 51,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Denis",
+       "numero": 24,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Kraiem",
+       "numero": 15,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Sissokho",
+       "numero": 52,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "S. Colombe",
+       "numero": 13,
+       "buts": 7
+      },
+      {
+       "joueur": "S. Khelfaoui",
+       "numero": 17,
+       "buts": 6
+      },
+      {
+       "joueur": "Y. Lambert",
+       "numero": 7,
+       "buts": 5
+      },
+      {
+       "joueur": "A. Rabemiarana Mazzucotelli",
+       "numero": 37,
+       "buts": 3
+      },
+      {
+       "joueur": "B. Mayet Gerardin",
+       "numero": 8,
+       "buts": 3
+      },
+      {
+       "joueur": "L. Cayzac",
+       "numero": 5,
+       "buts": 3
+      },
+      {
+       "joueur": "L. Octavie",
+       "numero": 9,
+       "buts": 2
+      },
+      {
+       "joueur": "A. Peynet",
+       "numero": 18,
+       "buts": 1
+      },
+      {
+       "joueur": "E. Benfodda",
+       "numero": 31,
+       "buts": 1
+      },
+      {
+       "joueur": "G. Maillard",
+       "numero": 26,
+       "buts": 1
+      },
+      {
+       "joueur": "D. Soave",
+       "numero": 16,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Cassin",
+       "numero": 93,
+       "buts": 0
+      }
+     ]
+    },
+    {
+     "id": "2739519",
+     "date": "2026-10-03T15:30:00+02:00",
+     "journee": 1,
+     "domicile": false,
+     "adversaire": "BOIS-COLOMBES SP.",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2024-06-06-65638385-7389-43f9-baa2-c47aa0c97305.webp",
+     "score_nous": 0,
+     "score_eux": 19,
+     "mt_nous": 0,
+     "mt_eux": 10,
+     "resultat": "D",
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-delayages-33004/poule-197875/rencontre-2739519/",
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/X/WAGXNYH.pdf",
+     "salle": {
+      "nom": "SAINT-NICOLAS",
+      "adresse": "11/17 RUE VICTOR-HUGO 92130 ISSY LES MOULINEAUX"
+     },
+     "buteurs": [
+      {
+       "joueur": "A. Abbas",
+       "numero": 27,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Belaskri",
+       "numero": 28,
+       "buts": 0
+      },
+      {
+       "joueur": "A. Hamiche",
+       "numero": 20,
+       "buts": 0
+      },
+      {
+       "joueur": "H. Aljarab",
+       "numero": 59,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Delva",
+       "numero": 50,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Kammoun",
+       "numero": 23,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Hsaini",
+       "numero": 51,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Denis",
+       "numero": 24,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Kraiem",
+       "numero": 15,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Sissokho",
+       "numero": 52,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "E. Bellon",
+       "numero": 62,
+       "buts": 5
+      },
+      {
+       "joueur": "A. Dedjinou",
+       "numero": 6,
+       "buts": 3
+      },
+      {
+       "joueur": "A. Doare",
+       "numero": 68,
+       "buts": 3
+      },
+      {
+       "joueur": "L. Reber",
+       "numero": 25,
+       "buts": 3
+      },
+      {
+       "joueur": "M. Renault",
+       "numero": 29,
+       "buts": 3
+      },
+      {
+       "joueur": "A. Piotrowska",
+       "numero": 11,
+       "buts": 1
+      },
+      {
+       "joueur": "J. France",
+       "numero": 3,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Guedegbe",
+       "numero": 21,
+       "buts": 0
+      },
+      {
+       "joueur": "D. Pierre",
+       "numero": 28,
+       "buts": 0
+      },
+      {
+       "joueur": "J. Lhote",
+       "numero": 35,
+       "buts": 0
+      },
+      {
+       "joueur": "N. Abdesslam Amiot",
+       "numero": 32,
+       "buts": 0
+      },
+      {
+       "joueur": "T. Viellard",
+       "numero": 47,
+       "buts": 0
+      }
+     ]
+    },
+    {
+     "id": "2743439",
+     "date": "2026-10-11T11:30:00+02:00",
+     "journee": 1,
+     "domicile": true,
+     "adversaire": "AC BOULOGNE-BILLANCOURT",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2023-06-03-e7b37b0d-abbc-4623-9d38-ce7840be40f7.webp",
+     "score_nous": 6,
+     "score_eux": 23,
+     "mt_nous": 2,
+     "mt_eux": 9,
+     "resultat": "D",
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-delayages-33004/poule-198316/rencontre-2743439/",
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/X/WAGXVUP.pdf",
+     "salle": {
+      "nom": "PAUL-SOURIAU",
+      "adresse": "30 RUE DE SEINE 92100 BOULOGNE BILLANCOURT"
+     },
+     "buteurs": [
+      {
+       "joueur": "A. Belaskri",
+       "numero": 62,
+       "buts": 4
+      },
+      {
+       "joueur": "C. Bohuon Bobard",
+       "numero": 57,
+       "buts": 1
+      },
+      {
+       "joueur": "N. Denis",
+       "numero": 59,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Abbas",
+       "numero": 58,
+       "buts": 0
+      },
+      {
+       "joueur": "H. Aljarab",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Kammoun",
+       "numero": 51,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Hsaini",
+       "numero": 56,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Rami",
+       "numero": 63,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Aberkane",
+       "numero": 61,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Kraiem",
+       "numero": 55,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Sissokho",
+       "numero": 60,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "N. Albouy",
+       "numero": 26,
+       "buts": 9
+      },
+      {
+       "joueur": "L. Trabelsi",
+       "numero": 48,
+       "buts": 4
+      },
+      {
+       "joueur": "M. Hermite",
+       "numero": 28,
+       "buts": 3
+      },
+      {
+       "joueur": "A. Wallenwein",
+       "numero": 4,
+       "buts": 2
+      },
+      {
+       "joueur": "C. Allard",
+       "numero": 5,
+       "buts": 2
+      },
+      {
+       "joueur": "S. Apetor",
+       "numero": 32,
+       "buts": 2
+      },
+      {
+       "joueur": "E. Hertelendy",
+       "numero": 21,
+       "buts": 1
+      },
+      {
+       "joueur": "I. Ali",
+       "numero": 62,
+       "buts": 0
+      },
+      {
+       "joueur": "J. Arquier",
+       "numero": 43,
+       "buts": 0
+      },
+      {
+       "joueur": "J. Grapin Charraire",
+       "numero": 3,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Thibault-Mendes",
+       "numero": 38,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Wurtz",
+       "numero": 36,
+       "buts": 0
+      }
+     ]
+    }
+   ],
+   "bilan": {
+    "joues": 5,
+    "victoires": 0,
+    "nuls": 0,
+    "defaites": 5,
+    "bp": 10,
+    "bc": 100
+   },
+   "forme": "DDDDD",
+   "place": 2,
+   "nb_equipes": 2,
+   "collectif": "u13-f"
+  },
+  {
    "id": "33624-clamart-hb",
    "nom": "U13 F",
    "libelle_ffhb": "CLAMART HB",
@@ -10018,708 +10720,6 @@
    "forme": "DDVDD",
    "place": 5,
    "nb_equipes": 6,
-   "collectif": "u13-f"
-  },
-  {
-   "id": "33004-clamart-handball",
-   "nom": "U13 F",
-   "libelle_ffhb": "CLAMART HANDBALL",
-   "competition": "U13F - DELAYAGES",
-   "detail": "Délayages",
-   "organisateur": "COMITE DES HAUTS-DE-SEINE",
-   "niveau": "departemental",
-   "categorie": "U13",
-   "genre": "F",
-   "phase": "U13F - DELAYAGES J3",
-   "poule": "POULE R",
-   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-delayages-33004/equipe-2209452/",
-   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-delayages-33004/poule-198316/classements/",
-   "classement": [
-    {
-     "place": 1,
-     "equipe": "AC BOULOGNE-BILLANCOURT",
-     "points": 3,
-     "joues": 1,
-     "gagnes": 1,
-     "nuls": 0,
-     "perdus": 0,
-     "bp": 23,
-     "bc": 6,
-     "diff": 17,
-     "nous": false
-    },
-    {
-     "place": 2,
-     "equipe": "CLAMART HANDBALL",
-     "points": 1,
-     "joues": 1,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 1,
-     "bp": 6,
-     "bc": 23,
-     "diff": -17,
-     "nous": true
-    }
-   ],
-   "matchs": [
-    {
-     "id": "2702666",
-     "date": "2026-09-26T14:45:00+02:00",
-     "journee": 1,
-     "domicile": false,
-     "adversaire": "COURBEVOIE HB",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2024-04-01-a7a598a0-8801-4e70-bb52-b662975ff60b.webp",
-     "score_nous": 3,
-     "score_eux": 19,
-     "mt_nous": 2,
-     "mt_eux": 11,
-     "resultat": "D",
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-delayages-33004/poule-194878/rencontre-2702666/",
-     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVHGJ.pdf",
-     "salle": {
-      "nom": "JEAN-BLOT",
-      "adresse": "21 RUE PIERRE-BROSSOLETTE 92400 COURBEVOIE"
-     },
-     "buteurs": [
-      {
-       "joueur": "A. Belaskri",
-       "numero": 5,
-       "buts": 3
-      },
-      {
-       "joueur": "A. Abbas",
-       "numero": 3,
-       "buts": 0
-      },
-      {
-       "joueur": "A. Hamiche",
-       "numero": 16,
-       "buts": 0
-      },
-      {
-       "joueur": "C. Bohuon Bobard",
-       "numero": 36,
-       "buts": 0
-      },
-      {
-       "joueur": "H. Aljarab",
-       "numero": 1,
-       "buts": 0
-      },
-      {
-       "joueur": "L. Delva",
-       "numero": 21,
-       "buts": 0
-      },
-      {
-       "joueur": "L. Kammoun",
-       "numero": 7,
-       "buts": 0
-      },
-      {
-       "joueur": "M. Hsaini",
-       "numero": 20,
-       "buts": 0
-      },
-      {
-       "joueur": "N. Denis",
-       "numero": 40,
-       "buts": 0
-      },
-      {
-       "joueur": "S. Aberkane",
-       "numero": 25,
-       "buts": 0
-      },
-      {
-       "joueur": "S. Sissokho",
-       "numero": 23,
-       "buts": 0
-      }
-     ],
-     "buteurs_adverses": [
-      {
-       "joueur": "M. Marchand Ducouret",
-       "numero": 15,
-       "buts": 9
-      },
-      {
-       "joueur": "I. Deshayes",
-       "numero": 13,
-       "buts": 5
-      },
-      {
-       "joueur": "C. Caillierez",
-       "numero": 7,
-       "buts": 3
-      },
-      {
-       "joueur": "G. Luneau",
-       "numero": 10,
-       "buts": 1
-      },
-      {
-       "joueur": "R. Baillarguet-Gajic",
-       "numero": 17,
-       "buts": 1
-      },
-      {
-       "joueur": "L. Roche",
-       "numero": 14,
-       "buts": 0
-      },
-      {
-       "joueur": "M. Citali",
-       "numero": 5,
-       "buts": 0
-      },
-      {
-       "joueur": "M. Forsa",
-       "numero": 9,
-       "buts": 0
-      },
-      {
-       "joueur": "O. Cousin",
-       "numero": 36,
-       "buts": 0
-      }
-     ]
-    },
-    {
-     "id": "2702667",
-     "date": "2026-09-26T14:45:00+02:00",
-     "journee": 1,
-     "domicile": false,
-     "adversaire": "STADE DE VANVES",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-24-bcf5748f-5b09-4186-8acb-17c6370edc77.webp",
-     "score_nous": 1,
-     "score_eux": 7,
-     "mt_nous": 0,
-     "mt_eux": 4,
-     "resultat": "D",
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-delayages-33004/poule-194878/rencontre-2702667/",
-     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVHGK.pdf",
-     "salle": {
-      "nom": "JEAN-BLOT",
-      "adresse": "21 RUE PIERRE-BROSSOLETTE 92400 COURBEVOIE"
-     },
-     "buteurs": [
-      {
-       "joueur": "A. Belaskri",
-       "numero": 5,
-       "buts": 1
-      },
-      {
-       "joueur": "A. Abbas",
-       "numero": 3,
-       "buts": 0
-      },
-      {
-       "joueur": "A. Hamiche",
-       "numero": 16,
-       "buts": 0
-      },
-      {
-       "joueur": "C. Bohuon Bobard",
-       "numero": 36,
-       "buts": 0
-      },
-      {
-       "joueur": "H. Aljarab",
-       "numero": 1,
-       "buts": 0
-      },
-      {
-       "joueur": "L. Delva",
-       "numero": 21,
-       "buts": 0
-      },
-      {
-       "joueur": "L. Kammoun",
-       "numero": 7,
-       "buts": 0
-      },
-      {
-       "joueur": "M. Hsaini",
-       "numero": 20,
-       "buts": 0
-      },
-      {
-       "joueur": "N. Denis",
-       "numero": 40,
-       "buts": 0
-      },
-      {
-       "joueur": "S. Aberkane",
-       "numero": 25,
-       "buts": 0
-      },
-      {
-       "joueur": "S. Sissokho",
-       "numero": 23,
-       "buts": 0
-      }
-     ],
-     "buteurs_adverses": [
-      {
-       "joueur": "O. Nermond",
-       "numero": 15,
-       "buts": 2
-      },
-      {
-       "joueur": "C. Bonnouvrier",
-       "numero": 21,
-       "buts": 1
-      },
-      {
-       "joueur": "C. Sipp",
-       "numero": 99,
-       "buts": 1
-      },
-      {
-       "joueur": "K. Dawwa",
-       "numero": 7,
-       "buts": 1
-      },
-      {
-       "joueur": "L. Odelain",
-       "numero": 25,
-       "buts": 1
-      },
-      {
-       "joueur": "M. Andasse",
-       "numero": 16,
-       "buts": 1
-      },
-      {
-       "joueur": "J. Pereira Da Fonte",
-       "numero": 4,
-       "buts": 0
-      },
-      {
-       "joueur": "L. Veyssier",
-       "numero": 8,
-       "buts": 0
-      }
-     ]
-    },
-    {
-     "id": "2739518",
-     "date": "2026-10-03T15:30:00+02:00",
-     "journee": 1,
-     "domicile": false,
-     "adversaire": "ISSY-PARIS HAND 1",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2017-07-03-161d0d1a-c15f-4ebf-b0ea-0ef9cca2d027.webp",
-     "score_nous": 0,
-     "score_eux": 32,
-     "mt_nous": 0,
-     "mt_eux": 17,
-     "resultat": "D",
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-delayages-33004/poule-197875/rencontre-2739518/",
-     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/X/WAGXNYG.pdf",
-     "salle": {
-      "nom": "SAINT-NICOLAS",
-      "adresse": "11/17 RUE VICTOR-HUGO 92130 ISSY LES MOULINEAUX"
-     },
-     "buteurs": [
-      {
-       "joueur": "A. Abbas",
-       "numero": 27,
-       "buts": 0
-      },
-      {
-       "joueur": "A. Belaskri",
-       "numero": 28,
-       "buts": 0
-      },
-      {
-       "joueur": "A. Hamiche",
-       "numero": 20,
-       "buts": 0
-      },
-      {
-       "joueur": "H. Aljarab",
-       "numero": 59,
-       "buts": 0
-      },
-      {
-       "joueur": "L. Delva",
-       "numero": 50,
-       "buts": 0
-      },
-      {
-       "joueur": "L. Kammoun",
-       "numero": 23,
-       "buts": 0
-      },
-      {
-       "joueur": "M. Hsaini",
-       "numero": 51,
-       "buts": 0
-      },
-      {
-       "joueur": "N. Denis",
-       "numero": 24,
-       "buts": 0
-      },
-      {
-       "joueur": "S. Kraiem",
-       "numero": 15,
-       "buts": 0
-      },
-      {
-       "joueur": "S. Sissokho",
-       "numero": 52,
-       "buts": 0
-      }
-     ],
-     "buteurs_adverses": [
-      {
-       "joueur": "S. Colombe",
-       "numero": 13,
-       "buts": 7
-      },
-      {
-       "joueur": "S. Khelfaoui",
-       "numero": 17,
-       "buts": 6
-      },
-      {
-       "joueur": "Y. Lambert",
-       "numero": 7,
-       "buts": 5
-      },
-      {
-       "joueur": "A. Rabemiarana Mazzucotelli",
-       "numero": 37,
-       "buts": 3
-      },
-      {
-       "joueur": "B. Mayet Gerardin",
-       "numero": 8,
-       "buts": 3
-      },
-      {
-       "joueur": "L. Cayzac",
-       "numero": 5,
-       "buts": 3
-      },
-      {
-       "joueur": "L. Octavie",
-       "numero": 9,
-       "buts": 2
-      },
-      {
-       "joueur": "A. Peynet",
-       "numero": 18,
-       "buts": 1
-      },
-      {
-       "joueur": "E. Benfodda",
-       "numero": 31,
-       "buts": 1
-      },
-      {
-       "joueur": "G. Maillard",
-       "numero": 26,
-       "buts": 1
-      },
-      {
-       "joueur": "D. Soave",
-       "numero": 16,
-       "buts": 0
-      },
-      {
-       "joueur": "S. Cassin",
-       "numero": 93,
-       "buts": 0
-      }
-     ]
-    },
-    {
-     "id": "2739519",
-     "date": "2026-10-03T15:30:00+02:00",
-     "journee": 1,
-     "domicile": false,
-     "adversaire": "BOIS-COLOMBES SP.",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2024-06-06-65638385-7389-43f9-baa2-c47aa0c97305.webp",
-     "score_nous": 0,
-     "score_eux": 19,
-     "mt_nous": 0,
-     "mt_eux": 10,
-     "resultat": "D",
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-delayages-33004/poule-197875/rencontre-2739519/",
-     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/X/WAGXNYH.pdf",
-     "salle": {
-      "nom": "SAINT-NICOLAS",
-      "adresse": "11/17 RUE VICTOR-HUGO 92130 ISSY LES MOULINEAUX"
-     },
-     "buteurs": [
-      {
-       "joueur": "A. Abbas",
-       "numero": 27,
-       "buts": 0
-      },
-      {
-       "joueur": "A. Belaskri",
-       "numero": 28,
-       "buts": 0
-      },
-      {
-       "joueur": "A. Hamiche",
-       "numero": 20,
-       "buts": 0
-      },
-      {
-       "joueur": "H. Aljarab",
-       "numero": 59,
-       "buts": 0
-      },
-      {
-       "joueur": "L. Delva",
-       "numero": 50,
-       "buts": 0
-      },
-      {
-       "joueur": "L. Kammoun",
-       "numero": 23,
-       "buts": 0
-      },
-      {
-       "joueur": "M. Hsaini",
-       "numero": 51,
-       "buts": 0
-      },
-      {
-       "joueur": "N. Denis",
-       "numero": 24,
-       "buts": 0
-      },
-      {
-       "joueur": "S. Kraiem",
-       "numero": 15,
-       "buts": 0
-      },
-      {
-       "joueur": "S. Sissokho",
-       "numero": 52,
-       "buts": 0
-      }
-     ],
-     "buteurs_adverses": [
-      {
-       "joueur": "E. Bellon",
-       "numero": 62,
-       "buts": 5
-      },
-      {
-       "joueur": "A. Dedjinou",
-       "numero": 6,
-       "buts": 3
-      },
-      {
-       "joueur": "A. Doare",
-       "numero": 68,
-       "buts": 3
-      },
-      {
-       "joueur": "L. Reber",
-       "numero": 25,
-       "buts": 3
-      },
-      {
-       "joueur": "M. Renault",
-       "numero": 29,
-       "buts": 3
-      },
-      {
-       "joueur": "A. Piotrowska",
-       "numero": 11,
-       "buts": 1
-      },
-      {
-       "joueur": "J. France",
-       "numero": 3,
-       "buts": 1
-      },
-      {
-       "joueur": "A. Guedegbe",
-       "numero": 21,
-       "buts": 0
-      },
-      {
-       "joueur": "D. Pierre",
-       "numero": 28,
-       "buts": 0
-      },
-      {
-       "joueur": "J. Lhote",
-       "numero": 35,
-       "buts": 0
-      },
-      {
-       "joueur": "N. Abdesslam Amiot",
-       "numero": 32,
-       "buts": 0
-      },
-      {
-       "joueur": "T. Viellard",
-       "numero": 47,
-       "buts": 0
-      }
-     ]
-    },
-    {
-     "id": "2743439",
-     "date": "2026-10-11T11:30:00+02:00",
-     "journee": 1,
-     "domicile": true,
-     "adversaire": "AC BOULOGNE-BILLANCOURT",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2023-06-03-e7b37b0d-abbc-4623-9d38-ce7840be40f7.webp",
-     "score_nous": 6,
-     "score_eux": 23,
-     "mt_nous": 2,
-     "mt_eux": 9,
-     "resultat": "D",
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13f-delayages-33004/poule-198316/rencontre-2743439/",
-     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/X/WAGXVUP.pdf",
-     "salle": {
-      "nom": "PAUL-SOURIAU",
-      "adresse": "30 RUE DE SEINE 92100 BOULOGNE BILLANCOURT"
-     },
-     "buteurs": [
-      {
-       "joueur": "A. Belaskri",
-       "numero": 62,
-       "buts": 4
-      },
-      {
-       "joueur": "C. Bohuon Bobard",
-       "numero": 57,
-       "buts": 1
-      },
-      {
-       "joueur": "N. Denis",
-       "numero": 59,
-       "buts": 1
-      },
-      {
-       "joueur": "A. Abbas",
-       "numero": 58,
-       "buts": 0
-      },
-      {
-       "joueur": "H. Aljarab",
-       "numero": 1,
-       "buts": 0
-      },
-      {
-       "joueur": "L. Kammoun",
-       "numero": 51,
-       "buts": 0
-      },
-      {
-       "joueur": "M. Hsaini",
-       "numero": 56,
-       "buts": 0
-      },
-      {
-       "joueur": "M. Rami",
-       "numero": 63,
-       "buts": 0
-      },
-      {
-       "joueur": "S. Aberkane",
-       "numero": 61,
-       "buts": 0
-      },
-      {
-       "joueur": "S. Kraiem",
-       "numero": 55,
-       "buts": 0
-      },
-      {
-       "joueur": "S. Sissokho",
-       "numero": 60,
-       "buts": 0
-      }
-     ],
-     "buteurs_adverses": [
-      {
-       "joueur": "N. Albouy",
-       "numero": 26,
-       "buts": 9
-      },
-      {
-       "joueur": "L. Trabelsi",
-       "numero": 48,
-       "buts": 4
-      },
-      {
-       "joueur": "M. Hermite",
-       "numero": 28,
-       "buts": 3
-      },
-      {
-       "joueur": "A. Wallenwein",
-       "numero": 4,
-       "buts": 2
-      },
-      {
-       "joueur": "C. Allard",
-       "numero": 5,
-       "buts": 2
-      },
-      {
-       "joueur": "S. Apetor",
-       "numero": 32,
-       "buts": 2
-      },
-      {
-       "joueur": "E. Hertelendy",
-       "numero": 21,
-       "buts": 1
-      },
-      {
-       "joueur": "I. Ali",
-       "numero": 62,
-       "buts": 0
-      },
-      {
-       "joueur": "J. Arquier",
-       "numero": 43,
-       "buts": 0
-      },
-      {
-       "joueur": "J. Grapin Charraire",
-       "numero": 3,
-       "buts": 0
-      },
-      {
-       "joueur": "L. Thibault-Mendes",
-       "numero": 38,
-       "buts": 0
-      },
-      {
-       "joueur": "R. Wurtz",
-       "numero": 36,
-       "buts": 0
-      }
-     ]
-    }
-   ],
-   "bilan": {
-    "joues": 5,
-    "victoires": 0,
-    "nuls": 0,
-    "defaites": 5,
-    "bp": 10,
-    "bc": 100
-   },
-   "forme": "DDDDD",
-   "place": 2,
-   "nb_equipes": 2,
    "collectif": "u13-f"
   },
   {
