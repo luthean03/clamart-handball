@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-27T11:45:20+00:00",
+ "mis_a_jour": "2026-12-27T15:41:13+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -98,8 +98,8 @@
    "categorie": "U13",
    "genre": "M",
    "equipes": [
-    "33627-clamart-hb",
-    "33052-clamart-hb"
+    "33052-clamart-hb",
+    "33627-clamart-hb"
    ]
   },
   {
@@ -10723,6 +10723,666 @@
    "collectif": "u13-f"
   },
   {
+   "id": "33052-clamart-hb",
+   "nom": "U13 M",
+   "libelle_ffhb": "CLAMART HB",
+   "competition": "U13M DELAYAGES",
+   "detail": "Délayages",
+   "organisateur": "COMITE DES HAUTS-DE-SEINE",
+   "niveau": "departemental",
+   "categorie": "U13",
+   "genre": "M",
+   "phase": "U13 M - DELAYAGES J4",
+   "poule": "POULE N - TOURNOI 1",
+   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-delayages-33052/equipe-2209664/",
+   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-delayages-33052/poule-198384/classements/",
+   "classement": [
+    {
+     "place": 1,
+     "equipe": "STADE DE VANVES 1",
+     "points": 5,
+     "joues": 2,
+     "gagnes": 1,
+     "nuls": 1,
+     "perdus": 0,
+     "bp": 34,
+     "bc": 29,
+     "diff": 5,
+     "nous": false
+    },
+    {
+     "place": 2,
+     "equipe": "HANDBALL CLUB DE SURESNES 1",
+     "points": 5,
+     "joues": 2,
+     "gagnes": 1,
+     "nuls": 1,
+     "perdus": 0,
+     "bp": 32,
+     "bc": 27,
+     "diff": 5,
+     "nous": false
+    },
+    {
+     "place": 3,
+     "equipe": "CLAMART HB",
+     "points": 2,
+     "joues": 2,
+     "gagnes": 0,
+     "nuls": 0,
+     "perdus": 2,
+     "bp": 26,
+     "bc": 36,
+     "diff": -10,
+     "nous": true
+    }
+   ],
+   "matchs": [
+    {
+     "id": "2706480",
+     "date": "2026-09-19T16:00:00+02:00",
+     "journee": 1,
+     "domicile": true,
+     "adversaire": "UNION SPORTIVE MUNICIPALE DE MALAKOFF 2",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2021-02-09-98c8e193-a76e-49c7-9931-22d0a362cdbc.webp",
+     "score_nous": 26,
+     "score_eux": 34,
+     "mt_nous": 14,
+     "mt_eux": 16,
+     "resultat": "D",
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-delayages-33052/poule-195205/rencontre-2706480/",
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVSHI.pdf",
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     },
+     "buteurs": [
+      {
+       "joueur": "T. Bigot",
+       "numero": 30,
+       "buts": 11
+      },
+      {
+       "joueur": "G. Gilbert  Duchesne",
+       "numero": 13,
+       "buts": 7
+      },
+      {
+       "joueur": "P. Ollier",
+       "numero": 18,
+       "buts": 5
+      },
+      {
+       "joueur": "O. Barbet Massin",
+       "numero": 5,
+       "buts": 3
+      },
+      {
+       "joueur": "A. Chotteau",
+       "numero": 26,
+       "buts": 0
+      },
+      {
+       "joueur": "K. Karodia",
+       "numero": 8,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Kwiatek",
+       "numero": 21,
+       "buts": 0
+      },
+      {
+       "joueur": "W. Kaddouri",
+       "numero": 4,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "Y. Laouar",
+       "numero": 13,
+       "buts": 13
+      },
+      {
+       "joueur": "A. Quere",
+       "numero": 21,
+       "buts": 6
+      },
+      {
+       "joueur": "E. Jung",
+       "numero": 5,
+       "buts": 6
+      },
+      {
+       "joueur": "J. Betous",
+       "numero": 7,
+       "buts": 4
+      },
+      {
+       "joueur": "C. Agbe",
+       "numero": 14,
+       "buts": 2
+      },
+      {
+       "joueur": "M. Pages",
+       "numero": 26,
+       "buts": 2
+      },
+      {
+       "joueur": "T. Servent Tabellion",
+       "numero": 2,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Le Gallo",
+       "numero": 10,
+       "buts": 0
+      },
+      {
+       "joueur": "J. Royant",
+       "numero": 8,
+       "buts": 0
+      },
+      {
+       "joueur": "L. Herrouin",
+       "numero": 12,
+       "buts": 0
+      }
+     ]
+    },
+    {
+     "id": "2706481",
+     "date": "2026-09-26T16:00:00+02:00",
+     "journee": 2,
+     "domicile": true,
+     "adversaire": "BOIS-COLOMBES SP. 1",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2024-06-06-65638385-7389-43f9-baa2-c47aa0c97305.webp",
+     "score_nous": 17,
+     "score_eux": 44,
+     "mt_nous": 8,
+     "mt_eux": 23,
+     "resultat": "D",
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-delayages-33052/poule-195205/rencontre-2706481/",
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVNFO.pdf",
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     },
+     "buteurs": [
+      {
+       "joueur": "G. Gilbert  Duchesne",
+       "numero": 13,
+       "buts": 6
+      },
+      {
+       "joueur": "P. Ollier",
+       "numero": 18,
+       "buts": 6
+      },
+      {
+       "joueur": "W. Kaddouri",
+       "numero": 4,
+       "buts": 4
+      },
+      {
+       "joueur": "O. Barbet Massin",
+       "numero": 5,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Chotteau",
+       "numero": 6,
+       "buts": 0
+      },
+      {
+       "joueur": "K. Karodia",
+       "numero": 35,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Onye",
+       "numero": 8,
+       "buts": 0
+      },
+      {
+       "joueur": "T. Bigot",
+       "numero": 26,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "C. Coustal",
+       "numero": 31,
+       "buts": 9
+      },
+      {
+       "joueur": "S. Kpodar",
+       "numero": 39,
+       "buts": 9
+      },
+      {
+       "joueur": "J. Makuisavingi Mwenzi",
+       "numero": 58,
+       "buts": 8
+      },
+      {
+       "joueur": "P. Zapalski",
+       "numero": 33,
+       "buts": 7
+      },
+      {
+       "joueur": "M. Mihajlovic-Poissenot",
+       "numero": 52,
+       "buts": 4
+      },
+      {
+       "joueur": "A. Docquier",
+       "numero": 17,
+       "buts": 3
+      },
+      {
+       "joueur": "R. Aucourt",
+       "numero": 59,
+       "buts": 2
+      },
+      {
+       "joueur": "O. Leplu David",
+       "numero": 13,
+       "buts": 1
+      },
+      {
+       "joueur": "P. Philbert",
+       "numero": 30,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Sfar",
+       "numero": 41,
+       "buts": 0
+      },
+      {
+       "joueur": "I. Yiliyaer",
+       "numero": 1,
+       "buts": 0
+      },
+      {
+       "joueur": "S. Calvo",
+       "numero": 12,
+       "buts": 0
+      }
+     ]
+    },
+    {
+     "id": "2706484",
+     "date": "2026-10-03T16:00:00+02:00",
+     "journee": 3,
+     "domicile": true,
+     "adversaire": "AC BOULOGNE-BILLANCOURT 2",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2023-06-03-e7b37b0d-abbc-4623-9d38-ce7840be40f7.webp",
+     "score_nous": 17,
+     "score_eux": 17,
+     "mt_nous": 9,
+     "mt_eux": 12,
+     "resultat": "N",
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-delayages-33052/poule-195205/rencontre-2706484/",
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVNFR.pdf",
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     },
+     "buteurs": [
+      {
+       "joueur": "G. Gilbert  Duchesne",
+       "numero": 4,
+       "buts": 7
+      },
+      {
+       "joueur": "T. Bigot",
+       "numero": 6,
+       "buts": 5
+      },
+      {
+       "joueur": "C. Genet Ardisson",
+       "numero": 5,
+       "buts": 2
+      },
+      {
+       "joueur": "P. Ollier",
+       "numero": 2,
+       "buts": 2
+      },
+      {
+       "joueur": "O. Barbet Massin",
+       "numero": 3,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Chotteau",
+       "numero": 7,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Onye",
+       "numero": 8,
+       "buts": 0
+      },
+      {
+       "joueur": "W. Kaddouri",
+       "numero": 1,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "A. Roggwiller",
+       "numero": 51,
+       "buts": 6
+      },
+      {
+       "joueur": "B. De Gouvion Saint Cyr",
+       "numero": 8,
+       "buts": 4
+      },
+      {
+       "joueur": "J. Larocque",
+       "numero": 27,
+       "buts": 2
+      },
+      {
+       "joueur": "B. Bonneville",
+       "numero": 46,
+       "buts": 1
+      },
+      {
+       "joueur": "E. El Motaraji",
+       "numero": 29,
+       "buts": 1
+      },
+      {
+       "joueur": "M. Calvez",
+       "numero": 34,
+       "buts": 1
+      },
+      {
+       "joueur": "R. Aloisi Guilloux",
+       "numero": 11,
+       "buts": 1
+      },
+      {
+       "joueur": "W. Thokagevistk",
+       "numero": 42,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Germain",
+       "numero": 88,
+       "buts": 0
+      },
+      {
+       "joueur": "F. Mortini Low",
+       "numero": 28,
+       "buts": 0
+      },
+      {
+       "joueur": "V. Bernard",
+       "numero": 92,
+       "buts": 0
+      }
+     ]
+    },
+    {
+     "id": "2743683",
+     "date": "2026-10-10T14:00:00+02:00",
+     "journee": 1,
+     "domicile": false,
+     "adversaire": "HANDBALL CLUB DE SURESNES 1",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2023-08-04-5aa158bc-d6d3-4acc-8a56-4a06006ae5a5.webp",
+     "score_nous": 12,
+     "score_eux": 17,
+     "mt_nous": 9,
+     "mt_eux": 9,
+     "resultat": "D",
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-delayages-33052/poule-198384/rencontre-2743683/",
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/X/WAGXWVJ.pdf",
+     "salle": {
+      "nom": "RAGUIDELLES",
+      "adresse": "27 RUE DES TOURNEROCHES 92150 SURESNES"
+     },
+     "buteurs": [
+      {
+       "joueur": "C. Genet Ardisson",
+       "numero": 76,
+       "buts": 2
+      },
+      {
+       "joueur": "O. Barbet Massin",
+       "numero": 80,
+       "buts": 2
+      },
+      {
+       "joueur": "O. Salazar",
+       "numero": 74,
+       "buts": 2
+      },
+      {
+       "joueur": "W. Kaddouri",
+       "numero": 73,
+       "buts": 2
+      },
+      {
+       "joueur": "G. Gilbert  Duchesne",
+       "numero": 78,
+       "buts": 1
+      },
+      {
+       "joueur": "P. Ollier",
+       "numero": 82,
+       "buts": 1
+      },
+      {
+       "joueur": "T. Bigot",
+       "numero": 77,
+       "buts": 1
+      },
+      {
+       "joueur": "V. Luas",
+       "numero": 75,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Chotteau",
+       "numero": 95,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "H. Colin",
+       "numero": 36,
+       "buts": 6
+      },
+      {
+       "joueur": "T. Viciot",
+       "numero": 3,
+       "buts": 3
+      },
+      {
+       "joueur": "E. Champire",
+       "numero": 58,
+       "buts": 2
+      },
+      {
+       "joueur": "S. Marcelline",
+       "numero": 26,
+       "buts": 2
+      },
+      {
+       "joueur": "H. Vincent",
+       "numero": 25,
+       "buts": 1
+      },
+      {
+       "joueur": "J. Gonzalez",
+       "numero": 8,
+       "buts": 1
+      },
+      {
+       "joueur": "Q. Fahdi",
+       "numero": 2,
+       "buts": 1
+      },
+      {
+       "joueur": "T. Jurkewitz",
+       "numero": 4,
+       "buts": 1
+      },
+      {
+       "joueur": "L. Cordier",
+       "numero": 9,
+       "buts": 0
+      }
+     ]
+    },
+    {
+     "id": "2743684",
+     "date": "2026-10-10T14:00:00+02:00",
+     "journee": 1,
+     "domicile": false,
+     "adversaire": "STADE DE VANVES 1",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-24-bcf5748f-5b09-4186-8acb-17c6370edc77.webp",
+     "score_nous": 14,
+     "score_eux": 19,
+     "mt_nous": 7,
+     "mt_eux": 8,
+     "resultat": "D",
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-delayages-33052/poule-198384/rencontre-2743684/",
+     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/X/WAGXWVK.pdf",
+     "salle": {
+      "nom": "RAGUIDELLES",
+      "adresse": "27 RUE DES TOURNEROCHES 92150 SURESNES"
+     },
+     "buteurs": [
+      {
+       "joueur": "T. Bigot",
+       "numero": 77,
+       "buts": 7
+      },
+      {
+       "joueur": "C. Genet Ardisson",
+       "numero": 76,
+       "buts": 3
+      },
+      {
+       "joueur": "P. Ollier",
+       "numero": 82,
+       "buts": 2
+      },
+      {
+       "joueur": "G. Gilbert  Duchesne",
+       "numero": 78,
+       "buts": 1
+      },
+      {
+       "joueur": "O. Barbet Massin",
+       "numero": 80,
+       "buts": 1
+      },
+      {
+       "joueur": "A. Chotteau",
+       "numero": 95,
+       "buts": 0
+      },
+      {
+       "joueur": "O. Salazar",
+       "numero": 74,
+       "buts": 0
+      },
+      {
+       "joueur": "V. Luas",
+       "numero": 75,
+       "buts": 0
+      },
+      {
+       "joueur": "W. Kaddouri",
+       "numero": 73,
+       "buts": 0
+      }
+     ],
+     "buteurs_adverses": [
+      {
+       "joueur": "R. Picavet",
+       "numero": 7,
+       "buts": 9
+      },
+      {
+       "joueur": "A. Gauthier",
+       "numero": 19,
+       "buts": 4
+      },
+      {
+       "joueur": "A. Passilly",
+       "numero": 12,
+       "buts": 2
+      },
+      {
+       "joueur": "B. Celant",
+       "numero": 17,
+       "buts": 2
+      },
+      {
+       "joueur": "E. Yang",
+       "numero": 11,
+       "buts": 1
+      },
+      {
+       "joueur": "O. Portal",
+       "numero": 5,
+       "buts": 1
+      },
+      {
+       "joueur": "F. Mercier Griot",
+       "numero": 9,
+       "buts": 0
+      },
+      {
+       "joueur": "M. Mattei",
+       "numero": 36,
+       "buts": 0
+      },
+      {
+       "joueur": "O. Capra",
+       "numero": 26,
+       "buts": 0
+      },
+      {
+       "joueur": "R. Popot",
+       "numero": 50,
+       "buts": 0
+      },
+      {
+       "joueur": "V. Goulet",
+       "numero": 37,
+       "buts": 0
+      }
+     ]
+    }
+   ],
+   "bilan": {
+    "joues": 5,
+    "victoires": 0,
+    "nuls": 1,
+    "defaites": 4,
+    "bp": 86,
+    "bc": 131
+   },
+   "forme": "DDNDD",
+   "place": 3,
+   "nb_equipes": 3,
+   "collectif": "u13-m"
+  },
+  {
    "id": "33627-clamart-hb",
    "nom": "U13 M",
    "libelle_ffhb": "CLAMART HB",
@@ -11444,7 +12104,7 @@
     },
     {
      "id": "2758015",
-     "date": null,
+     "date": "2027-01-16T14:00:00+01:00",
      "journee": 8,
      "domicile": false,
      "adversaire": "AS MEUDON 1",
@@ -11455,7 +12115,11 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-championnats-33627/poule-199522/rencontre-2758015/",
-     "feuille_de_match": null
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "GEORGES-MILLANDY",
+      "adresse": "3 BIS RUE GEORGES-MILLANDY 92360 MEUDON LA FORET"
+     }
     },
     {
      "id": "2758019",
@@ -11499,666 +12163,6 @@
    "forme": "DDDVD",
    "place": 5,
    "nb_equipes": 6,
-   "collectif": "u13-m"
-  },
-  {
-   "id": "33052-clamart-hb",
-   "nom": "U13 M",
-   "libelle_ffhb": "CLAMART HB",
-   "competition": "U13M DELAYAGES",
-   "detail": "Délayages",
-   "organisateur": "COMITE DES HAUTS-DE-SEINE",
-   "niveau": "departemental",
-   "categorie": "U13",
-   "genre": "M",
-   "phase": "U13 M - DELAYAGES J4",
-   "poule": "POULE N - TOURNOI 1",
-   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-delayages-33052/equipe-2209664/",
-   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-delayages-33052/poule-198384/classements/",
-   "classement": [
-    {
-     "place": 1,
-     "equipe": "STADE DE VANVES 1",
-     "points": 5,
-     "joues": 2,
-     "gagnes": 1,
-     "nuls": 1,
-     "perdus": 0,
-     "bp": 34,
-     "bc": 29,
-     "diff": 5,
-     "nous": false
-    },
-    {
-     "place": 2,
-     "equipe": "HANDBALL CLUB DE SURESNES 1",
-     "points": 5,
-     "joues": 2,
-     "gagnes": 1,
-     "nuls": 1,
-     "perdus": 0,
-     "bp": 32,
-     "bc": 27,
-     "diff": 5,
-     "nous": false
-    },
-    {
-     "place": 3,
-     "equipe": "CLAMART HB",
-     "points": 2,
-     "joues": 2,
-     "gagnes": 0,
-     "nuls": 0,
-     "perdus": 2,
-     "bp": 26,
-     "bc": 36,
-     "diff": -10,
-     "nous": true
-    }
-   ],
-   "matchs": [
-    {
-     "id": "2706480",
-     "date": "2026-09-19T16:00:00+02:00",
-     "journee": 1,
-     "domicile": true,
-     "adversaire": "UNION SPORTIVE MUNICIPALE DE MALAKOFF 2",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2021-02-09-98c8e193-a76e-49c7-9931-22d0a362cdbc.webp",
-     "score_nous": 26,
-     "score_eux": 34,
-     "mt_nous": 14,
-     "mt_eux": 16,
-     "resultat": "D",
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-delayages-33052/poule-195205/rencontre-2706480/",
-     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVSHI.pdf",
-     "salle": {
-      "nom": "GYMNASE DU PETIT CLAMART",
-      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     },
-     "buteurs": [
-      {
-       "joueur": "T. Bigot",
-       "numero": 30,
-       "buts": 11
-      },
-      {
-       "joueur": "G. Gilbert  Duchesne",
-       "numero": 13,
-       "buts": 7
-      },
-      {
-       "joueur": "P. Ollier",
-       "numero": 18,
-       "buts": 5
-      },
-      {
-       "joueur": "O. Barbet Massin",
-       "numero": 5,
-       "buts": 3
-      },
-      {
-       "joueur": "A. Chotteau",
-       "numero": 26,
-       "buts": 0
-      },
-      {
-       "joueur": "K. Karodia",
-       "numero": 8,
-       "buts": 0
-      },
-      {
-       "joueur": "M. Kwiatek",
-       "numero": 21,
-       "buts": 0
-      },
-      {
-       "joueur": "W. Kaddouri",
-       "numero": 4,
-       "buts": 0
-      }
-     ],
-     "buteurs_adverses": [
-      {
-       "joueur": "Y. Laouar",
-       "numero": 13,
-       "buts": 13
-      },
-      {
-       "joueur": "A. Quere",
-       "numero": 21,
-       "buts": 6
-      },
-      {
-       "joueur": "E. Jung",
-       "numero": 5,
-       "buts": 6
-      },
-      {
-       "joueur": "J. Betous",
-       "numero": 7,
-       "buts": 4
-      },
-      {
-       "joueur": "C. Agbe",
-       "numero": 14,
-       "buts": 2
-      },
-      {
-       "joueur": "M. Pages",
-       "numero": 26,
-       "buts": 2
-      },
-      {
-       "joueur": "T. Servent Tabellion",
-       "numero": 2,
-       "buts": 1
-      },
-      {
-       "joueur": "A. Le Gallo",
-       "numero": 10,
-       "buts": 0
-      },
-      {
-       "joueur": "J. Royant",
-       "numero": 8,
-       "buts": 0
-      },
-      {
-       "joueur": "L. Herrouin",
-       "numero": 12,
-       "buts": 0
-      }
-     ]
-    },
-    {
-     "id": "2706481",
-     "date": "2026-09-26T16:00:00+02:00",
-     "journee": 2,
-     "domicile": true,
-     "adversaire": "BOIS-COLOMBES SP. 1",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2024-06-06-65638385-7389-43f9-baa2-c47aa0c97305.webp",
-     "score_nous": 17,
-     "score_eux": 44,
-     "mt_nous": 8,
-     "mt_eux": 23,
-     "resultat": "D",
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-delayages-33052/poule-195205/rencontre-2706481/",
-     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVNFO.pdf",
-     "salle": {
-      "nom": "GYMNASE DU PETIT CLAMART",
-      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     },
-     "buteurs": [
-      {
-       "joueur": "G. Gilbert  Duchesne",
-       "numero": 13,
-       "buts": 6
-      },
-      {
-       "joueur": "P. Ollier",
-       "numero": 18,
-       "buts": 6
-      },
-      {
-       "joueur": "W. Kaddouri",
-       "numero": 4,
-       "buts": 4
-      },
-      {
-       "joueur": "O. Barbet Massin",
-       "numero": 5,
-       "buts": 1
-      },
-      {
-       "joueur": "A. Chotteau",
-       "numero": 6,
-       "buts": 0
-      },
-      {
-       "joueur": "K. Karodia",
-       "numero": 35,
-       "buts": 0
-      },
-      {
-       "joueur": "M. Onye",
-       "numero": 8,
-       "buts": 0
-      },
-      {
-       "joueur": "T. Bigot",
-       "numero": 26,
-       "buts": 0
-      }
-     ],
-     "buteurs_adverses": [
-      {
-       "joueur": "C. Coustal",
-       "numero": 31,
-       "buts": 9
-      },
-      {
-       "joueur": "S. Kpodar",
-       "numero": 39,
-       "buts": 9
-      },
-      {
-       "joueur": "J. Makuisavingi Mwenzi",
-       "numero": 58,
-       "buts": 8
-      },
-      {
-       "joueur": "P. Zapalski",
-       "numero": 33,
-       "buts": 7
-      },
-      {
-       "joueur": "M. Mihajlovic-Poissenot",
-       "numero": 52,
-       "buts": 4
-      },
-      {
-       "joueur": "A. Docquier",
-       "numero": 17,
-       "buts": 3
-      },
-      {
-       "joueur": "R. Aucourt",
-       "numero": 59,
-       "buts": 2
-      },
-      {
-       "joueur": "O. Leplu David",
-       "numero": 13,
-       "buts": 1
-      },
-      {
-       "joueur": "P. Philbert",
-       "numero": 30,
-       "buts": 1
-      },
-      {
-       "joueur": "A. Sfar",
-       "numero": 41,
-       "buts": 0
-      },
-      {
-       "joueur": "I. Yiliyaer",
-       "numero": 1,
-       "buts": 0
-      },
-      {
-       "joueur": "S. Calvo",
-       "numero": 12,
-       "buts": 0
-      }
-     ]
-    },
-    {
-     "id": "2706484",
-     "date": "2026-10-03T16:00:00+02:00",
-     "journee": 3,
-     "domicile": true,
-     "adversaire": "AC BOULOGNE-BILLANCOURT 2",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2023-06-03-e7b37b0d-abbc-4623-9d38-ce7840be40f7.webp",
-     "score_nous": 17,
-     "score_eux": 17,
-     "mt_nous": 9,
-     "mt_eux": 12,
-     "resultat": "N",
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-delayages-33052/poule-195205/rencontre-2706484/",
-     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/V/WAGVNFR.pdf",
-     "salle": {
-      "nom": "GYMNASE DU PETIT CLAMART",
-      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
-     },
-     "buteurs": [
-      {
-       "joueur": "G. Gilbert  Duchesne",
-       "numero": 4,
-       "buts": 7
-      },
-      {
-       "joueur": "T. Bigot",
-       "numero": 6,
-       "buts": 5
-      },
-      {
-       "joueur": "C. Genet Ardisson",
-       "numero": 5,
-       "buts": 2
-      },
-      {
-       "joueur": "P. Ollier",
-       "numero": 2,
-       "buts": 2
-      },
-      {
-       "joueur": "O. Barbet Massin",
-       "numero": 3,
-       "buts": 1
-      },
-      {
-       "joueur": "A. Chotteau",
-       "numero": 7,
-       "buts": 0
-      },
-      {
-       "joueur": "M. Onye",
-       "numero": 8,
-       "buts": 0
-      },
-      {
-       "joueur": "W. Kaddouri",
-       "numero": 1,
-       "buts": 0
-      }
-     ],
-     "buteurs_adverses": [
-      {
-       "joueur": "A. Roggwiller",
-       "numero": 51,
-       "buts": 6
-      },
-      {
-       "joueur": "B. De Gouvion Saint Cyr",
-       "numero": 8,
-       "buts": 4
-      },
-      {
-       "joueur": "J. Larocque",
-       "numero": 27,
-       "buts": 2
-      },
-      {
-       "joueur": "B. Bonneville",
-       "numero": 46,
-       "buts": 1
-      },
-      {
-       "joueur": "E. El Motaraji",
-       "numero": 29,
-       "buts": 1
-      },
-      {
-       "joueur": "M. Calvez",
-       "numero": 34,
-       "buts": 1
-      },
-      {
-       "joueur": "R. Aloisi Guilloux",
-       "numero": 11,
-       "buts": 1
-      },
-      {
-       "joueur": "W. Thokagevistk",
-       "numero": 42,
-       "buts": 1
-      },
-      {
-       "joueur": "A. Germain",
-       "numero": 88,
-       "buts": 0
-      },
-      {
-       "joueur": "F. Mortini Low",
-       "numero": 28,
-       "buts": 0
-      },
-      {
-       "joueur": "V. Bernard",
-       "numero": 92,
-       "buts": 0
-      }
-     ]
-    },
-    {
-     "id": "2743683",
-     "date": "2026-10-10T14:00:00+02:00",
-     "journee": 1,
-     "domicile": false,
-     "adversaire": "HANDBALL CLUB DE SURESNES 1",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2023-08-04-5aa158bc-d6d3-4acc-8a56-4a06006ae5a5.webp",
-     "score_nous": 12,
-     "score_eux": 17,
-     "mt_nous": 9,
-     "mt_eux": 9,
-     "resultat": "D",
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-delayages-33052/poule-198384/rencontre-2743683/",
-     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/X/WAGXWVJ.pdf",
-     "salle": {
-      "nom": "RAGUIDELLES",
-      "adresse": "27 RUE DES TOURNEROCHES 92150 SURESNES"
-     },
-     "buteurs": [
-      {
-       "joueur": "C. Genet Ardisson",
-       "numero": 76,
-       "buts": 2
-      },
-      {
-       "joueur": "O. Barbet Massin",
-       "numero": 80,
-       "buts": 2
-      },
-      {
-       "joueur": "O. Salazar",
-       "numero": 74,
-       "buts": 2
-      },
-      {
-       "joueur": "W. Kaddouri",
-       "numero": 73,
-       "buts": 2
-      },
-      {
-       "joueur": "G. Gilbert  Duchesne",
-       "numero": 78,
-       "buts": 1
-      },
-      {
-       "joueur": "P. Ollier",
-       "numero": 82,
-       "buts": 1
-      },
-      {
-       "joueur": "T. Bigot",
-       "numero": 77,
-       "buts": 1
-      },
-      {
-       "joueur": "V. Luas",
-       "numero": 75,
-       "buts": 1
-      },
-      {
-       "joueur": "A. Chotteau",
-       "numero": 95,
-       "buts": 0
-      }
-     ],
-     "buteurs_adverses": [
-      {
-       "joueur": "H. Colin",
-       "numero": 36,
-       "buts": 6
-      },
-      {
-       "joueur": "T. Viciot",
-       "numero": 3,
-       "buts": 3
-      },
-      {
-       "joueur": "E. Champire",
-       "numero": 58,
-       "buts": 2
-      },
-      {
-       "joueur": "S. Marcelline",
-       "numero": 26,
-       "buts": 2
-      },
-      {
-       "joueur": "H. Vincent",
-       "numero": 25,
-       "buts": 1
-      },
-      {
-       "joueur": "J. Gonzalez",
-       "numero": 8,
-       "buts": 1
-      },
-      {
-       "joueur": "Q. Fahdi",
-       "numero": 2,
-       "buts": 1
-      },
-      {
-       "joueur": "T. Jurkewitz",
-       "numero": 4,
-       "buts": 1
-      },
-      {
-       "joueur": "L. Cordier",
-       "numero": 9,
-       "buts": 0
-      }
-     ]
-    },
-    {
-     "id": "2743684",
-     "date": "2026-10-10T14:00:00+02:00",
-     "journee": 1,
-     "domicile": false,
-     "adversaire": "STADE DE VANVES 1",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-24-bcf5748f-5b09-4186-8acb-17c6370edc77.webp",
-     "score_nous": 14,
-     "score_eux": 19,
-     "mt_nous": 7,
-     "mt_eux": 8,
-     "resultat": "D",
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13m-delayages-33052/poule-198384/rencontre-2743684/",
-     "feuille_de_match": "https://fdm.fdme.ffhandball.fr/W/A/G/X/WAGXWVK.pdf",
-     "salle": {
-      "nom": "RAGUIDELLES",
-      "adresse": "27 RUE DES TOURNEROCHES 92150 SURESNES"
-     },
-     "buteurs": [
-      {
-       "joueur": "T. Bigot",
-       "numero": 77,
-       "buts": 7
-      },
-      {
-       "joueur": "C. Genet Ardisson",
-       "numero": 76,
-       "buts": 3
-      },
-      {
-       "joueur": "P. Ollier",
-       "numero": 82,
-       "buts": 2
-      },
-      {
-       "joueur": "G. Gilbert  Duchesne",
-       "numero": 78,
-       "buts": 1
-      },
-      {
-       "joueur": "O. Barbet Massin",
-       "numero": 80,
-       "buts": 1
-      },
-      {
-       "joueur": "A. Chotteau",
-       "numero": 95,
-       "buts": 0
-      },
-      {
-       "joueur": "O. Salazar",
-       "numero": 74,
-       "buts": 0
-      },
-      {
-       "joueur": "V. Luas",
-       "numero": 75,
-       "buts": 0
-      },
-      {
-       "joueur": "W. Kaddouri",
-       "numero": 73,
-       "buts": 0
-      }
-     ],
-     "buteurs_adverses": [
-      {
-       "joueur": "R. Picavet",
-       "numero": 7,
-       "buts": 9
-      },
-      {
-       "joueur": "A. Gauthier",
-       "numero": 19,
-       "buts": 4
-      },
-      {
-       "joueur": "A. Passilly",
-       "numero": 12,
-       "buts": 2
-      },
-      {
-       "joueur": "B. Celant",
-       "numero": 17,
-       "buts": 2
-      },
-      {
-       "joueur": "E. Yang",
-       "numero": 11,
-       "buts": 1
-      },
-      {
-       "joueur": "O. Portal",
-       "numero": 5,
-       "buts": 1
-      },
-      {
-       "joueur": "F. Mercier Griot",
-       "numero": 9,
-       "buts": 0
-      },
-      {
-       "joueur": "M. Mattei",
-       "numero": 36,
-       "buts": 0
-      },
-      {
-       "joueur": "O. Capra",
-       "numero": 26,
-       "buts": 0
-      },
-      {
-       "joueur": "R. Popot",
-       "numero": 50,
-       "buts": 0
-      },
-      {
-       "joueur": "V. Goulet",
-       "numero": 37,
-       "buts": 0
-      }
-     ]
-    }
-   ],
-   "bilan": {
-    "joues": 5,
-    "victoires": 0,
-    "nuls": 1,
-    "defaites": 4,
-    "bp": 86,
-    "bc": 131
-   },
-   "forme": "DDNDD",
-   "place": 3,
-   "nb_equipes": 3,
    "collectif": "u13-m"
   },
   {
