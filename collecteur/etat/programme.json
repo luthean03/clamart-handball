@@ -142,10 +142,10 @@
   },
   "seniors-mixte:2748887": {
    "adversaire": "VERSAILLES HBC (2)",
-   "date": null,
+   "date": "2027-01-15T21:00:00+01:00",
    "domicile": true,
    "equipe_id": "33562-clamart-hb",
-   "salle": null
+   "salle": "LEO-LAGRANGE"
   },
   "seniors-mixte:2748890": {
    "adversaire": "AS ST-CYR/FONTENAY HB 78 (2)",
@@ -478,10 +478,10 @@
   },
   "u9-mixte-1:2825010": {
    "adversaire": "HBC ANTONY 1",
-   "date": null,
+   "date": "2027-01-10T14:00:00+01:00",
    "domicile": true,
    "equipe_id": "33687-clamart-hb-1",
-   "salle": null
+   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u9-mixte-1:2825011": {
    "adversaire": "ISSY-PARIS HAND 2",
@@ -520,10 +520,10 @@
   },
   "u9-mixte-2:2825013": {
    "adversaire": "HBC ANTONY 2",
-   "date": null,
+   "date": "2027-01-10T14:00:00+01:00",
    "domicile": true,
    "equipe_id": "33687-clamart-hb-2",
-   "salle": null
+   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u9-mixte-2:2825014": {
    "adversaire": "ISSY-PARIS HAND 3",
