@@ -247,17 +247,17 @@
   },
   "u13-f:2757759": {
    "adversaire": "ENT RUEIL-PUTEAUX",
-   "date": null,
+   "date": "2027-01-09T16:00:00+01:00",
    "domicile": false,
    "equipe_id": "33624-clamart-hb",
-   "salle": null
+   "salle": "complexe omnisports alain-mimoun"
   },
   "u13-f:2757761": {
    "adversaire": "USM MALAKOFF",
-   "date": null,
+   "date": "2027-01-17T15:30:00+01:00",
    "domicile": true,
    "equipe_id": "33624-clamart-hb",
-   "salle": null
+   "salle": "JARDIN-PARISIEN"
   },
   "u13-f:2757766": {
    "adversaire": "COURBEVOIE HB 2",
@@ -303,10 +303,10 @@
   },
   "u15-m:2801302": {
    "adversaire": "STADE FRANCAIS",
-   "date": null,
+   "date": "2027-01-17T13:30:00+01:00",
    "domicile": true,
    "equipe_id": "33472-clamart-hb",
-   "salle": null
+   "salle": "JARDIN-PARISIEN"
   },
   "u15-m:2801304": {
    "adversaire": "HBC ANTONY 2",
@@ -386,7 +386,7 @@
    "salle": null
   },
   "u18-f:2799802": {
-   "adversaire": "ENT. VALLEE SUD 92 U18F 2",
+   "adversaire": "ENT VALLEE SUD 92 2",
    "date": null,
    "domicile": false,
    "equipe_id": "33458-clamart-hb",
@@ -407,10 +407,10 @@
    "salle": null
   },
   "u18-f:2809207": {
-   "adversaire": "ENTENTE SURESNES-NANTERRE",
+   "adversaire": "ENT. SURESNES-NANTERRE",
    "date": "2027-01-10T11:30:00+01:00",
    "domicile": true,
-   "equipe_id": "33986-clamart-handball",
+   "equipe_id": "33986-clamart-hb",
    "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u18-m:2801612": {
