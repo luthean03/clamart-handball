@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-28T14:11:09+00:00",
+ "mis_a_jour": "2026-12-28T19:28:02+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -4976,6 +4976,25 @@
      }
     },
     {
+     "id": "2748887",
+     "date": "2027-01-15T21:00:00+01:00",
+     "journee": 6,
+     "domicile": true,
+     "adversaire": "VERSAILLES HBC (2)",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-28-2baed354-7e46-4ea6-960f-59e456e8ba2e.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/loisirs-mixtes-33562/poule-198945/rencontre-2748887/",
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "LEO-LAGRANGE",
+      "adresse": "330/336 AVENUE DU GENERAL-DE-GAULLE 92140 CLAMART"
+     }
+    },
+    {
      "id": "2748918",
      "date": "2027-05-25T20:45:00+02:00",
      "journee": 14,
@@ -4993,21 +5012,6 @@
       "nom": "GERARD PHILIPPE",
       "adresse": "RUE GERARD PHILIPPE 78210 ST CYR L ECOLE"
      }
-    },
-    {
-     "id": "2748887",
-     "date": null,
-     "journee": 6,
-     "domicile": true,
-     "adversaire": "VERSAILLES HBC (2)",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-06-28-2baed354-7e46-4ea6-960f-59e456e8ba2e.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/loisirs-mixtes-33562/poule-198945/rencontre-2748887/",
-     "feuille_de_match": null
     },
     {
      "id": "2748890",
@@ -14432,48 +14436,48 @@
    "niveau": "departemental",
    "categorie": "U9",
    "genre": "Mixte",
-   "phase": "TOURNOI U9 MIXTE - JOURNEE 2",
-   "poule": "TOURNOI 9 - POULE A",
-   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u9-mixte-tournois-33687/equipe-2237996/",
-   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u9-mixte-tournois-33687/poule-201500/classements/",
+   "phase": "TOURNOI U9 MIXTE - JOURNEE 3",
+   "poule": "TOURNOI N° 19 - POULE A",
+   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u9-mixte-tournois-33687/equipe-2252864/",
+   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u9-mixte-tournois-33687/poule-204183/classements/",
    "classement": [
     {
      "place": 1,
-     "equipe": "USM MALAKOFF 1",
-     "points": 6,
-     "joues": 2,
-     "gagnes": 2,
+     "equipe": "ISSY-PARIS HAND 2",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
      "nuls": 0,
      "perdus": 0,
-     "bp": 29,
-     "bc": 17,
-     "diff": 12,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
      "nous": false
     },
     {
      "place": 2,
-     "equipe": "STADE DE VANVES",
-     "points": 4,
-     "joues": 2,
-     "gagnes": 1,
+     "equipe": "HBC ANTONY 1",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
      "nuls": 0,
-     "perdus": 1,
-     "bp": 29,
-     "bc": 22,
-     "diff": 7,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
      "nous": false
     },
     {
      "place": 3,
      "equipe": "CLAMART HB 1",
-     "points": 2,
-     "joues": 2,
+     "points": 0,
+     "joues": 0,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 2,
-     "bp": 4,
-     "bc": 23,
-     "diff": -19,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
      "nous": true
     }
    ],
@@ -14857,7 +14861,7 @@
     },
     {
      "id": "2825010",
-     "date": null,
+     "date": "2027-01-10T14:00:00+01:00",
      "journee": 1,
      "domicile": true,
      "adversaire": "HBC ANTONY 1",
@@ -14868,7 +14872,11 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u9-mixte-tournois-33687/poule-204183/rencontre-2825010/",
-     "feuille_de_match": null
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     }
     },
     {
      "id": "2825011",
@@ -14969,48 +14977,48 @@
    "niveau": "departemental",
    "categorie": "U9",
    "genre": "Mixte",
-   "phase": "TOURNOI U9 MIXTE - JOURNEE 2",
-   "poule": "TOURNOI 9 - POULE B",
-   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u9-mixte-tournois-33687/equipe-2237999/",
-   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u9-mixte-tournois-33687/poule-201501/classements/",
+   "phase": "TOURNOI U9 MIXTE - JOURNEE 3",
+   "poule": "TOURNOI N° 19 - POULE B",
+   "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u9-mixte-tournois-33687/equipe-2252867/",
+   "url_classement": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u9-mixte-tournois-33687/poule-204184/classements/",
    "classement": [
     {
      "place": 1,
-     "equipe": "AS FONTENAY-AUX-ROSES 2",
-     "points": 6,
-     "joues": 2,
-     "gagnes": 2,
+     "equipe": "ISSY-PARIS HAND 3",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
      "nuls": 0,
      "perdus": 0,
-     "bp": 28,
-     "bc": 3,
-     "diff": 25,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
      "nous": false
     },
     {
      "place": 2,
-     "equipe": "USM MALAKOFF 2",
-     "points": 4,
-     "joues": 2,
-     "gagnes": 1,
+     "equipe": "HBC ANTONY 2",
+     "points": 0,
+     "joues": 0,
+     "gagnes": 0,
      "nuls": 0,
-     "perdus": 1,
-     "bp": 17,
-     "bc": 15,
-     "diff": 2,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
      "nous": false
     },
     {
      "place": 3,
      "equipe": "CLAMART HB 2",
-     "points": 2,
-     "joues": 2,
+     "points": 0,
+     "joues": 0,
      "gagnes": 0,
      "nuls": 0,
-     "perdus": 2,
-     "bp": 2,
-     "bc": 29,
-     "diff": -27,
+     "perdus": 0,
+     "bp": 0,
+     "bc": 0,
+     "diff": 0,
      "nous": true
     }
    ],
@@ -15429,7 +15437,7 @@
     },
     {
      "id": "2825013",
-     "date": null,
+     "date": "2027-01-10T14:00:00+01:00",
      "journee": 1,
      "domicile": true,
      "adversaire": "HBC ANTONY 2",
@@ -15440,7 +15448,11 @@
      "mt_eux": null,
      "resultat": null,
      "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u9-mixte-tournois-33687/poule-204184/rencontre-2825013/",
-     "feuille_de_match": null
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     }
     },
     {
      "id": "2825014",
