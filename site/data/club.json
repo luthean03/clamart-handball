@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-29T03:15:14+00:00",
+ "mis_a_jour": "2026-12-29T13:29:20+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -8984,6 +8984,25 @@
      }
     },
     {
+     "id": "2801304",
+     "date": "2027-01-31T15:30:00+01:00",
+     "journee": 3,
+     "domicile": false,
+     "adversaire": "HBC ANTONY 2",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2022-04-07-60ca4fca-c6bc-4816-a6f1-9a8beb1eade5.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-championnat-92-75-33472/poule-202802/rencontre-2801304/",
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "LIONEL-TERRAY",
+      "adresse": "164 BIS AVENUE DU PRESIDENT-KENNEDY 92160 ANTONY"
+     }
+    },
+    {
      "id": "2801317",
      "date": "2027-04-25T12:30:00+02:00",
      "journee": 7,
@@ -9001,21 +9020,6 @@
       "nom": "SUCHET",
       "adresse": "25 avenue du marechal franchet d’esperey 75016 PARIS 16e"
      }
-    },
-    {
-     "id": "2801304",
-     "date": null,
-     "journee": 3,
-     "domicile": false,
-     "adversaire": "HBC ANTONY 2",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2022-04-07-60ca4fca-c6bc-4816-a6f1-9a8beb1eade5.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u15m-championnat-92-75-33472/poule-202802/rencontre-2801304/",
-     "feuille_de_match": null
     },
     {
      "id": "2801309",
