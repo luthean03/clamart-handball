@@ -107,10 +107,10 @@
   },
   "seniors-m:2673816": {
    "adversaire": "ISSY HBM 1C",
-   "date": null,
+   "date": "2027-01-09T18:30:00+01:00",
    "domicile": true,
    "equipe_id": "32546-clamart-hb",
-   "salle": null
+   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "seniors-m:2673820": {
    "adversaire": "LEVALLOIS SC 1D",
@@ -422,10 +422,10 @@
   },
   "u18-m:2801614": {
    "adversaire": "ISSY HBM 2",
-   "date": null,
+   "date": "2027-01-10T16:15:00+01:00",
    "domicile": true,
    "equipe_id": "33470-clamart-hb",
-   "salle": null
+   "salle": "GYMNASE DU PETIT CLAMART"
   },
   "u18-m:2801616": {
    "adversaire": "HBC SURESNES 1",
