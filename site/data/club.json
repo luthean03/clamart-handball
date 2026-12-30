@@ -11,7 +11,7 @@
   "couleur_accent": "#e8b200"
  },
  "saison": "2026-2027",
- "mis_a_jour": "2026-12-30T01:39:34+00:00",
+ "mis_a_jour": "2026-12-30T12:47:33+00:00",
  "source": "https://www.ffhandball.fr",
  "collectifs": [
   {
@@ -4141,6 +4141,25 @@
      ]
     },
     {
+     "id": "2673816",
+     "date": "2027-01-09T18:30:00+01:00",
+     "journee": 11,
+     "domicile": true,
+     "adversaire": "ISSY HBM 1C",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-04-24-b05ba594-9c4d-4a0d-a5ba-7fbb6f21a3a8.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-masculins-division-2-territoriale-92-75-32546/poule-191113/rencontre-2673816/",
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     }
+    },
+    {
      "id": "2673820",
      "date": "2027-01-23T20:45:00+01:00",
      "journee": 12,
@@ -4177,21 +4196,6 @@
       "nom": "MICHELINE OSTERMEYER",
       "adresse": "4  ESPLANADE NATHALIE SARRAUTE 75018 PARIS 18e"
      }
-    },
-    {
-     "id": "2673816",
-     "date": null,
-     "journee": 11,
-     "domicile": true,
-     "adversaire": "ISSY HBM 1C",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-04-24-b05ba594-9c4d-4a0d-a5ba-7fbb6f21a3a8.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/16-ans-masculins-division-2-territoriale-92-75-32546/poule-191113/rencontre-2673816/",
-     "feuille_de_match": null
     },
     {
      "id": "2673824",
@@ -8002,6 +8006,25 @@
      ]
     },
     {
+     "id": "2801614",
+     "date": "2027-01-10T16:15:00+01:00",
+     "journee": 3,
+     "domicile": true,
+     "adversaire": "ISSY HBM 2",
+     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-04-24-b05ba594-9c4d-4a0d-a5ba-7fbb6f21a3a8.webp",
+     "score_nous": null,
+     "score_eux": null,
+     "mt_nous": null,
+     "mt_eux": null,
+     "resultat": null,
+     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202820/rencontre-2801614/",
+     "feuille_de_match": null,
+     "salle": {
+      "nom": "GYMNASE DU PETIT CLAMART",
+      "adresse": "56 rue de la bourcilliere 92140 CLAMART"
+     }
+    },
+    {
      "id": "2801612",
      "date": "2027-01-17T10:45:00+01:00",
      "journee": 2,
@@ -8019,21 +8042,6 @@
       "nom": "GYMNASE DES PAVILLONS",
       "adresse": "4 RUE DES PAVILLONS 92800 PUTEAUX"
      }
-    },
-    {
-     "id": "2801614",
-     "date": null,
-     "journee": 3,
-     "domicile": true,
-     "adversaire": "ISSY HBM 2",
-     "logo_adversaire": "https://media-logos-clubs.ffhandball.fr/128/2015-04-24-b05ba594-9c4d-4a0d-a5ba-7fbb6f21a3a8.webp",
-     "score_nous": null,
-     "score_eux": null,
-     "mt_nous": null,
-     "mt_eux": null,
-     "resultat": null,
-     "url_ffhb": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u18m-championnat-92-75-33470/poule-202820/rencontre-2801614/",
-     "feuille_de_match": null
     },
     {
      "id": "2801616",
